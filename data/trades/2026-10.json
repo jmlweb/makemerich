@@ -88,7 +88,7 @@
     "time": "07:00 UTC",
     "action": "SELL",
     "asset": "4GLD",
-    "units": 2e-05,
+    "units": 0.00002,
     "price_eur": 116.37,
     "amount_eur": 0,
     "fee_eur": 0,
@@ -106,5 +106,17 @@
     "fee_eur": 0.08,
     "reason": "Stop-loss triggered: ASML EUR 1,390.60 <= stop EUR 1,398.60",
     "session": "stoploss-watch"
+  },
+  {
+    "date": "2026-10-29",
+    "time": "08:00 UTC",
+    "action": "BUY",
+    "asset": "ALV",
+    "units": 0.515047,
+    "price_eur": 435.3,
+    "amount_eur": 224.2,
+    "fee_eur": 0.22,
+    "reason": "trend: SMA50 > SMA200 (bullish), price above SMA20, price above SMA50+200; macd: MACD histogram positive",
+    "session": "makemerich-2130"
   }
 ]

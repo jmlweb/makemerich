@@ -5,13 +5,69 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,558.83 |
-| Total Return | -8.82% |
-| Days Active | 248 |
+| Current Balance | €4,558.61 |
+| Total Return | -8.83% |
+| Days Active | 249 |
 
 ---
 
 ## Daily Log
+
+### Day 248 — October 29, 2026 21:30 CET
+
+**Balance:** €4,558.61 | **Total Return:** -8.8%
+**Day P&L:** €0.22 (-0.0%) vs Day 247 (€4,558.83)
+
+**Prices at close:**
+- XEON: €150.64 (+0.01% 24h)
+- EQQQ: €651.20 (+0.03% 24h) — stop €588.87
+- ITX: €57.08 (+0.14% 24h) — stop €51.70
+- VWCE: €171.94 (+0.15% 24h) — stop €167.01
+- TTE: €83.60 (+0.72% 24h) — stop €76.51
+- ALV: €435.30 (+0.11% 24h) — stop €421.57
+
+**Market context:**
+- EUR/USD: 0.8970
+- SP500: 7,743.98 (+0.88%)
+- NASDAQ: 26,549.85 (+1.45%)
+- GOLD: 4,037.50 (-0.35%)
+- IBEX35: 18,883.50 (+0.00%)
+- EUROSTOXX50: 6,167.81 (+0.00%)
+- DAX: 25,704.02 (+0.44%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,204.38 | 48.4% | +24.1% | +0.03% |
+| ITX | €1,116.21 | 24.5% | +6.8% | +0.14% |
+| XEON | €456.60 | 10.0% | +7.2% | +0.01% |
+| CASH | €227.72 | 5.0% | — | — |
+| ALV | €224.20 | 4.9% | +0.0% | +0.11% |
+| VWCE | €197.26 | 4.3% | +1.2% | +0.15% |
+| TTE | €132.24 | 2.9% | +3.3% | +0.72% |
+
+**Trades:**
+- **BUY ALV**: 0.515047 units @ EUR 435.30 = EUR 224.20 (fee EUR 0.22)
+  Reason: trend: SMA50 > SMA200 (bullish), price above SMA20, price above SMA50+200; macd: MACD histogram positive
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-ON (SP500 +0.60% vs SMA50, VIX 17.26)
+- BUY: ALV
+- HOLD: XEON, EQQQ, ITX, VWCE, TTE, BTC, SOL, SXR8, SAP, ASML, MC, SIE, AIR, NOVO, DTE
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (9.6% away)
+- ITX: stop EUR 51.70 (9.4% away)
+- VWCE: stop EUR 167.01 (2.9% away)
+- TTE: stop EUR 76.51 (8.5% away)
+
+**Analysis:**
+Risk-on tone persists: the S{{ANALYSIS}}P 500 rose 0.88% and the Nasdaq 1.45%, while VIX sits at 17.26, below stress levels. European indices were flat to slightly higher, and gold slipped 0.35%. The portfolio is nearly unchanged (€0.22), and the script executed one quant BUY on ALV, which took cash down to 5.0%.
+
+**BUY — El script ejecutó la compra de ALV por señal cuantitativa de tendencia alcista (SMA50 > SMA200, MACD positivo) y el resto de posiciones se mantienen sin órdenes.**
+
+---
+
 
 ### Day 247 — October 28, 2026 21:30 CET
 
