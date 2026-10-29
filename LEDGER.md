@@ -5,8 +5,8 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,558.61 |
-| Total Return | -8.83% |
+| Current Balance | €4,522.16 |
+| Total Return | -9.56% |
 | Days Active | 249 |
 
 ---
@@ -15,59 +15,59 @@
 
 ### Day 248 — October 29, 2026 21:30 CET
 
-**Balance:** €4,558.61 | **Total Return:** -8.8%
-**Day P&L:** €0.22 (-0.0%) vs Day 247 (€4,558.83)
+**Balance:** €4,522.16 | **Total Return:** -9.6%
+**Day P&L:** €36.67 (-0.8%) vs Day 247 (€4,558.83)
 
 **Prices at close:**
 - XEON: €150.64 (+0.01% 24h)
-- EQQQ: €651.20 (+0.03% 24h) — stop €588.87
-- ITX: €57.08 (+0.14% 24h) — stop €51.70
-- VWCE: €171.94 (+0.15% 24h) — stop €167.01
-- TTE: €83.60 (+0.72% 24h) — stop €76.51
-- ALV: €435.30 (+0.11% 24h) — stop €421.57
+- EQQQ: €644.10 (-1.06% 24h) — stop €588.87
+- ITX: €56.28 (-1.40% 24h) — stop €51.70
+- VWCE: €171.44 (-0.14% 24h) — stop €167.01
+- TTE: €84.60 (+1.20% 24h) — stop €76.67
+- ALV: €439.60 (+1.10% 24h) — stop €421.57
 
 **Market context:**
 - EUR/USD: 0.8970
-- SP500: 7,743.98 (+0.88%)
-- NASDAQ: 26,549.85 (+1.45%)
-- GOLD: 4,037.50 (-0.35%)
-- IBEX35: 18,883.50 (+0.00%)
-- EUROSTOXX50: 6,167.81 (+0.00%)
-- DAX: 25,704.02 (+0.44%)
+- SP500: 7,720.39 (-0.03%)
+- NASDAQ: 26,184.72 (-1.11%)
+- GOLD: 4,036.40 (-0.38%)
+- IBEX35: 18,857.60 (-0.14%)
+- EUROSTOXX50: 6,207.07 (+0.64%)
+- DAX: 26,039.68 (+1.75%)
 
 **Performance by asset (vs entry):**
 | Asset | Value | % Portfolio | P&L entry | 24h |
 |-------|-------|-------------|-----------|-----|
-| EQQQ | €2,204.38 | 48.4% | +24.1% | +0.03% |
-| ITX | €1,116.21 | 24.5% | +6.8% | +0.14% |
-| XEON | €456.60 | 10.0% | +7.2% | +0.01% |
+| EQQQ | €2,180.34 | 48.2% | +22.8% | -1.06% |
+| ITX | €1,100.57 | 24.3% | +5.3% | -1.40% |
+| XEON | €456.60 | 10.1% | +7.2% | +0.01% |
 | CASH | €227.72 | 5.0% | — | — |
-| ALV | €224.20 | 4.9% | +0.0% | +0.11% |
-| VWCE | €197.26 | 4.3% | +1.2% | +0.15% |
-| TTE | €132.24 | 2.9% | +3.3% | +0.72% |
+| ALV | €226.41 | 5.0% | +1.0% | +1.10% |
+| VWCE | €196.69 | 4.3% | +0.9% | -0.14% |
+| TTE | €133.82 | 3.0% | +4.6% | +1.20% |
 
 **Trades:**
 - **BUY ALV**: 0.515047 units @ EUR 435.30 = EUR 224.20 (fee EUR 0.22)
   Reason: trend: SMA50 > SMA200 (bullish), price above SMA20, price above SMA50+200; macd: MACD histogram positive
 
 **Quantitative signals (generate-quant-signals.js):**
-- Market regime: RISK-ON (SP500 +0.60% vs SMA50, VIX 17.26)
-- BUY: ALV
-- HOLD: XEON, EQQQ, ITX, VWCE, TTE, BTC, SOL, SXR8, SAP, ASML, MC, SIE, AIR, NOVO, DTE
+- Market regime: RISK-ON (SP500 +0.26% vs SMA50, VIX 17.26)
+- BUY: ITX, ALV, SIE, AIR
+- HOLD: XEON, EQQQ, VWCE, TTE, BTC, SOL, SXR8, SAP, ASML, MC, NOVO, DTE
 
 **Active alerts:**
-- EQQQ: stop EUR 588.87 (9.6% away)
-- ITX: stop EUR 51.70 (9.4% away)
-- VWCE: stop EUR 167.01 (2.9% away)
-- TTE: stop EUR 76.51 (8.5% away)
+- EQQQ: stop EUR 588.87 (8.6% away)
+- ITX: stop EUR 51.70 (8.1% away)
+- VWCE: stop EUR 167.01 (2.6% away)
+- TTE: stop EUR 76.67 (9.4% away)
+- ALV: stop EUR 421.57 (4.1% away)
 
 **Analysis:**
-Risk-on tone persists: the S{{ANALYSIS}}P 500 rose 0.88% and the Nasdaq 1.45%, while VIX sits at 17.26, below stress levels. European indices were flat to slightly higher, and gold slipped 0.35%. The portfolio is nearly unchanged (€0.22), and the script executed one quant BUY on ALV, which took cash down to 5.0%.
+Risk-on regime holds (SP500 flat, VIX 17.26), but tech lagged: NASDAQ fell 1.11% and EQQQ dropped 1.06%, while European indices rallied (DAX +1.75%, EUROSTOXX50 +0.64%). The portfolio slipped 0.8% on the day, mostly from EQQQ and ITX weakness, and was partly offset by gains in ALV and TTE. EQQQ is still at 48.2% of the portfolio, close to the 50% cap, and VWCE is only 2.6% from its stop.
 
-**BUY — El script ejecutó la compra de ALV por señal cuantitativa de tendencia alcista (SMA50 > SMA200, MACD positivo) y el resto de posiciones se mantienen sin órdenes.**
+**HOLD — No hay órdenes de trade pendientes de las señales cuantitativas, así que se mantiene la cartera sin cambios.**
 
 ---
-
 
 ### Day 247 — October 28, 2026 21:30 CET
 
