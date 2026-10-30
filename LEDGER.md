@@ -5,13 +5,69 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,522.16 |
-| Total Return | -9.56% |
-| Days Active | 249 |
+| Current Balance | €4,447.38 |
+| Total Return | -11.05% |
+| Days Active | 250 |
 
 ---
 
 ## Daily Log
+
+### Day 249 — October 30, 2026 21:30 CET
+
+**Balance:** €4,447.38 | **Total Return:** -11.1%
+**Day P&L:** €74.78 (-1.7%) vs Day 248 (€4,522.16)
+
+**Prices at close:**
+- XEON: €150.67 (+0.02% 24h)
+- EQQQ: €623.40 (-4.27% 24h) — stop €588.87
+- ITX: €56.14 (-0.25% 24h) — stop €51.70
+- VWCE: €168.90 (-1.77% 24h) — stop €167.01
+- TTE: €85.43 (+0.98% 24h) — stop €77.15
+- ALV: €438.70 (+0.78% 24h) — stop €421.57
+
+**Market context:**
+- EUR/USD: 0.8960
+- SP500: 7,580.07 (-2.12%)
+- NASDAQ: 25,437.00 (-4.19%)
+- GOLD: 3,889.90 (-3.51%)
+- IBEX35: 18,652.90 (-1.09%)
+- EUROSTOXX50: 6,131.31 (-1.22%)
+- DAX: 25,818.21 (+0.44%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,110.27 | 47.4% | +18.8% | -4.27% |
+| ITX | €1,097.83 | 24.7% | +5.0% | -0.25% |
+| XEON | €456.70 | 10.3% | +7.2% | +0.02% |
+| CASH | €227.72 | 5.1% | — | — |
+| ALV | €225.95 | 5.1% | +0.8% | +0.78% |
+| VWCE | €193.77 | 4.4% | -0.6% | -1.77% |
+| TTE | €135.14 | 3.0% | +5.6% | +0.98% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -1.22% vs SMA50, VIX 18.41)
+- BUY: ITX, ALV
+- HOLD: XEON, EQQQ, VWCE, TTE, BTC, SOL, SXR8, SAP, ASML, MC, SIE, AIR, NOVO, DTE
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (5.5% away)
+- ITX: stop EUR 51.70 (7.9% away)
+- VWCE: stop EUR 167.01 (1.1% away)
+- TTE: stop EUR 77.15 (9.7% away)
+- ALV: stop EUR 421.57 (3.9% away)
+- Portfolio drawdown: -11.1%
+
+**Analysis:**
+Risk-off day: NASDAQ fell 4.19% and the S{{ANALYSIS}}P 500 fell 2.12%, which cut EQQQ by 4.27% and took the portfolio to -11.1%. Gold also dropped 3.51%, so the sell-off hit even the usual safe haven, while the DAX held up (+0.44%). EQQQ is still 47.4% of the portfolio, 5.5% above its stop, and VWCE is only 1.1% from its stop.
+
+**HOLD — No hay órdenes en trade-orders.json y el sistema solo ejecuta señales mecánicas, así que se mantienen las posiciones pese a la caída.**
+
+---
+
 
 ### Day 248 — October 29, 2026 21:30 CET
 
