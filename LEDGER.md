@@ -5,13 +5,69 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,447.38 |
-| Total Return | -11.05% |
-| Days Active | 250 |
+| Current Balance | €4,472.49 |
+| Total Return | -10.55% |
+| Days Active | 253 |
 
 ---
 
 ## Daily Log
+
+### Day 252 — November 2, 2026 21:30 CET
+
+**Balance:** €4,472.49 | **Total Return:** -10.6%
+**Day P&L:** +€25.11 (+0.6%) vs Day 251 (€4,447.38)
+
+**Prices at close:**
+- XEON: €150.66 (+0.01% 24h)
+- EQQQ: €623.40 (-3.21% 24h) — stop €588.87
+- ITX: €57.50 (+2.42% 24h) — stop €51.75
+- VWCE: €169.38 (-1.20% 24h) — stop €167.01
+- TTE: €83.61 (-2.13% 24h) — stop €77.15
+- ALV: €440.40 (+0.18% 24h) — stop €421.57
+
+**Market context:**
+- EUR/USD: 0.8960
+- SP500: 7,565.61 (-2.00%)
+- NASDAQ: 25,284.91 (-3.44%)
+- GOLD: 3,951.20 (+1.34%)
+- IBEX35: 18,957.80 (+1.63%)
+- EUROSTOXX50: 6,176.06 (+0.73%)
+- DAX: 25,981.09 (-0.23%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,110.27 | 47.2% | +18.8% | -3.21% |
+| ITX | €1,124.42 | 25.1% | +7.6% | +2.42% |
+| XEON | €456.67 | 10.2% | +7.2% | +0.01% |
+| CASH | €227.72 | 5.1% | — | — |
+| ALV | €226.83 | 5.1% | +1.2% | +0.18% |
+| VWCE | €194.32 | 4.3% | -0.3% | -1.20% |
+| TTE | €132.26 | 3.0% | +3.4% | -2.13% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -1.05% vs SMA50, VIX 18.97)
+- BUY: ALV, SOL, AIR
+- HOLD: XEON, EQQQ, ITX, VWCE, TTE, BTC, SXR8, SAP, ASML, MC, SIE, NOVO, DTE
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (5.5% away)
+- ITX: stop EUR 51.75 (10.0% away)
+- VWCE: stop EUR 167.01 (1.4% away)
+- TTE: stop EUR 77.15 (7.7% away)
+- ALV: stop EUR 421.57 (4.3% away)
+- Portfolio drawdown: -10.6%
+
+**Analysis:**
+Risk-off day: Nasdaq fell 3.44% and the S{{ANALYSIS}}P 500 fell 2.00%, and EQQQ dropped 3.21%, but European indices (IBEX +1.63%, EUROSTOXX50 +0.73%) and gold (+1.34%) held up. The portfolio gained €25.11 (+0.6%) on ITX strength (+2.42%) even though it is 47% in EQQQ. VWCE sits only 1.4% above its stop, and the portfolio drawdown is -10.6%.
+
+**HOLD — No hay órdenes de trade en el sistema cuantitativo, así que se mantiene la cartera sin cambios.**
+
+---
+
 
 ### Day 249 — October 30, 2026 21:30 CET
 
