@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-02",
+  "day": 252,
+  "balance": {
+    "total": 4447.38,
+    "currency": "EUR"
+  },
+  "change": {
+    "absolute": 0,
+    "percentage": 0
+  },
+  "totalReturn": -11.05,
+  "positions": [
+    {
+      "asset": "CASH",
+      "type": "Cash",
+      "value": 227.72,
+      "pnlPercent": 0
+    },
+    {
+      "asset": "XEON",
+      "type": "ETF",
+      "description": "Lyxor Smart Overnight Return (€STR)",
+      "units": 3.0311,
+      "entryPriceEUR": 140.5,
+      "currentPriceEUR": 150.672,
+      "value": 456.7,
+      "pnlPercent": 7.24,
+      "change24h": 0.02124269782263057
+    },
+    {
+      "asset": "EQQQ",
+      "type": "ETF",
+      "description": "Invesco NASDAQ-100 UCITS",
+      "units": 3.385101,
+      "entryPriceEUR": 524.6,
+      "currentPriceEUR": 623.4,
+      "value": 2110.27,
+      "pnlPercent": 18.83,
+      "change24h": -3.213786679087105
+    },
+    {
+      "asset": "ITX",
+      "type": "Stock",
+      "description": "Inditex — Fashion Retail",
+      "units": 19.555182,
+      "entryPriceEUR": 53.46,
+      "currentPriceEUR": 56.14,
+      "value": 1097.83,
+      "pnlPercent": 5.01,
+      "change24h": 0
+    },
+    {
+      "asset": "VWCE",
+      "type": "ETF",
+      "description": "Vanguard All-World UCITS",
+      "units": 1.14727,
+      "entryPriceEUR": 169.96,
+      "currentPriceEUR": 168.9,
+      "value": 193.77,
+      "pnlPercent": -0.62,
+      "change24h": -1.4815678954736304
+    },
+    {
+      "asset": "TTE",
+      "type": "Stock",
+      "description": "TotalEnergies — Oil & Gas",
+      "units": 1.581829,
+      "entryPriceEUR": 80.9,
+      "currentPriceEUR": 85.43,
+      "value": 135.14,
+      "pnlPercent": 5.6,
+      "change24h": 0
+    },
+    {
+      "asset": "ALV",
+      "type": "Stock",
+      "description": "Allianz — Insurance & Asset Management",
+      "units": 0.515047,
+      "entryPriceEUR": 435.3,
+      "currentPriceEUR": 438.7,
+      "value": 225.95,
+      "pnlPercent": 0.78,
+      "change24h": -0.2047315741583335
+    }
+  ],
+  "metadata": {
+    "generatedAt": "2026-11-02T08:00:17.779Z",
+    "eurUsd": 0.8928571428571428
+  }
+}
