@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-03T11:00:14.912Z",
+  "last_updated": "2026-11-03T14:30:06.559Z",
   "holdings": {
     "CASH": {
       "amount_eur": 227.72
@@ -7,7 +7,7 @@
     "XEON": {
       "units": 3.0311,
       "entry_price_eur": 140.5,
-      "current_price_eur": 150.668,
+      "current_price_eur": 150.667,
       "amount_eur": 456.69,
       "pnl_pct": 7.24,
       "stop_loss_eur": null,
@@ -16,53 +16,53 @@
     "EQQQ": {
       "units": 3.385101,
       "entry_price_eur": 524.6,
-      "current_price_eur": 614.3,
-      "amount_eur": 2079.47,
-      "pnl_pct": 17.1,
+      "current_price_eur": 615.6,
+      "amount_eur": 2083.87,
+      "pnl_pct": 17.35,
       "stop_loss_eur": 588.87,
       "high_price_eur": 654.3
     },
     "ITX": {
       "units": 19.555182,
       "entry_price_eur": 53.46,
-      "current_price_eur": 56.86,
-      "amount_eur": 1111.91,
-      "pnl_pct": 6.36,
+      "current_price_eur": 57.02,
+      "amount_eur": 1115.04,
+      "pnl_pct": 6.66,
       "stop_loss_eur": 51.75,
       "high_price_eur": 57.5
     },
     "VWCE": {
       "units": 1.14727,
       "entry_price_eur": 169.96,
-      "current_price_eur": 167.78,
-      "amount_eur": 192.49,
-      "pnl_pct": -1.28,
+      "current_price_eur": 168.12,
+      "amount_eur": 192.88,
+      "pnl_pct": -1.08,
       "stop_loss_eur": 167.0091,
       "high_price_eur": 172.08
     },
     "TTE": {
       "units": 1.581829,
       "entry_price_eur": 80.9,
-      "current_price_eur": 83.9,
-      "amount_eur": 132.72,
-      "pnl_pct": 3.71,
+      "current_price_eur": 82.88,
+      "amount_eur": 131.1,
+      "pnl_pct": 2.45,
       "stop_loss_eur": 77.148,
       "high_price_eur": 85.72
     },
     "ALV": {
       "units": 0.515047,
       "entry_price_eur": 435.3,
-      "current_price_eur": 441.1,
-      "amount_eur": 227.19,
-      "pnl_pct": 1.33,
+      "current_price_eur": 442,
+      "amount_eur": 227.65,
+      "pnl_pct": 1.54,
       "stop_loss_eur": 421.5741,
-      "high_price_eur": 441.1
+      "high_price_eur": 442
     }
   },
   "totals": {
-    "balance_eur": 4428.18,
+    "balance_eur": 4434.94,
     "initial_eur": 5000,
-    "pnl_eur": -571.82,
-    "pnl_pct": -11.44
+    "pnl_eur": -565.06,
+    "pnl_pct": -11.3
   }
 }
