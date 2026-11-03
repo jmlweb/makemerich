@@ -5,13 +5,69 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,472.49 |
-| Total Return | -10.55% |
-| Days Active | 253 |
+| Current Balance | €4,415.79 |
+| Total Return | -11.68% |
+| Days Active | 254 |
 
 ---
 
 ## Daily Log
+
+### Day 253 — November 3, 2026 21:30 CET
+
+**Balance:** €4,415.79 | **Total Return:** -11.7%
+**Day P&L:** €56.70 (-1.3%) vs Day 252 (€4,472.49)
+
+**Prices at close:**
+- XEON: €150.68 (+0.00% 24h)
+- EQQQ: €615.40 (-1.28% 24h) — stop €588.87
+- ITX: €56.12 (-2.40% 24h) — stop €51.75
+- VWCE: €168.06 (-0.50% 24h) — stop €167.01
+- TTE: €82.71 (-1.08% 24h) — stop €77.15
+- ALV: €440.90 (+0.50% 24h) — stop €421.57
+
+**Market context:**
+- EUR/USD: 0.8930
+- SP500: 7,568.99 (-0.15%)
+- NASDAQ: 25,377.71 (-0.23%)
+- GOLD: 3,932.30 (-0.94%)
+- IBEX35: 18,807.20 (-0.79%)
+- EUROSTOXX50: 6,144.56 (-0.51%)
+- DAX: 25,864.62 (+0.18%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,083.19 | 47.2% | +17.3% | -1.28% |
+| ITX | €1,097.44 | 24.9% | +5.0% | -2.40% |
+| XEON | €456.71 | 10.3% | +7.2% | +0.00% |
+| CASH | €227.72 | 5.2% | — | — |
+| ALV | €227.08 | 5.1% | +1.3% | +0.50% |
+| VWCE | €192.81 | 4.4% | -1.1% | -0.50% |
+| TTE | €130.83 | 3.0% | +2.2% | -1.08% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -1.91% vs SMA50, VIX 21.3)
+- BUY: ITX, ALV, SOL
+- HOLD: XEON, EQQQ, VWCE, TTE, BTC, SXR8, SAP, ASML, MC, SIE, AIR, NOVO, DTE
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (4.3% away)
+- ITX: stop EUR 51.75 (7.8% away)
+- VWCE: stop EUR 167.01 (0.6% away)
+- TTE: stop EUR 77.15 (6.7% away)
+- ALV: stop EUR 421.57 (4.4% away)
+- Portfolio drawdown: -11.7%
+
+**Analysis:**
+Risk-off session across Europe and the US: IBEX35 fell 0.79%, EUROSTOXX50 0.51% and the S{{ANALYSIS}}P 500 0.15%, and gold dropped 0.94%. EQQQ (-1.28%) and ITX (-2.40%) led the portfolio's decline, which leaves the drawdown at -11.7%. VWCE sits only 0.6% above its stop, and the quant regime is RISK-OFF with BUY signals on ITX, ALV and SOL.
+
+**HOLD — No hay órdenes en .trade-orders.json, así que se mantiene la cartera sin operar.**
+
+---
+
 
 ### Day 252 — November 2, 2026 21:30 CET
 
