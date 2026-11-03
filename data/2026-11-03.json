@@ -2,14 +2,14 @@
   "date": "2026-11-03",
   "day": 253,
   "balance": {
-    "total": 4472.49,
+    "total": 4428.18,
     "currency": "EUR"
   },
   "change": {
     "absolute": 0,
     "percentage": 0
   },
-  "totalReturn": -10.55,
+  "totalReturn": -11.44,
   "positions": [
     {
       "asset": "CASH",
@@ -23,10 +23,10 @@
       "description": "Lyxor Smart Overnight Return (€STR)",
       "units": 3.0311,
       "entryPriceEUR": 140.5,
-      "currentPriceEUR": 150.662,
-      "value": 456.67,
-      "pnlPercent": 7.23,
-      "change24h": -0.006636933205898179
+      "currentPriceEUR": 150.668,
+      "value": 456.69,
+      "pnlPercent": 7.24,
+      "change24h": -0.0026547732823554993
     },
     {
       "asset": "EQQQ",
@@ -34,10 +34,10 @@
       "description": "Invesco NASDAQ-100 UCITS",
       "units": 3.385101,
       "entryPriceEUR": 524.6,
-      "currentPriceEUR": 623.4,
-      "value": 2110.27,
-      "pnlPercent": 18.83,
-      "change24h": 0
+      "currentPriceEUR": 614.3,
+      "value": 2079.47,
+      "pnlPercent": 17.1,
+      "change24h": -1.4597369265319253
     },
     {
       "asset": "ITX",
@@ -45,10 +45,10 @@
       "description": "Inditex — Fashion Retail",
       "units": 19.555182,
       "entryPriceEUR": 53.46,
-      "currentPriceEUR": 57.5,
-      "value": 1124.42,
-      "pnlPercent": 7.56,
-      "change24h": 2.4225151407196286
+      "currentPriceEUR": 56.86,
+      "value": 1111.91,
+      "pnlPercent": 6.36,
+      "change24h": -1.1130434782608705
     },
     {
       "asset": "VWCE",
@@ -56,10 +56,10 @@
       "description": "Vanguard All-World UCITS",
       "units": 1.14727,
       "entryPriceEUR": 169.96,
-      "currentPriceEUR": 169.38,
-      "value": 194.32,
-      "pnlPercent": -0.34,
-      "change24h": 0.28419182948489624
+      "currentPriceEUR": 167.78,
+      "value": 192.49,
+      "pnlPercent": -1.28,
+      "change24h": -0.6631142687981081
     },
     {
       "asset": "TTE",
@@ -67,10 +67,10 @@
       "description": "TotalEnergies — Oil & Gas",
       "units": 1.581829,
       "entryPriceEUR": 80.9,
-      "currentPriceEUR": 83.61,
-      "value": 132.26,
-      "pnlPercent": 3.35,
-      "change24h": -2.130399157204738
+      "currentPriceEUR": 83.9,
+      "value": 132.72,
+      "pnlPercent": 3.71,
+      "change24h": 0.3468484631025072
     },
     {
       "asset": "ALV",
@@ -78,14 +78,14 @@
       "description": "Allianz — Insurance & Asset Management",
       "units": 0.515047,
       "entryPriceEUR": 435.3,
-      "currentPriceEUR": 440.4,
-      "value": 226.83,
-      "pnlPercent": 1.17,
-      "change24h": 0.38750854798267353
+      "currentPriceEUR": 441.1,
+      "value": 227.19,
+      "pnlPercent": 1.33,
+      "change24h": 0.5470708912696681
     }
   ],
   "metadata": {
-    "generatedAt": "2026-11-03T08:00:17.871Z",
+    "generatedAt": "2026-11-03T11:00:14.912Z",
     "eurUsd": 0.8928571428571428
   }
 }
