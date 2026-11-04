@@ -5,13 +5,70 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,415.79 |
-| Total Return | -11.68% |
-| Days Active | 254 |
+| Current Balance | €4,497.51 |
+| Total Return | -10.05% |
+| Days Active | 255 |
 
 ---
 
 ## Daily Log
+
+### Day 254 — November 4, 2026 21:30 CET
+
+**Balance:** €4,497.51 | **Total Return:** -10.1%
+**Day P&L:** +€81.72 (+1.9%) vs Day 253 (€4,415.79)
+
+**Prices at close:**
+- XEON: €150.70 (+0.02% 24h)
+- EQQQ: €619.80 (-0.58% 24h) — stop €588.87
+- ITX: €59.06 (+5.24% 24h) — stop €53.15
+- VWCE: €169.86 (+0.28% 24h) — stop €167.01
+- TTE: €81.57 (-1.38% 24h) — stop €77.15
+- ALV: €458.40 (+4.09% 24h) — stop €421.57
+
+**Market context:**
+- EUR/USD: 0.8930
+- SP500: 7,702.67 (+2.14%)
+- NASDAQ: 25,806.21 (+2.55%)
+- GOLD: 4,076.10 (+3.44%)
+- IBEX35: 19,370.90 (+3.00%)
+- EUROSTOXX50: 6,265.71 (+1.97%)
+- DAX: 26,437.67 (+1.76%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,098.09 | 46.7% | +18.1% | -0.58% |
+| ITX | €1,154.93 | 25.7% | +10.5% | +5.24% |
+| XEON | €456.77 | 10.2% | +7.3% | +0.02% |
+| ALV | €236.10 | 5.2% | +5.3% | +4.09% |
+| CASH | €227.72 | 5.1% | — | — |
+| VWCE | €194.88 | 4.3% | -0.1% | +0.28% |
+| TTE | €129.03 | 2.9% | +0.8% | -1.38% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -0.55% vs SMA50, VIX 18.36)
+- BUY: ITX, TTE, SOL, SIE, AIR
+- HOLD: XEON, EQQQ, VWCE, ALV, BTC, SXR8, SAP, ASML, MC, DTE
+- SELL: NOVO
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (5.0% away)
+- ITX: stop EUR 53.15 (10.0% away)
+- VWCE: stop EUR 167.01 (1.7% away)
+- TTE: stop EUR 77.15 (5.4% away)
+- ALV: stop EUR 421.57 (8.0% away)
+- Portfolio drawdown: -10.1%
+
+**Analysis:**
+Broad risk-on rally lifted all major indices (SP500 +2.14%, NASDAQ +2.55%, IBEX +3.00%) and gold (+3.44%), with ITX (+5.24%) and ALV (+4.09%) driving the portfolio's +1.9% day. The quant regime still reads RISK-OFF (SP500 slightly below its SMA50), so one strong session doesn't change the trend picture, and the portfolio remains -10.1% from start with EQQQ at 46.7% of the book.
+
+**HOLD — No hay órdenes en el archivo de trades; las señales de compra no son órdenes y la ejecución es puramente mecánica.**
+
+---
+
 
 ### Day 253 — November 3, 2026 21:30 CET
 
