@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-04T14:30:06.733Z",
+  "last_updated": "2026-11-04T17:00:07.470Z",
   "holdings": {
     "CASH": {
       "amount_eur": 227.72
@@ -7,62 +7,62 @@
     "XEON": {
       "units": 3.0311,
       "entry_price_eur": 140.5,
-      "current_price_eur": 150.69,
-      "amount_eur": 456.76,
-      "pnl_pct": 7.25,
+      "current_price_eur": 150.696,
+      "amount_eur": 456.77,
+      "pnl_pct": 7.26,
       "stop_loss_eur": null,
       "note": "Lyxor Smart Overnight Return UCITS ETF — money market EUR, ~3.5% APY"
     },
     "EQQQ": {
       "units": 3.385101,
       "entry_price_eur": 524.6,
-      "current_price_eur": 613.7,
-      "amount_eur": 2077.44,
-      "pnl_pct": 16.98,
+      "current_price_eur": 619.8,
+      "amount_eur": 2098.09,
+      "pnl_pct": 18.15,
       "stop_loss_eur": 588.87,
       "high_price_eur": 654.3
     },
     "ITX": {
       "units": 19.555182,
       "entry_price_eur": 53.46,
-      "current_price_eur": 58.3,
-      "amount_eur": 1140.07,
-      "pnl_pct": 9.05,
-      "stop_loss_eur": 52.47,
-      "high_price_eur": 58.3
+      "current_price_eur": 59.06,
+      "amount_eur": 1154.93,
+      "pnl_pct": 10.48,
+      "stop_loss_eur": 53.154,
+      "high_price_eur": 59.06
     },
     "VWCE": {
       "units": 1.14727,
       "entry_price_eur": 169.96,
-      "current_price_eur": 169.14,
-      "amount_eur": 194.05,
-      "pnl_pct": -0.48,
+      "current_price_eur": 169.86,
+      "amount_eur": 194.88,
+      "pnl_pct": -0.06,
       "stop_loss_eur": 167.0091,
       "high_price_eur": 172.08
     },
     "TTE": {
       "units": 1.581829,
       "entry_price_eur": 80.9,
-      "current_price_eur": 82.3,
-      "amount_eur": 130.18,
-      "pnl_pct": 1.73,
+      "current_price_eur": 81.57,
+      "amount_eur": 129.03,
+      "pnl_pct": 0.83,
       "stop_loss_eur": 77.148,
       "high_price_eur": 85.72
     },
     "ALV": {
       "units": 0.515047,
       "entry_price_eur": 435.3,
-      "current_price_eur": 454.4,
-      "amount_eur": 234.04,
-      "pnl_pct": 4.39,
+      "current_price_eur": 458.4,
+      "amount_eur": 236.1,
+      "pnl_pct": 5.31,
       "stop_loss_eur": 421.5741,
-      "high_price_eur": 454.4
+      "high_price_eur": 458.4
     }
   },
   "totals": {
-    "balance_eur": 4460.25,
+    "balance_eur": 4497.51,
     "initial_eur": 5000,
-    "pnl_eur": -539.75,
-    "pnl_pct": -10.79
+    "pnl_eur": -502.49,
+    "pnl_pct": -10.05
   }
 }
