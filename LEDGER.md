@@ -5,13 +5,69 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,497.51 |
-| Total Return | -10.05% |
-| Days Active | 255 |
+| Current Balance | €4,422.79 |
+| Total Return | -11.54% |
+| Days Active | 256 |
 
 ---
 
 ## Daily Log
+
+### Day 255 — November 5, 2026 21:30 CET
+
+**Balance:** €4,422.79 | **Total Return:** -11.5%
+**Day P&L:** €74.72 (-1.7%) vs Day 254 (€4,497.51)
+
+**Prices at close:**
+- XEON: €150.71 (+0.02% 24h)
+- EQQQ: €592.70 (-3.69% 24h) — stop €588.87
+- ITX: €60.06 (+1.69% 24h) — stop €54.22
+- TTE: €80.70 (-1.07% 24h) — stop €77.15
+- ALV: €465.10 (+5.49% 24h) — stop €421.57
+
+**Market context:**
+- EUR/USD: 0.8900
+- SP500: 7,374.22 (-2.57%)
+- NASDAQ: 24,379.91 (-3.91%)
+- GOLD: 4,116.30 (+1.06%)
+- IBEX35: 19,486.00 (+0.59%)
+- EUROSTOXX50: 6,231.54 (-0.55%)
+- DAX: 26,325.01 (+1.78%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,006.35 | 45.4% | +13.0% | -3.69% |
+| ITX | €1,174.48 | 26.6% | +12.3% | +1.69% |
+| XEON | €456.80 | 10.3% | +7.3% | +0.02% |
+| CASH | €417.95 | 9.4% | — | — |
+| ALV | €239.55 | 5.4% | +6.8% | +5.49% |
+| TTE | €127.65 | 2.9% | -0.3% | -1.07% |
+
+**Trades:**
+- **SELL VWCE**: 1.14727 units @ EUR 165.98 = EUR 190.42 (fee EUR 0.19)
+  Reason: Stop-loss triggered: VWCE EUR 165.98 <= stop EUR 167.01
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -0.18% vs SMA50, VIX 16.82)
+- BUY: BTC, SAP, SIE
+- HOLD: XEON, EQQQ, ITX, TTE, ALV, SOL, SXR8, VWCE, ASML, AIR, DTE
+- SELL: MC, NOVO
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (0.7% away)
+- ITX: stop EUR 54.22 (9.7% away)
+- TTE: stop EUR 77.15 (4.4% away)
+- ALV: stop EUR 421.57 (9.4% away)
+- Portfolio drawdown: -11.5%
+
+**Analysis:**
+US equities sold off sharply, with the S{{ANALYSIS}}P 500 down 2.57% and the Nasdaq down 3.91%, while European indices held up (DAX +1.78%, IBEX +0.59%) and gold gained 1.06%. EQQQ fell 3.69% and now sits only 0.7% above its stop at €588.87, while ALV (+5.49%) and ITX (+1.69%) offset part of the loss. The regime is RISK-OFF, and the VWCE stop-loss fired earlier in the session.
+
+**HOLD — No hay órdenes de trade del sistema y la regla es mantener; EQQQ está cerca de su stop pero solo el stop automático puede actuar.**
+
+---
+
 
 ### Day 254 — November 4, 2026 21:30 CET
 

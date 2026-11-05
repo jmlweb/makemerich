@@ -2,7 +2,7 @@
   "date": "2026-11-05",
   "day": 255,
   "balance": {
-    "total": 4422.98,
+    "total": 4422.79,
     "currency": "EUR"
   },
   "change": {
@@ -14,7 +14,7 @@
     {
       "asset": "CASH",
       "type": "Cash",
-      "value": 227.72,
+      "value": 417.95,
       "pnlPercent": 0
     },
     {
@@ -51,17 +51,6 @@
       "change24h": 1.6931933626820181
     },
     {
-      "asset": "VWCE",
-      "type": "ETF",
-      "description": "Vanguard All-World UCITS",
-      "units": 1.14727,
-      "entryPriceEUR": 169.96,
-      "currentPriceEUR": 165.98,
-      "value": 190.42,
-      "pnlPercent": -2.34,
-      "change24h": -1.2376532190884282
-    },
-    {
       "asset": "TTE",
       "type": "Stock",
       "description": "TotalEnergies — Oil & Gas",
@@ -85,7 +74,7 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-11-05T17:00:07.819Z",
+    "generatedAt": "2026-11-05T20:30:10.864Z",
     "eurUsd": 0.8928571428571428
   }
 }

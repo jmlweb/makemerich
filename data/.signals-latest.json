@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-05T17:00:07.886Z",
-  "balance": 4422.98,
+  "generatedAt": "2026-11-05T20:30:10.935Z",
+  "balance": 4422.79,
   "totalReturn": -11.54,
   "alerts": [
     {
@@ -20,15 +20,6 @@
       "currency": "EUR",
       "distancePct": 9.73,
       "status": "ACTIVE"
-    },
-    {
-      "asset": "VWCE",
-      "type": "STOP_LOSS",
-      "currentPrice": 165.98,
-      "triggerPrice": 167.0091,
-      "currency": "EUR",
-      "distancePct": -0.62,
-      "status": "TRIGGERED"
     },
     {
       "asset": "TTE",
