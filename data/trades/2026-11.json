@@ -1,0 +1,14 @@
+[
+  {
+    "date": "2026-11-05",
+    "time": "17:00 UTC",
+    "action": "SELL",
+    "asset": "VWCE",
+    "units": 1.14727,
+    "price_eur": 165.98,
+    "amount_eur": 190.42,
+    "fee_eur": 0.19,
+    "reason": "Stop-loss triggered: VWCE EUR 165.98 <= stop EUR 167.01",
+    "session": "stoploss-watch"
+  }
+]
