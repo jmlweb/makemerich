@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-05T20:30:10.935Z",
+  "generatedAt": "2026-11-06T08:00:17.783Z",
   "balance": 4422.79,
   "totalReturn": -11.54,
   "alerts": [
@@ -38,13 +38,6 @@
       "currency": "EUR",
       "distancePct": 9.36,
       "status": "ACTIVE"
-    },
-    {
-      "asset": "ALV",
-      "type": "HIGH_VOLATILITY",
-      "change24h": 5.49,
-      "status": "INFO",
-      "detail": "ALV moved +5.49% in 24h"
     },
     {
       "type": "PORTFOLIO_DRAWDOWN",

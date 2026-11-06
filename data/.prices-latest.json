@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-11-05T20:30:09.604Z",
+  "fetchedAt": "2026-11-06T08:00:04.249Z",
   "eurUsd": 0.89,
   "prices": {
     "XEON": {
       "priceUSD": 169.33146273152212,
       "priceEUR": 150.7050018310547,
-      "change": "0.02"
+      "change": "0.01"
     },
     "EQQQ": {
       "priceUSD": 665.9550698955408,
       "priceEUR": 592.7000122070312,
-      "change": "-3.69"
+      "change": "-4.37"
     },
     "ITX": {
       "priceUSD": 67.48314761043935,
@@ -25,32 +25,32 @@
     "ALV": {
       "priceUSD": 522.5842765208041,
       "priceEUR": 465.1000061035156,
-      "change": "5.49"
+      "change": "1.46"
     },
     "BTC": {
-      "priceUSD": 75921.8984375,
-      "priceEUR": 67570.489609375,
-      "change": "-5.58"
+      "priceUSD": 75482.09375,
+      "priceEUR": 67179.06343750001,
+      "change": "-0.61"
     },
     "SOL": {
-      "priceUSD": 89.83000183105469,
-      "priceEUR": 79.94870162963868,
-      "change": "-5.93"
+      "priceUSD": 89.54000091552734,
+      "priceEUR": 79.69060081481933,
+      "change": "0.44"
     },
     "SXR8": {
       "priceUSD": 808.8539380705759,
       "priceEUR": 719.8800048828125,
-      "change": "-1.42"
+      "change": "-2.51"
     },
     "VWCE": {
       "priceUSD": 186.494377221954,
       "priceEUR": 165.97999572753906,
-      "change": "-1.24"
+      "change": "-2.28"
     },
     "SAP": {
       "priceUSD": 242.41573033707866,
       "priceEUR": 215.75,
-      "change": "4.40"
+      "change": "0.68"
     },
     "ASML": {
       "priceUSD": 1404.4943820224719,
@@ -65,7 +65,7 @@
     "SIE": {
       "priceUSD": 307.02247191011236,
       "priceEUR": 273.25,
-      "change": "1.30"
+      "change": "-0.87"
     },
     "AIR": {
       "priceUSD": 223.46067964360955,
@@ -80,31 +80,31 @@
     "DTE": {
       "priceUSD": 29.43820310442635,
       "priceEUR": 26.200000762939453,
-      "change": "1.43"
+      "change": "-2.09"
     },
     "SP500": {
-      "value": 7374.22021484375,
-      "change": "-2.57"
+      "value": 7353.72998046875,
+      "change": "-2.84"
     },
     "NASDAQ": {
-      "value": 24379.90625,
-      "change": "-3.91"
+      "value": 24315,
+      "change": "-4.17"
     },
     "GOLD": {
-      "value": 4116.2998046875,
-      "change": "1.06"
+      "value": 4055.60009765625,
+      "change": "-1.41"
     },
     "IBEX35": {
       "value": 19486,
-      "change": "0.59"
+      "change": "0.00"
     },
     "EUROSTOXX50": {
       "value": 6231.5400390625,
-      "change": "-0.55"
+      "change": "0.00"
     },
     "DAX": {
       "value": 26325.009765625,
-      "change": "1.78"
+      "change": "-0.43"
     }
   }
 }
