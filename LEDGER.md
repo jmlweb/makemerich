@@ -5,13 +5,66 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,422.79 |
-| Total Return | -11.54% |
-| Days Active | 256 |
+| Current Balance | €4,405.57 |
+| Total Return | -11.89% |
+| Days Active | 257 |
 
 ---
 
 ## Daily Log
+
+### Day 256 — November 6, 2026 21:30 CET
+
+**Balance:** €4,405.57 | **Total Return:** -11.9%
+**Day P&L:** €17.22 (-0.4%) vs Day 255 (€4,422.79)
+
+**Prices at close:**
+- XEON: €150.69 (+-0.00% 24h)
+- EQQQ: €596.10 (-3.82% 24h) — stop €588.87
+- ITX: €59.04 (-1.70% 24h) — stop €54.22
+- TTE: €79.73 (-1.20% 24h) — stop €77.15
+- ALV: €451.10 (-1.59% 24h) — stop €421.57
+
+**Market context:**
+- EUR/USD: 0.8900
+- SP500: 7,401.28 (-3.74%)
+- NASDAQ: 24,669.78 (-4.14%)
+- GOLD: 4,071.10 (-1.03%)
+- IBEX35: 19,369.50 (-0.60%)
+- EUROSTOXX50: 6,170.49 (-0.98%)
+- DAX: 25,820.36 (-2.33%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,017.86 | 45.8% | +13.6% | -3.82% |
+| ITX | €1,154.54 | 26.2% | +10.4% | -1.70% |
+| XEON | €456.77 | 10.4% | +7.3% | +-0.00% |
+| CASH | €417.95 | 9.5% | — | — |
+| ALV | €232.34 | 5.3% | +3.6% | -1.59% |
+| TTE | €126.12 | 2.9% | -1.4% | -1.20% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -3.97% vs SMA50, VIX 26.63)
+- BUY: EQQQ, ITX, SOL, AIR
+- HOLD: XEON, TTE, ALV, BTC, SXR8, VWCE, SAP, ASML, MC, SIE, NOVO, DTE
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (1.2% away)
+- ITX: stop EUR 54.22 (8.2% away)
+- TTE: stop EUR 77.15 (3.2% away)
+- ALV: stop EUR 421.57 (6.5% away)
+- Portfolio drawdown: -11.9%
+
+**Analysis:**
+US equities sold off sharply, with the S{{ANALYSIS}}P 500 down 3.74% and the Nasdaq down 4.14%. EQQQ fell 3.82% and now sits only 1.2% above its stop at €588.87. The regime is RISK-OFF with VIX at 26.63, and the portfolio drawdown stands at -11.9%.
+
+**HOLD — No hay órdenes de trade en `execute-signals.js`, así que se mantiene la cartera pese a que EQQQ está cerca del stop.**
+
+---
+
 
 ### Day 255 — November 5, 2026 21:30 CET
 
