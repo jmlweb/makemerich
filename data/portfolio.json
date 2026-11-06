@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-06T08:00:17.710Z",
+  "last_updated": "2026-11-06T11:00:14.599Z",
   "holdings": {
     "CASH": {
       "amount_eur": 417.95
@@ -7,53 +7,53 @@
     "XEON": {
       "units": 3.0311,
       "entry_price_eur": 140.5,
-      "current_price_eur": 150.705,
-      "amount_eur": 456.8,
-      "pnl_pct": 7.26,
+      "current_price_eur": 150.693,
+      "amount_eur": 456.77,
+      "pnl_pct": 7.25,
       "stop_loss_eur": null,
       "note": "Lyxor Smart Overnight Return UCITS ETF — money market EUR, ~3.5% APY"
     },
     "EQQQ": {
       "units": 3.385101,
       "entry_price_eur": 524.6,
-      "current_price_eur": 592.7,
-      "amount_eur": 2006.35,
-      "pnl_pct": 12.98,
+      "current_price_eur": 591.4,
+      "amount_eur": 2001.95,
+      "pnl_pct": 12.73,
       "stop_loss_eur": 588.87,
       "high_price_eur": 654.3
     },
     "ITX": {
       "units": 19.555182,
       "entry_price_eur": 53.46,
-      "current_price_eur": 60.06,
-      "amount_eur": 1174.48,
-      "pnl_pct": 12.35,
+      "current_price_eur": 58.02,
+      "amount_eur": 1134.59,
+      "pnl_pct": 8.53,
       "stop_loss_eur": 54.216,
       "high_price_eur": 60.24
     },
     "TTE": {
       "units": 1.581829,
       "entry_price_eur": 80.9,
-      "current_price_eur": 80.7,
-      "amount_eur": 127.65,
-      "pnl_pct": -0.25,
+      "current_price_eur": 79.37,
+      "amount_eur": 125.55,
+      "pnl_pct": -1.89,
       "stop_loss_eur": 77.148,
       "high_price_eur": 85.72
     },
     "ALV": {
       "units": 0.515047,
       "entry_price_eur": 435.3,
-      "current_price_eur": 465.1,
-      "amount_eur": 239.55,
-      "pnl_pct": 6.85,
+      "current_price_eur": 451.1,
+      "amount_eur": 232.34,
+      "pnl_pct": 3.63,
       "stop_loss_eur": 421.5741,
       "high_price_eur": 467.3
     }
   },
   "totals": {
-    "balance_eur": 4422.79,
+    "balance_eur": 4369.14,
     "initial_eur": 5000,
-    "pnl_eur": -577.21,
-    "pnl_pct": -11.54
+    "pnl_eur": -630.86,
+    "pnl_pct": -12.62
   }
 }
