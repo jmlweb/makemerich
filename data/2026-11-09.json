@@ -2,14 +2,14 @@
   "date": "2026-11-09",
   "day": 259,
   "balance": {
-    "total": 4408.66,
+    "total": 4450.41,
     "currency": "EUR"
   },
   "change": {
     "absolute": 0,
     "percentage": 0
   },
-  "totalReturn": -11.83,
+  "totalReturn": -10.99,
   "positions": [
     {
       "asset": "CASH",
@@ -34,10 +34,10 @@
       "description": "Invesco NASDAQ-100 UCITS",
       "units": 3.385101,
       "entryPriceEUR": 524.6,
-      "currentPriceEUR": 594.3,
-      "value": 2011.77,
-      "pnlPercent": 13.29,
-      "change24h": 0.2699510713682991
+      "currentPriceEUR": 605.3,
+      "value": 2049,
+      "pnlPercent": 15.38,
+      "change24h": 2.125864687025461
     },
     {
       "asset": "ITX",
@@ -45,10 +45,10 @@
       "description": "Inditex — Fashion Retail",
       "units": 19.555182,
       "entryPriceEUR": 53.46,
-      "currentPriceEUR": 59.54,
-      "value": 1164.32,
-      "pnlPercent": 11.37,
-      "change24h": 0.8468834688346885
+      "currentPriceEUR": 59.66,
+      "value": 1166.66,
+      "pnlPercent": 11.6,
+      "change24h": 1.050135501355009
     },
     {
       "asset": "TTE",
@@ -56,10 +56,10 @@
       "description": "TotalEnergies — Oil & Gas",
       "units": 1.581829,
       "entryPriceEUR": 80.9,
-      "currentPriceEUR": 78.29,
-      "value": 123.84,
-      "pnlPercent": -3.23,
-      "change24h": -1.8060955725573782
+      "currentPriceEUR": 78.75,
+      "value": 124.57,
+      "pnlPercent": -2.66,
+      "change24h": -1.2291483757682227
     },
     {
       "asset": "ALV",
@@ -67,14 +67,14 @@
       "description": "Allianz — Insurance & Asset Management",
       "units": 0.515047,
       "entryPriceEUR": 435.3,
-      "currentPriceEUR": 454.2,
-      "value": 233.93,
-      "pnlPercent": 4.34,
-      "change24h": -2.343582025370895
+      "currentPriceEUR": 457,
+      "value": 235.38,
+      "pnlPercent": 4.99,
+      "change24h": -1.741560954633417
     }
   ],
   "metadata": {
-    "generatedAt": "2026-11-09T14:30:06.431Z",
+    "generatedAt": "2026-11-09T17:00:05.935Z",
     "eurUsd": 0.9009009009009008
   }
 }
