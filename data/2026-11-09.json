@@ -2,14 +2,14 @@
   "date": "2026-11-09",
   "day": 259,
   "balance": {
-    "total": 4405.57,
+    "total": 4387.04,
     "currency": "EUR"
   },
   "change": {
     "absolute": 0,
     "percentage": 0
   },
-  "totalReturn": -11.89,
+  "totalReturn": -12.26,
   "positions": [
     {
       "asset": "CASH",
@@ -23,10 +23,10 @@
       "description": "Lyxor Smart Overnight Return (€STR)",
       "units": 3.0311,
       "entryPriceEUR": 140.5,
-      "currentPriceEUR": 150.694,
-      "value": 456.77,
-      "pnlPercent": 7.26,
-      "change24h": -0.007299027902209019
+      "currentPriceEUR": 150.722,
+      "value": 456.85,
+      "pnlPercent": 7.28,
+      "change24h": 0.01128031584884105
     },
     {
       "asset": "EQQQ",
@@ -34,10 +34,10 @@
       "description": "Invesco NASDAQ-100 UCITS",
       "units": 3.385101,
       "entryPriceEUR": 524.6,
-      "currentPriceEUR": 596.1,
-      "value": 2017.86,
-      "pnlPercent": 13.63,
-      "change24h": 0.5736460266576644
+      "currentPriceEUR": 590.7,
+      "value": 1999.58,
+      "pnlPercent": 12.6,
+      "change24h": -0.3374388392103931
     },
     {
       "asset": "ITX",
@@ -45,10 +45,10 @@
       "description": "Inditex — Fashion Retail",
       "units": 19.555182,
       "entryPriceEUR": 53.46,
-      "currentPriceEUR": 59.04,
-      "value": 1154.54,
-      "pnlPercent": 10.44,
-      "change24h": 0
+      "currentPriceEUR": 59,
+      "value": 1153.76,
+      "pnlPercent": 10.36,
+      "change24h": -0.06775067750677363
     },
     {
       "asset": "TTE",
@@ -56,10 +56,10 @@
       "description": "TotalEnergies — Oil & Gas",
       "units": 1.581829,
       "entryPriceEUR": 80.9,
-      "currentPriceEUR": 79.73,
-      "value": 126.12,
-      "pnlPercent": -1.45,
-      "change24h": 0
+      "currentPriceEUR": 78.97,
+      "value": 124.92,
+      "pnlPercent": -2.39,
+      "change24h": -0.9532171077386242
     },
     {
       "asset": "ALV",
@@ -67,14 +67,14 @@
       "description": "Allianz — Insurance & Asset Management",
       "units": 0.515047,
       "entryPriceEUR": 435.3,
-      "currentPriceEUR": 451.1,
-      "value": 232.34,
-      "pnlPercent": 3.63,
-      "change24h": -3.0101053536873787
+      "currentPriceEUR": 454.3,
+      "value": 233.99,
+      "pnlPercent": 4.36,
+      "change24h": -2.322081272844552
     }
   ],
   "metadata": {
-    "generatedAt": "2026-11-09T08:00:17.922Z",
+    "generatedAt": "2026-11-09T11:00:14.827Z",
     "eurUsd": 0.9009009009009008
   }
 }
