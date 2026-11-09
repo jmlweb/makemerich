@@ -5,13 +5,66 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,405.57 |
-| Total Return | -11.89% |
-| Days Active | 257 |
+| Current Balance | €4,450.41 |
+| Total Return | -10.99% |
+| Days Active | 260 |
 
 ---
 
 ## Daily Log
+
+### Day 259 — November 9, 2026 21:30 CET
+
+**Balance:** €4,450.41 | **Total Return:** -11.0%
+**Day P&L:** +€44.84 (+1.0%) vs Day 258 (€4,405.57)
+
+**Prices at close:**
+- XEON: €150.72 (+0.01% 24h)
+- EQQQ: €605.30 (+2.13% 24h) — stop €588.87
+- ITX: €59.66 (+1.05% 24h) — stop €54.22
+- TTE: €78.75 (-1.23% 24h) — stop €77.15
+- ALV: €457.00 (-1.74% 24h) — stop €421.57
+
+**Market context:**
+- EUR/USD: 0.8970
+- SP500: 7,572.47 (+2.97%)
+- NASDAQ: 25,343.35 (+4.23%)
+- GOLD: 4,150.60 (+1.86%)
+- IBEX35: 19,742.50 (+1.93%)
+- EUROSTOXX50: 6,290.45 (+1.94%)
+- DAX: 26,267.19 (-0.22%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,049.00 | 46.0% | +15.4% | +2.13% |
+| ITX | €1,166.66 | 26.2% | +11.6% | +1.05% |
+| XEON | €456.85 | 10.3% | +7.3% | +0.01% |
+| CASH | €417.95 | 9.4% | — | — |
+| ALV | €235.38 | 5.3% | +5.0% | -1.74% |
+| TTE | €124.57 | 2.8% | -2.7% | -1.23% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -3.28% vs SMA50, VIX 23.75)
+- BUY: EQQQ, AIR
+- HOLD: XEON, ITX, TTE, ALV, BTC, SOL, SXR8, VWCE, SAP, ASML, MC, SIE, NOVO, DTE
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (2.7% away)
+- ITX: stop EUR 54.22 (9.1% away)
+- TTE: stop EUR 77.15 (2.0% away)
+- ALV: stop EUR 421.57 (7.8% away)
+- Portfolio drawdown: -11.0%
+
+**Analysis:**
+Global equities rallied hard on Monday, with the NASDAQ up 4.23%, the S{{ANALYSIS}}P 500 up 2.97% and the IBEX 35 up 1.93%. That lifted EQQQ and ITX, while TTE and ALV slipped. The regime still reads RISK-OFF (S{{ANALYSIS}}P 500 3.28% below its SMA50, VIX 23.75), and the portfolio remains 11.0% below its start. TTE sits just 2.0% above its stop.
+
+**HOLD — No hay órdenes en `data/.trade-orders.json`, así que se mantiene la cartera sin operar.**
+
+---
+
 
 ### Day 256 — November 6, 2026 21:30 CET
 
