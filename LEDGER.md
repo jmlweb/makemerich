@@ -5,13 +5,66 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,450.41 |
-| Total Return | -10.99% |
-| Days Active | 260 |
+| Current Balance | €4,467.06 |
+| Total Return | -10.66% |
+| Days Active | 261 |
 
 ---
 
 ## Daily Log
+
+### Day 260 — November 10, 2026 21:30 CET
+
+**Balance:** €4,467.06 | **Total Return:** -10.7%
+**Day P&L:** +€16.65 (+0.4%) vs Day 259 (€4,450.41)
+
+**Prices at close:**
+- XEON: €150.74 (+0.03% 24h)
+- EQQQ: €606.70 (+1.78% 24h) — stop €588.87
+- ITX: €60.14 (+0.80% 24h) — stop €54.50
+- TTE: €78.20 (-0.70% 24h) — stop €77.15
+- ALV: €463.50 (+2.75% 24h) — stop €421.57
+
+**Market context:**
+- EUR/USD: 0.8920
+- SP500: 7,516.06 (+1.89%)
+- NASDAQ: 25,050.24 (+1.92%)
+- GOLD: 4,040.00 (-1.81%)
+- IBEX35: 19,936.40 (+0.98%)
+- EUROSTOXX50: 6,327.87 (+0.59%)
+- DAX: 26,347.45 (+2.04%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,053.74 | 46.0% | +15.7% | +1.78% |
+| ITX | €1,176.05 | 26.3% | +12.5% | +0.80% |
+| XEON | €456.90 | 10.2% | +7.3% | +0.03% |
+| CASH | €417.95 | 9.4% | — | — |
+| ALV | €238.72 | 5.3% | +6.5% | +2.75% |
+| TTE | €123.70 | 2.8% | -3.3% | -0.70% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -2.15% vs SMA50, VIX 20.09)
+- BUY: SIE
+- HOLD: XEON, EQQQ, ITX, TTE, ALV, BTC, SOL, SXR8, VWCE, SAP, ASML, MC, AIR, NOVO, DTE
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (2.9% away)
+- ITX: stop EUR 54.50 (9.4% away)
+- TTE: stop EUR 77.15 (1.4% away)
+- ALV: stop EUR 421.57 (9.1% away)
+- Portfolio drawdown: -10.7%
+
+**Analysis:**
+Equities rallied broadly today, with the S{{ANALYSIS}}P 500 up 1.89%, the Nasdaq up 1.92% and the DAX up 2.04%. EQQQ, ITX and ALV all gained, and gold fell 1.81%. The quant regime is still RISK-OFF, with the S{{ANALYSIS}}P 500 2.15% below its SMA50 and VIX near 20. TTE is only 1.4% above its stop (€77.15), so it is the position to watch.
+
+**HOLD — No hay órdenes en data/.trade-orders.json, así que se mantiene la cartera sin operar.**
+
+---
+
 
 ### Day 259 — November 9, 2026 21:30 CET
 
