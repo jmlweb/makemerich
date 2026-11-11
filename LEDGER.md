@@ -5,13 +5,65 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,467.06 |
-| Total Return | -10.66% |
-| Days Active | 261 |
+| Current Balance | €4,534.82 |
+| Total Return | -9.30% |
+| Days Active | 262 |
 
 ---
 
 ## Daily Log
+
+### Day 261 — November 11, 2026 21:30 CET
+
+**Balance:** €4,534.82 | **Total Return:** -9.3%
+**Day P&L:** +€67.76 (+1.5%) vs Day 260 (€4,467.06)
+
+**Prices at close:**
+- XEON: €150.74 (+0.01% 24h)
+- EQQQ: €626.50 (+3.50% 24h) — stop €588.87
+- ITX: €60.08 (-0.10% 24h) — stop €54.50
+- TTE: €79.37 (+1.50% 24h) — stop €77.15
+- ALV: €463.60 (+1.44% 24h) — stop €421.57
+
+**Market context:**
+- EUR/USD: 0.8940
+- SP500: 7,624.03 (+0.98%)
+- NASDAQ: 25,494.48 (+0.96%)
+- GOLD: 3,991.00 (-0.97%)
+- IBEX35: 20,027.90 (+0.46%)
+- EUROSTOXX50: 6,393.39 (+1.04%)
+- DAX: 26,662.77 (+1.51%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,120.77 | 46.8% | +19.4% | +3.50% |
+| ITX | €1,174.88 | 25.9% | +12.4% | -0.10% |
+| XEON | €456.90 | 10.1% | +7.3% | +0.01% |
+| CASH | €417.95 | 9.2% | — | — |
+| ALV | €238.78 | 5.3% | +6.5% | +1.44% |
+| TTE | €125.55 | 2.8% | -1.9% | +1.50% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -1.09% vs SMA50, VIX 18.62)
+- BUY: SIE
+- HOLD: XEON, EQQQ, ITX, TTE, ALV, BTC, SOL, SXR8, VWCE, SAP, ASML, MC, AIR, NOVO, DTE
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (6.0% away)
+- ITX: stop EUR 54.50 (9.3% away)
+- TTE: stop EUR 77.15 (2.8% away)
+- ALV: stop EUR 421.57 (9.1% away)
+
+**Analysis:**
+Equities rallied broadly (SP500 +0.98%, DAX +1.51%, NASDAQ +0.96%), pushing EQQQ up 3.50% and lifting the portfolio €67.76 on the day. The quant regime still reads RISK-OFF (SP500 -1.09% vs SMA50), and gold slipped 0.97% as risk appetite returned. TTE sits only 2.8% above its stop, while EQQQ at 46.8% of the portfolio remains the main concentration risk.
+
+**HOLD — No hay órdenes en trade-orders.json; la señal BUY de SIE no generó orden ejecutable, así que se mantiene la cartera.**
+
+---
+
 
 ### Day 260 — November 10, 2026 21:30 CET
 
