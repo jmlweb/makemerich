@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-11T08:00:17.016Z",
+  "last_updated": "2026-11-11T11:00:15.108Z",
   "holdings": {
     "CASH": {
       "amount_eur": 417.95
@@ -7,53 +7,53 @@
     "XEON": {
       "units": 3.0311,
       "entry_price_eur": 140.5,
-      "current_price_eur": 150.737,
-      "amount_eur": 456.9,
-      "pnl_pct": 7.29,
+      "current_price_eur": 150.764,
+      "amount_eur": 456.98,
+      "pnl_pct": 7.31,
       "stop_loss_eur": null,
       "note": "Lyxor Smart Overnight Return UCITS ETF — money market EUR, ~3.5% APY"
     },
     "EQQQ": {
       "units": 3.385101,
       "entry_price_eur": 524.6,
-      "current_price_eur": 606.7,
-      "amount_eur": 2053.74,
-      "pnl_pct": 15.65,
+      "current_price_eur": 619,
+      "amount_eur": 2095.38,
+      "pnl_pct": 17.99,
       "stop_loss_eur": 588.87,
       "high_price_eur": 654.3
     },
     "ITX": {
       "units": 19.555182,
       "entry_price_eur": 53.46,
-      "current_price_eur": 60.14,
-      "amount_eur": 1176.05,
-      "pnl_pct": 12.5,
+      "current_price_eur": 59.78,
+      "amount_eur": 1169.01,
+      "pnl_pct": 11.82,
       "stop_loss_eur": 54.504,
       "high_price_eur": 60.56
     },
     "TTE": {
       "units": 1.581829,
       "entry_price_eur": 80.9,
-      "current_price_eur": 78.2,
-      "amount_eur": 123.7,
-      "pnl_pct": -3.34,
+      "current_price_eur": 79.51,
+      "amount_eur": 125.77,
+      "pnl_pct": -1.72,
       "stop_loss_eur": 77.148,
       "high_price_eur": 85.72
     },
     "ALV": {
       "units": 0.515047,
       "entry_price_eur": 435.3,
-      "current_price_eur": 463.5,
-      "amount_eur": 238.72,
-      "pnl_pct": 6.48,
+      "current_price_eur": 460.4,
+      "amount_eur": 237.13,
+      "pnl_pct": 5.77,
       "stop_loss_eur": 421.5741,
       "high_price_eur": 467.3
     }
   },
   "totals": {
-    "balance_eur": 4467.06,
+    "balance_eur": 4502.22,
     "initial_eur": 5000,
-    "pnl_eur": -532.94,
-    "pnl_pct": -10.66
+    "pnl_eur": -497.78,
+    "pnl_pct": -9.96
   }
 }
