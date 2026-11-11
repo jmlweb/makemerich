@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-11T14:30:06.078Z",
+  "last_updated": "2026-11-11T17:00:06.539Z",
   "holdings": {
     "CASH": {
       "amount_eur": 417.95
@@ -7,8 +7,8 @@
     "XEON": {
       "units": 3.0311,
       "entry_price_eur": 140.5,
-      "current_price_eur": 150.745,
-      "amount_eur": 456.92,
+      "current_price_eur": 150.739,
+      "amount_eur": 456.9,
       "pnl_pct": 7.29,
       "stop_loss_eur": null,
       "note": "Lyxor Smart Overnight Return UCITS ETF — money market EUR, ~3.5% APY"
@@ -16,44 +16,44 @@
     "EQQQ": {
       "units": 3.385101,
       "entry_price_eur": 524.6,
-      "current_price_eur": 622.3,
-      "amount_eur": 2106.55,
-      "pnl_pct": 18.62,
+      "current_price_eur": 626.5,
+      "amount_eur": 2120.77,
+      "pnl_pct": 19.42,
       "stop_loss_eur": 588.87,
       "high_price_eur": 654.3
     },
     "ITX": {
       "units": 19.555182,
       "entry_price_eur": 53.46,
-      "current_price_eur": 59.92,
-      "amount_eur": 1171.75,
-      "pnl_pct": 12.08,
+      "current_price_eur": 60.08,
+      "amount_eur": 1174.88,
+      "pnl_pct": 12.38,
       "stop_loss_eur": 54.504,
       "high_price_eur": 60.56
     },
     "TTE": {
       "units": 1.581829,
       "entry_price_eur": 80.9,
-      "current_price_eur": 79.38,
-      "amount_eur": 125.57,
-      "pnl_pct": -1.88,
+      "current_price_eur": 79.37,
+      "amount_eur": 125.55,
+      "pnl_pct": -1.89,
       "stop_loss_eur": 77.148,
       "high_price_eur": 85.72
     },
     "ALV": {
       "units": 0.515047,
       "entry_price_eur": 435.3,
-      "current_price_eur": 462.7,
-      "amount_eur": 238.31,
-      "pnl_pct": 6.29,
+      "current_price_eur": 463.6,
+      "amount_eur": 238.78,
+      "pnl_pct": 6.5,
       "stop_loss_eur": 421.5741,
       "high_price_eur": 467.3
     }
   },
   "totals": {
-    "balance_eur": 4517.05,
+    "balance_eur": 4534.82,
     "initial_eur": 5000,
-    "pnl_eur": -482.95,
-    "pnl_pct": -9.66
+    "pnl_eur": -465.18,
+    "pnl_pct": -9.3
   }
 }

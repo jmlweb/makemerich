@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-11-11T14:30:06.142Z",
-  "balance": 4517.05,
-  "totalReturn": -9.66,
+  "generatedAt": "2026-11-11T17:00:06.601Z",
+  "balance": 4534.82,
+  "totalReturn": -9.3,
   "alerts": [
     {
       "asset": "EQQQ",
       "type": "STOP_LOSS",
-      "currentPrice": 622.3,
+      "currentPrice": 626.5,
       "triggerPrice": 588.87,
       "currency": "EUR",
-      "distancePct": 5.37,
+      "distancePct": 6.01,
       "status": "ACTIVE"
     },
     {
       "asset": "ITX",
       "type": "STOP_LOSS",
-      "currentPrice": 59.92,
+      "currentPrice": 60.08,
       "triggerPrice": 54.504,
       "currency": "EUR",
-      "distancePct": 9.04,
+      "distancePct": 9.28,
       "status": "ACTIVE"
     },
     {
       "asset": "TTE",
       "type": "STOP_LOSS",
-      "currentPrice": 79.38,
+      "currentPrice": 79.37,
       "triggerPrice": 77.148,
       "currency": "EUR",
-      "distancePct": 2.81,
+      "distancePct": 2.8,
       "status": "NEAR"
     },
     {
       "asset": "ALV",
       "type": "STOP_LOSS",
-      "currentPrice": 462.7,
+      "currentPrice": 463.6,
       "triggerPrice": 421.5741,
       "currency": "EUR",
-      "distancePct": 8.89,
+      "distancePct": 9.07,
       "status": "ACTIVE"
     }
   ]
