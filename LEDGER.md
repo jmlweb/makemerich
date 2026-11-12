@@ -5,13 +5,64 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,534.82 |
-| Total Return | -9.30% |
-| Days Active | 262 |
+| Current Balance | €4,541.08 |
+| Total Return | -9.18% |
+| Days Active | 263 |
 
 ---
 
 ## Daily Log
+
+### Day 262 — November 12, 2026 21:30 CET
+
+**Balance:** €4,541.08 | **Total Return:** -9.2%
+**Day P&L:** +€6.26 (+0.1%) vs Day 261 (€4,534.82)
+
+**Prices at close:**
+- XEON: €150.78 (+0.03% 24h)
+- EQQQ: €628.70 (+3.63% 24h) — stop €588.87
+- ITX: €59.68 (-0.67% 24h) — stop €54.50
+- TTE: €80.63 (+1.59% 24h) — stop €77.15
+- ALV: €472.40 (+1.92% 24h) — stop €425.39
+
+**Market context:**
+- EUR/USD: 0.9000
+- SP500: 7,594.87 (+0.98%)
+- NASDAQ: 25,339.84 (+1.09%)
+- GOLD: 3,890.00 (-2.76%)
+- IBEX35: 19,965.50 (-0.31%)
+- EUROSTOXX50: 6,398.98 (+0.09%)
+- DAX: 26,771.88 (+1.61%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,128.21 | 46.9% | +19.8% | +3.63% |
+| ITX | €1,167.05 | 25.7% | +11.6% | -0.67% |
+| XEON | €457.02 | 10.1% | +7.3% | +0.03% |
+| CASH | €417.95 | 9.2% | — | — |
+| ALV | €243.31 | 5.4% | +8.5% | +1.92% |
+| TTE | €127.54 | 2.8% | -0.3% | +1.59% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -1.49% vs SMA50, VIX 18.26)
+- HOLD: XEON, EQQQ, ITX, TTE, ALV, BTC, SOL, SXR8, VWCE, SAP, ASML, MC, SIE, AIR, NOVO, DTE
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (6.3% away)
+- ITX: stop EUR 54.50 (8.7% away)
+- TTE: stop EUR 77.15 (4.3% away)
+- ALV: stop EUR 425.39 (9.9% away)
+
+**Analysis:**
+US equities rallied with SP500 +0.98% and NASDAQ +1.09%, lifting EQQQ +3.63%, while gold fell 2.76% and DAX gained 1.61%. The quant regime stays RISK-OFF (SP500 still 1.49% below its SMA50, VIX 18.26), so the bounce has not yet changed the trend picture. All stops sit 4.3%–9.9% away, and TTE is the closest at 4.3%.
+
+**HOLD — No hay órdenes de trade de las señales cuantitativas, todas las posiciones se mantienen y ningún stop está cerca de activarse.**
+
+---
+
 
 ### Day 261 — November 11, 2026 21:30 CET
 
