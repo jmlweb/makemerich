@@ -5,13 +5,65 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,541.08 |
-| Total Return | -9.18% |
-| Days Active | 263 |
+| Current Balance | €4,500.58 |
+| Total Return | -9.99% |
+| Days Active | 264 |
 
 ---
 
 ## Daily Log
+
+### Day 263 — November 13, 2026 21:30 CET
+
+**Balance:** €4,500.58 | **Total Return:** -10.0%
+**Day P&L:** €40.50 (-0.9%) vs Day 262 (€4,541.08)
+
+**Prices at close:**
+- XEON: €150.79 (+0.04% 24h)
+- EQQQ: €615.50 (-1.76% 24h) — stop €588.87
+- ITX: €59.64 (-0.07% 24h) — stop €54.50
+- TTE: €82.17 (+1.91% 24h) — stop €77.15
+- ALV: €477.20 (+2.93% 24h) — stop €429.48
+
+**Market context:**
+- EUR/USD: 0.9030
+- SP500: 7,550.22 (-0.91%)
+- NASDAQ: 25,106.94 (-1.41%)
+- GOLD: 3,879.60 (-0.15%)
+- IBEX35: 20,020.10 (+0.27%)
+- EUROSTOXX50: 6,386.86 (-0.19%)
+- DAX: 26,749.95 (+0.33%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,083.53 | 46.3% | +17.3% | -1.76% |
+| ITX | €1,166.27 | 25.9% | +11.6% | -0.07% |
+| XEON | €457.07 | 10.2% | +7.3% | +0.04% |
+| CASH | €417.95 | 9.3% | — | — |
+| ALV | €245.78 | 5.5% | +9.6% | +2.93% |
+| TTE | €129.98 | 2.9% | +1.6% | +1.91% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -0.62% vs SMA50, VIX 18.35)
+- BUY: BTC, SXR8, SIE
+- HOLD: XEON, EQQQ, ITX, TTE, ALV, SOL, VWCE, SAP, ASML, MC, AIR, NOVO, DTE
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (4.3% away)
+- ITX: stop EUR 54.50 (8.6% away)
+- TTE: stop EUR 77.15 (6.1% away)
+- ALV: stop EUR 429.48 (10.0% away)
+
+**Analysis:**
+US equities sold off, with the SP500 down 0.91% and the NASDAQ down 1.41%, which pulled EQQQ down 1.76%. European indices held flat to slightly higher, and ALV (+2.93%) and TTE (+1.91%) rose. The regime stays RISK-OFF with VIX at 18.35, and every stop is still 4% or more away.
+
+**HOLD — No hay órdenes en el archivo de órdenes de hoy, así que se mantienen las posiciones y los stops activos.**
+
+---
+
 
 ### Day 262 — November 12, 2026 21:30 CET
 
