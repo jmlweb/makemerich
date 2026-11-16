@@ -5,13 +5,66 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,500.58 |
-| Total Return | -9.99% |
-| Days Active | 264 |
+| Current Balance | €4,496.23 |
+| Total Return | -10.08% |
+| Days Active | 267 |
 
 ---
 
 ## Daily Log
+
+### Day 266 — November 16, 2026 21:30 CET
+
+**Balance:** €4,496.23 | **Total Return:** -10.1%
+**Day P&L:** €4.35 (-0.1%) vs Day 265 (€4,500.58)
+
+**Prices at close:**
+- XEON: €150.80 (+0.02% 24h)
+- EQQQ: €610.80 (-2.85% 24h) — stop €588.87
+- ITX: €60.30 (+1.11% 24h) — stop €54.50
+- TTE: €81.96 (-0.26% 24h) — stop €77.15
+- ALV: €475.20 (+0.59% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9070
+- SP500: 7,412.67 (-2.37%)
+- NASDAQ: 24,507.93 (-3.38%)
+- GOLD: 3,863.10 (-0.60%)
+- IBEX35: 19,946.60 (-0.37%)
+- EUROSTOXX50: 6,348.35 (-0.60%)
+- DAX: 26,598.64 (-0.65%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,067.62 | 46.0% | +16.4% | -2.85% |
+| ITX | €1,179.18 | 26.2% | +12.8% | +1.11% |
+| XEON | €457.09 | 10.2% | +7.3% | +0.02% |
+| CASH | €417.95 | 9.3% | — | — |
+| ALV | €244.75 | 5.4% | +9.2% | +0.59% |
+| TTE | €129.65 | 2.9% | +1.3% | -0.26% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -1.95% vs SMA50, VIX 20.02)
+- BUY: SXR8, SIE
+- HOLD: XEON, EQQQ, ITX, TTE, ALV, BTC, SOL, VWCE, SAP, ASML, MC, AIR, NOVO, DTE
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (3.6% away)
+- ITX: stop EUR 54.50 (9.6% away)
+- TTE: stop EUR 77.15 (5.9% away)
+- ALV: stop EUR 429.75 (9.6% away)
+- Portfolio drawdown: -10.1%
+
+**Analysis:**
+Risk-off day: Nasdaq fell 3.38% and the S{{ANALYSIS}}P 500 fell 2.37%, while European indices lost only 0.4–0.65%. EQQQ dropped 2.85% to €610.80, 3.6% above its €588.87 stop, and the portfolio is at -10.1% from start. The quant model stays in RISK-OFF, with BUY signals for SXR8 and SIE but no orders generated.
+
+**HOLD — No hay órdenes en trade-orders.json, así que se mantiene la posición sin operar.**
+
+---
+
 
 ### Day 263 — November 13, 2026 21:30 CET
 
