@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-17T08:00:17.450Z",
+  "last_updated": "2026-11-17T11:00:15.293Z",
   "holdings": {
     "CASH": {
       "amount_eur": 417.95
@@ -7,53 +7,53 @@
     "XEON": {
       "units": 3.0311,
       "entry_price_eur": 140.5,
-      "current_price_eur": 150.799,
-      "amount_eur": 457.09,
-      "pnl_pct": 7.33,
+      "current_price_eur": 150.825,
+      "amount_eur": 457.17,
+      "pnl_pct": 7.35,
       "stop_loss_eur": null,
       "note": "Lyxor Smart Overnight Return UCITS ETF — money market EUR, ~3.5% APY"
     },
     "EQQQ": {
       "units": 3.385101,
       "entry_price_eur": 524.6,
-      "current_price_eur": 610.8,
-      "amount_eur": 2067.62,
-      "pnl_pct": 16.43,
+      "current_price_eur": 603.3,
+      "amount_eur": 2042.23,
+      "pnl_pct": 15,
       "stop_loss_eur": 588.87,
       "high_price_eur": 654.3
     },
     "ITX": {
       "units": 19.555182,
       "entry_price_eur": 53.46,
-      "current_price_eur": 60.3,
-      "amount_eur": 1179.18,
-      "pnl_pct": 12.79,
+      "current_price_eur": 60.06,
+      "amount_eur": 1174.48,
+      "pnl_pct": 12.35,
       "stop_loss_eur": 54.504,
       "high_price_eur": 60.56
     },
     "TTE": {
       "units": 1.581829,
       "entry_price_eur": 80.9,
-      "current_price_eur": 81.96,
-      "amount_eur": 129.65,
-      "pnl_pct": 1.31,
+      "current_price_eur": 82.32,
+      "amount_eur": 130.22,
+      "pnl_pct": 1.76,
       "stop_loss_eur": 77.148,
       "high_price_eur": 85.72
     },
     "ALV": {
       "units": 0.515047,
       "entry_price_eur": 435.3,
-      "current_price_eur": 475.2,
-      "amount_eur": 244.75,
-      "pnl_pct": 9.17,
+      "current_price_eur": 473.9,
+      "amount_eur": 244.08,
+      "pnl_pct": 8.87,
       "stop_loss_eur": 429.75,
       "high_price_eur": 477.5
     }
   },
   "totals": {
-    "balance_eur": 4496.23,
+    "balance_eur": 4466.13,
     "initial_eur": 5000,
-    "pnl_eur": -503.77,
-    "pnl_pct": -10.08
+    "pnl_eur": -533.87,
+    "pnl_pct": -10.68
   }
 }
