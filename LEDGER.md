@@ -5,13 +5,66 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,496.23 |
-| Total Return | -10.08% |
-| Days Active | 267 |
+| Current Balance | €4,422.49 |
+| Total Return | -11.55% |
+| Days Active | 268 |
 
 ---
 
 ## Daily Log
+
+### Day 267 — November 17, 2026 21:30 CET
+
+**Balance:** €4,422.49 | **Total Return:** -11.6%
+**Day P&L:** €73.74 (-1.6%) vs Day 266 (€4,496.23)
+
+**Prices at close:**
+- XEON: €150.81 (+0.01% 24h)
+- EQQQ: €594.60 (-3.40% 24h) — stop €588.87
+- ITX: €59.56 (-1.23% 24h) — stop €54.50
+- TTE: €81.98 (+0.02% 24h) — stop €77.15
+- ALV: €466.50 (-2.24% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9090
+- SP500: 7,319.21 (-3.21%)
+- NASDAQ: 24,222.20 (-3.64%)
+- GOLD: 3,849.20 (-0.10%)
+- IBEX35: 19,625.30 (-1.61%)
+- EUROSTOXX50: 6,212.11 (-2.15%)
+- DAX: 26,045.37 (-2.63%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,012.78 | 45.5% | +13.3% | -3.40% |
+| ITX | €1,164.71 | 26.3% | +11.4% | -1.23% |
+| XEON | €457.11 | 10.3% | +7.3% | +0.01% |
+| CASH | €417.95 | 9.5% | — | — |
+| ALV | €240.27 | 5.4% | +7.2% | -2.24% |
+| TTE | €129.68 | 2.9% | +1.3% | +0.02% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -3.31% vs SMA50, VIX 23.49)
+- BUY: SIE, AIR
+- HOLD: XEON, EQQQ, ITX, TTE, ALV, BTC, SOL, SXR8, VWCE, SAP, ASML, MC, NOVO, DTE
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (1.0% away)
+- ITX: stop EUR 54.50 (8.5% away)
+- TTE: stop EUR 77.15 (5.9% away)
+- ALV: stop EUR 429.75 (7.9% away)
+- Portfolio drawdown: -11.6%
+
+**Analysis:**
+Risk-off selloff hit global equities: SP500 -3.21%, NASDAQ -3.64%, EUROSTOXX50 -2.15%. EQQQ fell 3.40% to €594.60, now only 1.0% above its €588.87 stop, and the portfolio is down 11.6% from start. The quant regime is RISK-OFF, and the SIE and AIR BUY signals produced no orders.
+
+**HOLD — No hay órdenes en execute-signals.js, así que se mantiene la cartera y el stop de EQQQ sigue vigilado por stoploss-watch.**
+
+---
+
 
 ### Day 266 — November 16, 2026 21:30 CET
 
