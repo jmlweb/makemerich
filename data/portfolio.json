@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-17T11:00:15.293Z",
+  "last_updated": "2026-11-17T14:30:07.435Z",
   "holdings": {
     "CASH": {
       "amount_eur": 417.95
@@ -7,53 +7,53 @@
     "XEON": {
       "units": 3.0311,
       "entry_price_eur": 140.5,
-      "current_price_eur": 150.825,
-      "amount_eur": 457.17,
-      "pnl_pct": 7.35,
+      "current_price_eur": 150.81,
+      "amount_eur": 457.12,
+      "pnl_pct": 7.34,
       "stop_loss_eur": null,
       "note": "Lyxor Smart Overnight Return UCITS ETF — money market EUR, ~3.5% APY"
     },
     "EQQQ": {
       "units": 3.385101,
       "entry_price_eur": 524.6,
-      "current_price_eur": 603.3,
-      "amount_eur": 2042.23,
-      "pnl_pct": 15,
+      "current_price_eur": 607.1,
+      "amount_eur": 2055.09,
+      "pnl_pct": 15.73,
       "stop_loss_eur": 588.87,
       "high_price_eur": 654.3
     },
     "ITX": {
       "units": 19.555182,
       "entry_price_eur": 53.46,
-      "current_price_eur": 60.06,
-      "amount_eur": 1174.48,
-      "pnl_pct": 12.35,
+      "current_price_eur": 59.66,
+      "amount_eur": 1166.66,
+      "pnl_pct": 11.6,
       "stop_loss_eur": 54.504,
       "high_price_eur": 60.56
     },
     "TTE": {
       "units": 1.581829,
       "entry_price_eur": 80.9,
-      "current_price_eur": 82.32,
-      "amount_eur": 130.22,
-      "pnl_pct": 1.76,
+      "current_price_eur": 82.41,
+      "amount_eur": 130.36,
+      "pnl_pct": 1.87,
       "stop_loss_eur": 77.148,
       "high_price_eur": 85.72
     },
     "ALV": {
       "units": 0.515047,
       "entry_price_eur": 435.3,
-      "current_price_eur": 473.9,
-      "amount_eur": 244.08,
-      "pnl_pct": 8.87,
+      "current_price_eur": 468.9,
+      "amount_eur": 241.51,
+      "pnl_pct": 7.72,
       "stop_loss_eur": 429.75,
       "high_price_eur": 477.5
     }
   },
   "totals": {
-    "balance_eur": 4466.13,
+    "balance_eur": 4468.69,
     "initial_eur": 5000,
-    "pnl_eur": -533.87,
-    "pnl_pct": -10.68
+    "pnl_eur": -531.31,
+    "pnl_pct": -10.63
   }
 }
