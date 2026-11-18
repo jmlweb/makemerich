@@ -5,13 +5,67 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,422.49 |
-| Total Return | -11.55% |
-| Days Active | 268 |
+| Current Balance | €4,436.68 |
+| Total Return | -11.27% |
+| Days Active | 269 |
 
 ---
 
 ## Daily Log
+
+### Day 268 — November 18, 2026 21:30 CET
+
+**Balance:** €4,436.68 | **Total Return:** -11.3%
+**Day P&L:** +€14.19 (+0.3%) vs Day 267 (€4,422.49)
+
+**Prices at close:**
+- XEON: €150.81 (+0.01% 24h)
+- EQQQ: €601.70 (-1.49% 24h) — stop €588.87
+- ITX: €59.36 (-0.34% 24h) — stop €54.50
+- TTE: €79.81 (-2.65% 24h) — stop €77.15
+- ALV: €461.60 (-2.86% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9090
+- SP500: 7,317.75 (-1.33%)
+- NASDAQ: 24,381.05 (-0.53%)
+- GOLD: 3,728.20 (-3.52%)
+- IBEX35: 19,373.30 (-1.28%)
+- EUROSTOXX50: 6,154.39 (-0.93%)
+- DAX: 25,736.24 (-3.24%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,036.82 | 45.9% | +14.7% | -1.49% |
+| ITX | €1,160.80 | 26.2% | +11.0% | -0.34% |
+| XEON | €457.13 | 10.3% | +7.3% | +0.01% |
+| CASH | €417.95 | 9.4% | — | — |
+| ALV | €237.75 | 5.4% | +6.0% | -2.86% |
+| TTE | €126.25 | 2.8% | -1.4% | -2.65% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -3.85% vs SMA50, VIX 23.63)
+- BUY: AIR
+- HOLD: XEON, EQQQ, ITX, TTE, ALV, BTC, SOL, SXR8, VWCE, SAP, ASML, SIE, NOVO, DTE
+- SELL: MC
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (2.1% away)
+- ITX: stop EUR 54.50 (8.2% away)
+- TTE: stop EUR 77.15 (3.3% away)
+- ALV: stop EUR 429.75 (6.9% away)
+- Portfolio drawdown: -11.3%
+
+**Analysis:**
+Risk-off session: the DAX fell 3.24%, gold fell 3.52% and the S{{ANALYSIS}}P 500 fell 1.33%, with the VIX at 23.63 and the S{{ANALYSIS}}P 500 3.85% below its SMA50. The portfolio gained 0.3% on the day, helped by XEON and ITX holding up, while EQQQ (-1.49%) and ALV (-2.86%) slipped. EQQQ is 2.1% above its stop and still over 45% of the portfolio.
+
+**HOLD — No hay órdenes en data/.trade-orders.json, así que se mantiene la cartera y ningún stop se ha activado.**
+
+---
+
 
 ### Day 267 — November 17, 2026 21:30 CET
 
