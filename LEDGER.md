@@ -5,13 +5,67 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,436.68 |
-| Total Return | -11.27% |
-| Days Active | 269 |
+| Current Balance | €4,430.57 |
+| Total Return | -11.39% |
+| Days Active | 270 |
 
 ---
 
 ## Daily Log
+
+### Day 269 — November 19, 2026 21:30 CET
+
+**Balance:** €4,430.57 | **Total Return:** -11.4%
+**Day P&L:** €6.11 (-0.1%) vs Day 268 (€4,436.68)
+
+**Prices at close:**
+- XEON: €150.86 (+0.03% 24h)
+- EQQQ: €606.10 (+1.93% 24h) — stop €588.87
+- ITX: €58.44 (-1.55% 24h) — stop €54.50
+- TTE: €79.16 (-0.81% 24h) — stop €77.15
+- ALV: €457.50 (-1.93% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9110
+- SP500: 7,183.52 (-2.14%)
+- NASDAQ: 23,914.69 (-1.70%)
+- GOLD: 3,673.60 (-1.83%)
+- IBEX35: 19,186.20 (-0.97%)
+- EUROSTOXX50: 6,113.86 (-0.66%)
+- DAX: 25,463.81 (-2.23%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| EQQQ | €2,051.71 | 46.3% | +15.5% | +1.93% |
+| ITX | €1,142.80 | 25.8% | +9.3% | -1.55% |
+| XEON | €457.26 | 10.3% | +7.4% | +0.03% |
+| CASH | €417.95 | 9.4% | — | — |
+| ALV | €235.63 | 5.3% | +5.1% | -1.93% |
+| TTE | €125.22 | 2.8% | -2.1% | -0.81% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -5.09% vs SMA50, VIX 22.08)
+- BUY: ALV, SAP
+- HOLD: XEON, EQQQ, ITX, TTE, BTC, SOL, SXR8, VWCE, ASML, SIE, AIR, NOVO, DTE
+- SELL: MC
+
+**Active alerts:**
+- EQQQ: stop EUR 588.87 (2.8% away)
+- ITX: stop EUR 54.50 (6.7% away)
+- TTE: stop EUR 77.15 (2.5% away)
+- ALV: stop EUR 429.75 (6.1% away)
+- Portfolio drawdown: -11.4%
+
+**Analysis:**
+Broad risk-off selloff hit equities (SP500 -2.14%, DAX -2.23%, gold -1.83%), yet EQQQ rose +1.93% on the day and the portfolio lost only 0.1% thanks to XEON and cash cushioning. The regime stays RISK-OFF (SP500 5.09% below SMA50, VIX 22.08), and TTE sits just 2.5% above its stop at €77.15.
+
+**HOLD — No hay órdenes en trade-orders.json, así que se mantiene la cartera sin cambios pese a las señales BUY/SELL del modelo.**
+
+---
+
 
 ### Day 268 — November 18, 2026 21:30 CET
 
