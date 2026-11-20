@@ -10,5 +10,17 @@
     "fee_eur": 0.19,
     "reason": "Stop-loss triggered: VWCE EUR 165.98 <= stop EUR 167.01",
     "session": "stoploss-watch"
+  },
+  {
+    "date": "2026-11-20",
+    "time": "11:00 UTC",
+    "action": "SELL",
+    "asset": "EQQQ",
+    "units": 3.385101,
+    "price_eur": 586.4,
+    "amount_eur": 1985.02,
+    "fee_eur": 1.99,
+    "reason": "Stop-loss triggered: EQQQ EUR 586.40 <= stop EUR 588.87",
+    "session": "stoploss-watch"
   }
 ]
