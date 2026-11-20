@@ -5,13 +5,66 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,430.57 |
-| Total Return | -11.39% |
-| Days Active | 270 |
+| Current Balance | €4,344.50 |
+| Total Return | -13.11% |
+| Days Active | 271 |
 
 ---
 
 ## Daily Log
+
+### Day 270 — November 20, 2026 21:30 CET
+
+**Balance:** €4,344.50 | **Total Return:** -13.1%
+**Day P&L:** €86.07 (-1.9%) vs Day 269 (€4,430.57)
+
+**Prices at close:**
+- XEON: €150.85 (+0.02% 24h)
+- ITX: €57.78 (-1.13% 24h) — stop €54.50
+- TTE: €78.19 (-1.23% 24h) — stop €77.15
+- ALV: €451.80 (-2.12% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9110
+- SP500: 6,940.56 (-5.23%)
+- NASDAQ: 22,714.32 (-7.02%)
+- GOLD: 3,520.50 (-4.48%)
+- IBEX35: 18,873.10 (-1.63%)
+- EUROSTOXX50: 5,941.95 (-2.81%)
+- DAX: 24,802.78 (-3.63%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €2,400.98 | 55.3% | — | — |
+| ITX | €1,129.90 | 26.0% | +8.1% | -1.13% |
+| XEON | €457.24 | 10.5% | +7.4% | +0.02% |
+| ALV | €232.70 | 5.4% | +3.8% | -2.12% |
+| TTE | €123.68 | 2.8% | -3.4% | -1.23% |
+
+**Trades:**
+- **SELL EQQQ**: 3.385101 units @ EUR 586.40 = EUR 1,985.02 (fee EUR 1.99)
+  Reason: Stop-loss triggered: EQQQ EUR 586.40 <= stop EUR 588.87
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -6.27% vs SMA50, VIX 28.66)
+- BUY: SXR8, VWCE, SAP
+- HOLD: XEON, ITX, TTE, ALV, BTC, EQQQ, SOL, ASML, SIE, AIR, DTE
+- SELL: MC, NOVO
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (5.7% away)
+- TTE: stop EUR 77.15 (1.3% away)
+- ALV: stop EUR 429.75 (4.9% away)
+- Portfolio drawdown: -13.1%
+
+**Analysis:**
+Broad risk-off selloff today: NASDAQ -7.02%, SP500 -5.23%, DAX -3.63%, gold -4.48%, with VIX at 28.66 and regime RISK-OFF. The EQQQ stop-loss fired at EUR 586.40 and moved the portfolio to 55.3% cash, cutting exposure into the drop. TTE is 1.3% above its stop, and the remaining positions are small.
+
+**HOLD — No hay órdenes en trade-orders.json para esta sesión; las señales BUY (SXR8, VWCE, SAP) no generaron órdenes ejecutables en régimen RISK-OFF.**
+
+---
+
 
 ### Day 269 — November 19, 2026 21:30 CET
 
