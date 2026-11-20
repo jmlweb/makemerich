@@ -2,14 +2,14 @@
   "date": "2026-11-20",
   "day": 270,
   "balance": {
-    "total": 4343.07,
+    "total": 4344.5,
     "currency": "EUR"
   },
   "change": {
     "absolute": 0,
     "percentage": 0
   },
-  "totalReturn": -13.14,
+  "totalReturn": -13.11,
   "positions": [
     {
       "asset": "CASH",
@@ -23,10 +23,10 @@
       "description": "Lyxor Smart Overnight Return (€STR)",
       "units": 3.0311,
       "entryPriceEUR": 140.5,
-      "currentPriceEUR": 150.86,
-      "value": 457.27,
+      "currentPriceEUR": 150.85,
+      "value": 457.24,
       "pnlPercent": 7.37,
-      "change24h": 0.03116442216521485
+      "change24h": 0.02453369404494715
     },
     {
       "asset": "ITX",
@@ -34,10 +34,10 @@
       "description": "Inditex — Fashion Retail",
       "units": 19.555182,
       "entryPriceEUR": 53.46,
-      "currentPriceEUR": 57.66,
-      "value": 1127.55,
-      "pnlPercent": 7.86,
-      "change24h": -1.3347022587269013
+      "currentPriceEUR": 57.78,
+      "value": 1129.9,
+      "pnlPercent": 8.08,
+      "change24h": -1.129363449691986
     },
     {
       "asset": "TTE",
@@ -45,10 +45,10 @@
       "description": "TotalEnergies — Oil & Gas",
       "units": 1.581829,
       "entryPriceEUR": 80.9,
-      "currentPriceEUR": 78.65,
-      "value": 124.41,
-      "pnlPercent": -2.78,
-      "change24h": -0.6442647801920047
+      "currentPriceEUR": 78.19,
+      "value": 123.68,
+      "pnlPercent": -3.35,
+      "change24h": -1.2253663466397158
     },
     {
       "asset": "ALV",
@@ -56,14 +56,14 @@
       "description": "Allianz — Insurance & Asset Management",
       "units": 0.515047,
       "entryPriceEUR": 435.3,
-      "currentPriceEUR": 452.1,
-      "value": 232.85,
-      "pnlPercent": 3.86,
-      "change24h": -2.0580589254766033
+      "currentPriceEUR": 451.8,
+      "value": 232.7,
+      "pnlPercent": 3.79,
+      "change24h": -2.12305025996534
     }
   ],
   "metadata": {
-    "generatedAt": "2026-11-20T14:31:38.742Z",
+    "generatedAt": "2026-11-20T17:00:07.546Z",
     "eurUsd": 0.9090909090909091
   }
 }
