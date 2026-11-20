@@ -2,14 +2,14 @@
   "date": "2026-11-20",
   "day": 270,
   "balance": {
-    "total": 4342.69,
+    "total": 4343.07,
     "currency": "EUR"
   },
   "change": {
     "absolute": 0,
     "percentage": 0
   },
-  "totalReturn": -13.15,
+  "totalReturn": -13.14,
   "positions": [
     {
       "asset": "CASH",
@@ -34,10 +34,10 @@
       "description": "Inditex — Fashion Retail",
       "units": 19.555182,
       "entryPriceEUR": 53.46,
-      "currentPriceEUR": 57.64,
-      "value": 1127.16,
-      "pnlPercent": 7.82,
-      "change24h": -1.368925393566046
+      "currentPriceEUR": 57.66,
+      "value": 1127.55,
+      "pnlPercent": 7.86,
+      "change24h": -1.3347022587269013
     },
     {
       "asset": "TTE",
@@ -45,10 +45,10 @@
       "description": "TotalEnergies — Oil & Gas",
       "units": 1.581829,
       "entryPriceEUR": 80.9,
-      "currentPriceEUR": 78.66,
-      "value": 124.43,
-      "pnlPercent": -2.77,
-      "change24h": -0.6316321374431532
+      "currentPriceEUR": 78.65,
+      "value": 124.41,
+      "pnlPercent": -2.78,
+      "change24h": -0.6442647801920047
     },
     {
       "asset": "ALV",
@@ -63,7 +63,7 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-11-20T14:30:06.566Z",
+    "generatedAt": "2026-11-20T14:31:38.742Z",
     "eurUsd": 0.9090909090909091
   }
 }

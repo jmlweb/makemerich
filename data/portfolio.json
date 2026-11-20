@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-20T14:30:06.566Z",
+  "last_updated": "2026-11-20T14:31:38.742Z",
   "holdings": {
     "CASH": {
       "amount_eur": 2400.98
@@ -16,18 +16,18 @@
     "ITX": {
       "units": 19.555182,
       "entry_price_eur": 53.46,
-      "current_price_eur": 57.64,
-      "amount_eur": 1127.16,
-      "pnl_pct": 7.82,
+      "current_price_eur": 57.66,
+      "amount_eur": 1127.55,
+      "pnl_pct": 7.86,
       "stop_loss_eur": 54.504,
       "high_price_eur": 60.56
     },
     "TTE": {
       "units": 1.581829,
       "entry_price_eur": 80.9,
-      "current_price_eur": 78.66,
-      "amount_eur": 124.43,
-      "pnl_pct": -2.77,
+      "current_price_eur": 78.65,
+      "amount_eur": 124.41,
+      "pnl_pct": -2.78,
       "stop_loss_eur": 77.148,
       "high_price_eur": 85.72
     },
@@ -42,9 +42,9 @@
     }
   },
   "totals": {
-    "balance_eur": 4342.69,
+    "balance_eur": 4343.07,
     "initial_eur": 5000,
-    "pnl_eur": -657.31,
-    "pnl_pct": -13.15
+    "pnl_eur": -656.93,
+    "pnl_pct": -13.14
   }
 }
