@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-22",
+  "day": 272,
+  "balance": {
+    "total": 4344.5,
+    "currency": "EUR"
+  },
+  "change": {
+    "absolute": 0,
+    "percentage": 0
+  },
+  "totalReturn": -13.11,
+  "positions": [
+    {
+      "asset": "CASH",
+      "type": "Cash",
+      "value": 2400.98,
+      "pnlPercent": 0
+    },
+    {
+      "asset": "XEON",
+      "type": "ETF",
+      "description": "Lyxor Smart Overnight Return (€STR)",
+      "units": 3.0311,
+      "entryPriceEUR": 140.5,
+      "currentPriceEUR": 150.85,
+      "value": 457.24,
+      "pnlPercent": 7.37,
+      "change24h": 0.02453369404494715
+    },
+    {
+      "asset": "ITX",
+      "type": "Stock",
+      "description": "Inditex — Fashion Retail",
+      "units": 19.555182,
+      "entryPriceEUR": 53.46,
+      "currentPriceEUR": 57.78,
+      "value": 1129.9,
+      "pnlPercent": 8.08,
+      "change24h": -1.129363449691986
+    },
+    {
+      "asset": "TTE",
+      "type": "Stock",
+      "description": "TotalEnergies — Oil & Gas",
+      "units": 1.581829,
+      "entryPriceEUR": 80.9,
+      "currentPriceEUR": 78.19,
+      "value": 123.68,
+      "pnlPercent": -3.35,
+      "change24h": -1.2253663466397158
+    },
+    {
+      "asset": "ALV",
+      "type": "Stock",
+      "description": "Allianz — Insurance & Asset Management",
+      "units": 0.515047,
+      "entryPriceEUR": 435.3,
+      "currentPriceEUR": 451.8,
+      "value": 232.7,
+      "pnlPercent": 3.79,
+      "change24h": -2.12305025996534
+    }
+  ],
+  "metadata": {
+    "generatedAt": "2026-11-22T09:00:15.947Z",
+    "eurUsd": 0.9090909090909091
+  }
+}
