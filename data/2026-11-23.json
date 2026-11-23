@@ -2,14 +2,14 @@
   "date": "2026-11-23",
   "day": 273,
   "balance": {
-    "total": 4357.46,
+    "total": 4363.74,
     "currency": "EUR"
   },
   "change": {
     "absolute": 0,
     "percentage": 0
   },
-  "totalReturn": -12.85,
+  "totalReturn": -12.73,
   "positions": [
     {
       "asset": "CASH",
@@ -23,10 +23,10 @@
       "description": "Lyxor Smart Overnight Return (€STR)",
       "units": 3.0311,
       "entryPriceEUR": 140.5,
-      "currentPriceEUR": 150.876,
-      "value": 457.32,
-      "pnlPercent": 7.39,
-      "change24h": 0.013920652282002592
+      "currentPriceEUR": 150.874,
+      "value": 457.31,
+      "pnlPercent": 7.38,
+      "change24h": 0.012594875874187436
     },
     {
       "asset": "ITX",
@@ -34,10 +34,10 @@
       "description": "Inditex — Fashion Retail",
       "units": 19.555182,
       "entryPriceEUR": 53.46,
-      "currentPriceEUR": 58.4,
-      "value": 1142.02,
-      "pnlPercent": 9.24,
-      "change24h": 1.0730356524749003
+      "currentPriceEUR": 58.68,
+      "value": 1147.5,
+      "pnlPercent": 9.76,
+      "change24h": 1.5576323987538916
     },
     {
       "asset": "TTE",
@@ -45,10 +45,10 @@
       "description": "TotalEnergies — Oil & Gas",
       "units": 1.581829,
       "entryPriceEUR": 80.9,
-      "currentPriceEUR": 77.82,
-      "value": 123.1,
-      "pnlPercent": -3.81,
-      "change24h": -0.4732062923647583
+      "currentPriceEUR": 77.49,
+      "value": 122.58,
+      "pnlPercent": -4.22,
+      "change24h": -0.895255147717103
     },
     {
       "asset": "ALV",
@@ -56,14 +56,14 @@
       "description": "Allianz — Insurance & Asset Management",
       "units": 0.515047,
       "entryPriceEUR": 435.3,
-      "currentPriceEUR": 454.4,
-      "value": 234.04,
-      "pnlPercent": 4.39,
-      "change24h": -0.6775956284153055
+      "currentPriceEUR": 457,
+      "value": 235.38,
+      "pnlPercent": 4.99,
+      "change24h": -0.1092896174863388
     }
   ],
   "metadata": {
-    "generatedAt": "2026-11-23T14:30:39.313Z",
+    "generatedAt": "2026-11-23T17:00:05.872Z",
     "eurUsd": 0.9090909090909091
   }
 }
