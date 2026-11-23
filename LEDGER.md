@@ -5,13 +5,64 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,344.50 |
-| Total Return | -13.11% |
-| Days Active | 271 |
+| Current Balance | €4,363.74 |
+| Total Return | -12.73% |
+| Days Active | 274 |
 
 ---
 
 ## Daily Log
+
+### Day 273 — November 23, 2026 21:30 CET
+
+**Balance:** €4,363.74 | **Total Return:** -12.7%
+**Day P&L:** +€19.24 (+0.4%) vs Day 272 (€4,344.50)
+
+**Prices at close:**
+- XEON: €150.87 (+0.01% 24h)
+- ITX: €58.68 (+1.56% 24h) — stop €54.50
+- TTE: €77.49 (-0.90% 24h) — stop €77.15
+- ALV: €457.00 (-0.11% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9110
+- SP500: 7,262.62 (+1.21%)
+- NASDAQ: 24,173.48 (+1.23%)
+- GOLD: 3,639.20 (+3.52%)
+- IBEX35: 19,181.10 (+1.63%)
+- EUROSTOXX50: 6,074.47 (+2.23%)
+- DAX: 25,337.27 (-0.50%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €2,400.98 | 55.0% | — | — |
+| ITX | €1,147.50 | 26.3% | +9.8% | +1.56% |
+| XEON | €457.31 | 10.5% | +7.4% | +0.01% |
+| ALV | €235.38 | 5.4% | +5.0% | -0.11% |
+| TTE | €122.58 | 2.8% | -4.2% | -0.90% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: CRISIS (SP500 -4.70% vs SMA50, VIX 30.1)
+- BUY: SAP
+- HOLD: XEON, ITX, TTE, ALV, BTC, EQQQ, SOL, SXR8, VWCE, ASML, MC, SIE, AIR, DTE
+- SELL: NOVO
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (7.1% away)
+- TTE: stop EUR 77.15 (0.4% away)
+- ALV: stop EUR 429.75 (6.0% away)
+- Portfolio drawdown: -12.7%
+
+**Analysis:**
+Equities rallied broadly (SP500 +1.21%, EUROSTOXX50 +2.23%, IBEX35 +1.63%) and gold jumped 3.52%, but the quant regime is still CRISIS (SP500 -4.70% vs SMA50, VIX 30.1). The portfolio gained 0.4% on ITX strength while 55% stays in cash. TTE sits only 0.4% above its stop at €77.15, and the portfolio drawdown is -12.7%.
+
+**HOLD — No hay órdenes en data/.trade-orders.json, así que se mantiene la cartera sin operar.**
+
+---
+
 
 ### Day 270 — November 20, 2026 21:30 CET
 
