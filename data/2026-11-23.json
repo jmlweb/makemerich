@@ -2,14 +2,14 @@
   "date": "2026-11-23",
   "day": 273,
   "balance": {
-    "total": 4344.5,
+    "total": 4355.52,
     "currency": "EUR"
   },
   "change": {
     "absolute": 0,
     "percentage": 0
   },
-  "totalReturn": -13.11,
+  "totalReturn": -12.89,
   "positions": [
     {
       "asset": "CASH",
@@ -23,10 +23,10 @@
       "description": "Lyxor Smart Overnight Return (€STR)",
       "units": 3.0311,
       "entryPriceEUR": 140.5,
-      "currentPriceEUR": 150.85,
-      "value": 457.24,
+      "currentPriceEUR": 150.852,
+      "value": 457.25,
       "pnlPercent": 7.37,
-      "change24h": -0.0033144410195190435
+      "change24h": -0.00198866461170389
     },
     {
       "asset": "ITX",
@@ -34,10 +34,10 @@
       "description": "Inditex — Fashion Retail",
       "units": 19.555182,
       "entryPriceEUR": 53.46,
-      "currentPriceEUR": 57.78,
-      "value": 1129.9,
-      "pnlPercent": 8.08,
-      "change24h": 0
+      "currentPriceEUR": 58.3,
+      "value": 1140.07,
+      "pnlPercent": 9.05,
+      "change24h": 0.8999653859466874
     },
     {
       "asset": "TTE",
@@ -45,10 +45,10 @@
       "description": "TotalEnergies — Oil & Gas",
       "units": 1.581829,
       "entryPriceEUR": 80.9,
-      "currentPriceEUR": 78.19,
-      "value": 123.68,
-      "pnlPercent": -3.35,
-      "change24h": 0
+      "currentPriceEUR": 78.2,
+      "value": 123.7,
+      "pnlPercent": -3.34,
+      "change24h": 0.012789359253107964
     },
     {
       "asset": "ALV",
@@ -56,14 +56,14 @@
       "description": "Allianz — Insurance & Asset Management",
       "units": 0.515047,
       "entryPriceEUR": 435.3,
-      "currentPriceEUR": 451.8,
-      "value": 232.7,
-      "pnlPercent": 3.79,
-      "change24h": -1.2459016393442597
+      "currentPriceEUR": 453.4,
+      "value": 233.52,
+      "pnlPercent": 4.16,
+      "change24h": -0.8961748633879831
     }
   ],
   "metadata": {
-    "generatedAt": "2026-11-23T08:00:16.826Z",
+    "generatedAt": "2026-11-23T11:00:14.913Z",
     "eurUsd": 0.9090909090909091
   }
 }
