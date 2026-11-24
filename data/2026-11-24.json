@@ -2,14 +2,14 @@
   "date": "2026-11-24",
   "day": 274,
   "balance": {
-    "total": 4363.74,
+    "total": 4353.26,
     "currency": "EUR"
   },
   "change": {
     "absolute": 0,
     "percentage": 0
   },
-  "totalReturn": -12.73,
+  "totalReturn": -12.93,
   "positions": [
     {
       "asset": "CASH",
@@ -23,10 +23,10 @@
       "description": "Lyxor Smart Overnight Return (€STR)",
       "units": 3.0311,
       "entryPriceEUR": 140.5,
-      "currentPriceEUR": 150.874,
-      "value": 457.31,
-      "pnlPercent": 7.38,
-      "change24h": 0.01590984421610932
+      "currentPriceEUR": 150.877,
+      "value": 457.32,
+      "pnlPercent": 7.39,
+      "change24h": 0.017898574743132407
     },
     {
       "asset": "ITX",
@@ -34,10 +34,10 @@
       "description": "Inditex — Fashion Retail",
       "units": 19.555182,
       "entryPriceEUR": 53.46,
-      "currentPriceEUR": 58.68,
-      "value": 1147.5,
-      "pnlPercent": 9.76,
-      "change24h": 1.5576323987538916
+      "currentPriceEUR": 58.18,
+      "value": 1137.72,
+      "pnlPercent": 8.83,
+      "change24h": -0.8520790729379687
     },
     {
       "asset": "TTE",
@@ -45,10 +45,10 @@
       "description": "TotalEnergies — Oil & Gas",
       "units": 1.581829,
       "entryPriceEUR": 80.9,
-      "currentPriceEUR": 77.49,
-      "value": 122.58,
-      "pnlPercent": -4.22,
-      "change24h": -0.895255147717103
+      "currentPriceEUR": 77.04,
+      "value": 121.86,
+      "pnlPercent": -4.77,
+      "change24h": -0.5807200929152002
     },
     {
       "asset": "ALV",
@@ -63,7 +63,7 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-11-24T08:00:16.801Z",
+    "generatedAt": "2026-11-24T11:00:15.851Z",
     "eurUsd": 0.9174311926605504
   }
 }
