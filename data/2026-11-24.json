@@ -2,19 +2,19 @@
   "date": "2026-11-24",
   "day": 274,
   "balance": {
-    "total": 4353.26,
+    "total": 4350.95,
     "currency": "EUR"
   },
   "change": {
     "absolute": 0,
     "percentage": 0
   },
-  "totalReturn": -12.93,
+  "totalReturn": -12.98,
   "positions": [
     {
       "asset": "CASH",
       "type": "Cash",
-      "value": 2400.98,
+      "value": 2522.72,
       "pnlPercent": 0
     },
     {
@@ -23,10 +23,10 @@
       "description": "Lyxor Smart Overnight Return (€STR)",
       "units": 3.0311,
       "entryPriceEUR": 140.5,
-      "currentPriceEUR": 150.877,
-      "value": 457.32,
-      "pnlPercent": 7.39,
-      "change24h": 0.017898574743132407
+      "currentPriceEUR": 150.91,
+      "value": 457.42,
+      "pnlPercent": 7.41,
+      "change24h": 0.0397746105402733
     },
     {
       "asset": "ITX",
@@ -34,21 +34,10 @@
       "description": "Inditex — Fashion Retail",
       "units": 19.555182,
       "entryPriceEUR": 53.46,
-      "currentPriceEUR": 58.18,
-      "value": 1137.72,
-      "pnlPercent": 8.83,
-      "change24h": -0.8520790729379687
-    },
-    {
-      "asset": "TTE",
-      "type": "Stock",
-      "description": "TotalEnergies — Oil & Gas",
-      "units": 1.581829,
-      "entryPriceEUR": 80.9,
-      "currentPriceEUR": 77.04,
-      "value": 121.86,
-      "pnlPercent": -4.77,
-      "change24h": -0.5807200929152002
+      "currentPriceEUR": 58.1,
+      "value": 1136.16,
+      "pnlPercent": 8.68,
+      "change24h": -0.9884117246080407
     },
     {
       "asset": "ALV",
@@ -56,14 +45,14 @@
       "description": "Allianz — Insurance & Asset Management",
       "units": 0.515047,
       "entryPriceEUR": 435.3,
-      "currentPriceEUR": 457,
-      "value": 235.38,
-      "pnlPercent": 4.99,
-      "change24h": 1.1509517485613079
+      "currentPriceEUR": 455.6,
+      "value": 234.66,
+      "pnlPercent": 4.66,
+      "change24h": 0.8410801239486523
     }
   ],
   "metadata": {
-    "generatedAt": "2026-11-24T11:00:15.851Z",
+    "generatedAt": "2026-11-24T14:30:06.506Z",
     "eurUsd": 0.9174311926605504
   }
 }
