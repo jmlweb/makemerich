@@ -22,5 +22,17 @@
     "fee_eur": 1.99,
     "reason": "Stop-loss triggered: EQQQ EUR 586.40 <= stop EUR 588.87",
     "session": "stoploss-watch"
+  },
+  {
+    "date": "2026-11-24",
+    "time": "11:00 UTC",
+    "action": "SELL",
+    "asset": "TTE",
+    "units": 1.581829,
+    "price_eur": 77.04,
+    "amount_eur": 121.86,
+    "fee_eur": 0.12,
+    "reason": "Stop-loss triggered: TTE EUR 77.04 <= stop EUR 77.15",
+    "session": "stoploss-watch"
   }
 ]
