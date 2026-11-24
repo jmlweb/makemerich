@@ -5,13 +5,62 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,363.74 |
-| Total Return | -12.73% |
-| Days Active | 274 |
+| Current Balance | €4,354.62 |
+| Total Return | -12.91% |
+| Days Active | 275 |
 
 ---
 
 ## Daily Log
+
+### Day 274 — November 24, 2026 21:30 CET
+
+**Balance:** €4,354.62 | **Total Return:** -12.9%
+**Day P&L:** €9.12 (-0.2%) vs Day 273 (€4,363.74)
+
+**Prices at close:**
+- XEON: €150.88 (+0.02% 24h)
+- ITX: €58.30 (-0.65% 24h) — stop €54.50
+- ALV: €455.30 (+0.77% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9160
+- SP500: 7,176.16 (+3.85%)
+- NASDAQ: 23,616.26 (+4.41%)
+- GOLD: 3,554.80 (-2.65%)
+- IBEX35: 19,015.80 (-0.86%)
+- EUROSTOXX50: 6,003.76 (-1.16%)
+- DAX: 25,017.81 (+0.87%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €2,522.72 | 57.9% | — | — |
+| ITX | €1,140.07 | 26.2% | +9.1% | -0.65% |
+| XEON | €457.33 | 10.5% | +7.4% | +0.02% |
+| ALV | €234.50 | 5.4% | +4.6% | +0.77% |
+
+**Trades:**
+- **SELL TTE**: 1.581829 units @ EUR 77.04 = EUR 121.86 (fee EUR 0.12)
+  Reason: Stop-loss triggered: TTE EUR 77.04 <= stop EUR 77.15
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -5.96% vs SMA50, VIX 28.31)
+- HOLD: XEON, ITX, ALV, BTC, EQQQ, SOL, SXR8, VWCE, SAP, ASML, SIE, AIR, NOVO, TTE, DTE
+- SELL: MC
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (6.5% away)
+- ALV: stop EUR 429.75 (5.6% away)
+- Portfolio drawdown: -12.9%
+
+**Analysis:**
+Equities diverged sharply: US indices rallied (SP500 +3.85%, NASDAQ +4.41%) while gold fell 2.65% and European benchmarks slipped (IBEX -0.86%, EUROSTOXX50 -1.16%). The quant regime remains RISK-OFF with VIX at 28.31 and SP500 5.96% below its SMA50, so the rebound is not yet confirmed by trend. The portfolio is 57.9% cash after the TTE stop-loss, and both ITX and ALV sit 5-6% above their stops.
+
+**HOLD — No hay órdenes en `trade-orders.json` y el régimen RISK-OFF mantiene la cartera defensiva, con ITX y ALV por encima de sus stops.**
+
+---
+
 
 ### Day 273 — November 23, 2026 21:30 CET
 
