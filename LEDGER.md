@@ -5,13 +5,59 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,363.13 |
-| Total Return | -12.74% |
-| Days Active | 277 |
+| Current Balance | €4,365.66 |
+| Total Return | -12.69% |
+| Days Active | 278 |
 
 ---
 
 ## Daily Log
+
+### Day 277 — November 27, 2026 21:30 CET
+
+**Balance:** €4,365.66 | **Total Return:** -12.7%
+**Day P&L:** +€2.53 (+0.1%) vs Day 276 (€4,363.13)
+
+**Prices at close:**
+- XEON: €150.95 (+0.05% 24h)
+- ITX: €58.64 (+0.03% 24h) — stop €54.50
+- ALV: €463.40 (+2.18% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9110
+- SP500: 7,297.49 (+1.34%)
+- NASDAQ: 24,129.50 (+1.67%)
+- GOLD: 3,668.50 (+3.75%)
+- IBEX35: 19,386.60 (+1.72%)
+- EUROSTOXX50: 6,089.20 (+1.24%)
+- DAX: 25,441.24 (+2.99%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €2,522.72 | 57.8% | — | — |
+| ITX | €1,146.72 | 26.3% | +9.7% | +0.03% |
+| XEON | €457.55 | 10.5% | +7.4% | +0.05% |
+| ALV | €238.67 | 5.5% | +6.5% | +2.18% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -4.29% vs SMA50, VIX 24.62)
+- HOLD: XEON, ITX, ALV, BTC, EQQQ, SOL, SXR8, VWCE, SAP, ASML, MC, SIE, AIR, NOVO, TTE, DTE
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (7.0% away)
+- ALV: stop EUR 429.75 (7.3% away)
+- Portfolio drawdown: -12.7%
+
+**Analysis:**
+Global equities rallied sharply, with the DAX up 2.99%, the Nasdaq up 1.67% and the S{{ANALYSIS}}P 500 up 1.34%. Gold also jumped 3.75%. The quant regime is still RISK-OFF, with the S{{ANALYSIS}}P 500 4.29% below its SMA50 and VIX at 24.62. The portfolio is 57.8% cash, and ALV rose 2.18% while ITX and XEON were flat, so day P{{ANALYSIS}}L was only +€2.53. Both stops remain 7% or more away.
+
+**HOLD — No hay órdenes de trading en `data/.trade-orders.json` y el régimen sigue en RISK-OFF, así que se mantienen las posiciones.**
+
+---
+
 
 ### Day 276 — November 26, 2026 21:30 CET
 
