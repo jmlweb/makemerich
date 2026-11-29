@@ -4,7 +4,7 @@
 
 | Status | Count |
 |--------|-------|
-| Pending | 24 |
+| Pending | 26 |
 | Active | 0 |
 | Blocked | 0 |
 | Complete | 4 |
@@ -41,6 +41,8 @@ _No active tasks._
 | TSK-026 | Fix: execute-signals.js skips regime gating when regime is unknown, allowing BUYs during a VIX/SP500 data outage | P3 |  | 2026-11-22 |
 | TSK-027 | Fix: generate-quant-signals.js classifies boundary scores with strict comparisons, diverging from RULES.md and backtest.js | P3 |  | 2026-11-26 |
 | TSK-028 | Fix: fetch-history.js treats any cache whose last bar is today as fresh, so later sessions reuse the first same-day fetch | P3 |  | 2026-11-26 |
+| TSK-029 | Fix: generate-ledger-entry.js prints losing days' Day P&L as a positive euro amount | P4 |  | 2026-11-28 |
+| TSK-030 | Fix: generate-ledger-entry.js hardcodes 21:30 CET in the LEDGER header, mislabelling every summer-time entry | P4 |  | 2026-11-28 |
 
 ## Recently Completed
 
