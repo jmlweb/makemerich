@@ -5,13 +5,61 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,351.76 |
-| Total Return | -12.96% |
-| Days Active | 281 |
+| Current Balance | €4,348.37 |
+| Total Return | -13.03% |
+| Days Active | 282 |
 
 ---
 
 ## Daily Log
+
+### Day 281 — December 1, 2026 21:30 CET
+
+**Balance:** €4,348.37 | **Total Return:** -13.0%
+**Day P&L:** €3.39 (-0.1%) vs Day 280 (€4,351.76)
+
+**Prices at close:**
+- XEON: €150.94 (-0.01% 24h)
+- ITX: €57.70 (-0.24% 24h) — stop €54.50
+- ALV: €465.60 (+0.47% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9180
+- SP500: 7,407.49 (+1.51%)
+- NASDAQ: 24,810.00 (+2.82%)
+- GOLD: 3,638.10 (-0.76%)
+- IBEX35: 19,469.30 (+0.39%)
+- EUROSTOXX50: 6,137.36 (+0.74%)
+- DAX: 25,558.80 (+0.46%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €2,522.72 | 58.0% | — | — |
+| ITX | €1,128.33 | 25.9% | +7.9% | -0.24% |
+| XEON | €457.51 | 10.5% | +7.4% | -0.01% |
+| ALV | €239.81 | 5.5% | +7.0% | +0.47% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -2.77% vs SMA50, VIX 20.84)
+- BUY: TTE
+- HOLD: XEON, ITX, ALV, BTC, EQQQ, SOL, SXR8, VWCE, SAP, ASML, SIE, AIR, NOVO, DTE
+- SELL: MC
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (5.5% away)
+- ALV: stop EUR 429.75 (7.7% away)
+- Portfolio drawdown: -13.0%
+
+**Analysis:**
+US equities rallied strongly, with the Nasdaq up 2.82% and the S{{ANALYSIS}}P 500 up 1.51%, and European indices followed more modestly (DAX +0.46%, Eurostoxx 50 +0.74%). Even so, the S{{ANALYSIS}}P 500 remains 2.77% below its SMA50 and VIX is 20.84, so the quant regime is still RISK-OFF. With 58% in cash and ITX and ALV well above their stops, the portfolio was nearly flat, up €3.39 on the day.
+
+**HOLD — No hay órdenes de trade en `data/.trade-orders.json`, así que se mantiene la cartera con el régimen RISK-OFF y los stops lejos.**
+
+---
+
 
 ### Day 280 — November 30, 2026 21:30 CET
 
