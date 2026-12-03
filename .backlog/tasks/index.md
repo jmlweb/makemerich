@@ -45,6 +45,8 @@ _No active tasks._
 | TSK-030 | Fix: generate-ledger-entry.js hardcodes 21:30 CET in the LEDGER header, mislabelling every summer-time entry | P4 |  | 2026-11-28 |
 | TSK-031 | Fix: LEDGER placeholder substitution turns every & in agent text into the placeholder | P3 |  | 2026-12-02 |
 | TSK-032 | Fix: LEDGER decision, commit label and close-report trigger come from the agent's free text, not from executed trades | P3 |  | 2026-12-02 |
+| TSK-033 | Fix: execute-signals.js caps a BUY at the cash above the 5% reserve, then adds the fee on top, so the order leaves cash below the reserve | P4 |  | 2026-11-30 |
+| TSK-034 | Fix: generate-signals.js and validate-rules.js keep reporting take-profit levels as TRIGGERED after stoploss-watch.sh has already sold them | P4 |  | 2026-11-30 |
 
 ## Recently Completed
 
