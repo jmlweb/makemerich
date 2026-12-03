@@ -1,12 +1,12 @@
 ---
-id: RPT-027
+id: RPT-029
 title: execute-signals.js caps a BUY at the cash above the 5% reserve, then adds the fee on top, so the order leaves cash below the reserve
 type: bug
 severity: low
 status: triaged
 created: 2026-11-30
 triaged: 2026-11-30
-task-id: TSK-031
+task-id: TSK-033
 ---
 
 ## Summary

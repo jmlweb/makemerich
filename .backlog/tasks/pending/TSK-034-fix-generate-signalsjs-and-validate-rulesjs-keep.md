@@ -1,11 +1,11 @@
 ---
-id: TSK-032
+id: TSK-034
 title: Fix: generate-signals.js and validate-rules.js keep reporting take-profit levels as TRIGGERED after stoploss-watch.sh has already sold them
 status: pending
 priority: P4
 tags: []
 created: 2026-11-30
-source: report/RPT-028
+source: report/RPT-030
 depends-on: []
 ---
 
@@ -15,7 +15,7 @@ depends-on: []
 
 ### Description
 
-scripts/generate-signals.js:69/:81 and scripts/validate-rules.js:128/:134 test only pnl_pct, ignoring the tp_taken list that stoploss-watch.sh:146/:162 maintains, so already-executed take-profit levels are reported as TRIGGERED at every session start (see RPT-028).
+scripts/generate-signals.js:69/:81 and scripts/validate-rules.js:128/:134 test only pnl_pct, ignoring the tp_taken list that stoploss-watch.sh:146/:162 maintains, so already-executed take-profit levels are reported as TRIGGERED at every session start (see RPT-030).
 
 ## Acceptance Criteria
 

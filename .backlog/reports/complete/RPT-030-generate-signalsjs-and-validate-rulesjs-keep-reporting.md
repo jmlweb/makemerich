@@ -1,12 +1,12 @@
 ---
-id: RPT-028
+id: RPT-030
 title: generate-signals.js and validate-rules.js keep reporting take-profit levels as TRIGGERED after stoploss-watch.sh has already sold them
 type: bug
 severity: low
 status: triaged
 created: 2026-11-30
 triaged: 2026-11-30
-task-id: TSK-032
+task-id: TSK-034
 ---
 
 ## Summary
