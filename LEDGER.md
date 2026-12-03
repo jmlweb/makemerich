@@ -5,13 +5,60 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,371.06 |
-| Total Return | -12.58% |
-| Days Active | 283 |
+| Current Balance | €4,386.13 |
+| Total Return | -12.28% |
+| Days Active | 284 |
 
 ---
 
 ## Daily Log
+
+### Day 283 — December 3, 2026 21:30 CET
+
+**Balance:** €4,386.13 | **Total Return:** -12.3%
+**Day P&L:** +€15.07 (+0.3%) vs Day 282 (€4,371.06)
+
+**Prices at close:**
+- XEON: €150.99 (+0.03% 24h)
+- ITX: €59.66 (+1.57% 24h) — stop €54.50
+- ALV: €464.20 (-0.30% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9220
+- SP500: 7,398.64 (-0.08%)
+- NASDAQ: 24,746.70 (-0.22%)
+- GOLD: 3,777.30 (+2.66%)
+- IBEX35: 19,590.00 (-0.29%)
+- EUROSTOXX50: 6,221.01 (+0.17%)
+- DAX: 25,812.68 (+0.99%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €2,522.72 | 57.5% | — | — |
+| ITX | €1,166.66 | 26.6% | +11.6% | +1.57% |
+| XEON | €457.67 | 10.4% | +7.5% | +0.03% |
+| ALV | €239.08 | 5.5% | +6.6% | -0.30% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -2.79% vs SMA50, VIX 20.16)
+- BUY: BTC, SXR8, VWCE, SIE, AIR, TTE
+- HOLD: XEON, ITX, ALV, EQQQ, SOL, SAP, ASML, MC, NOVO, DTE
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (8.6% away)
+- ALV: stop EUR 429.75 (7.4% away)
+- Portfolio drawdown: -12.3%
+
+**Analysis:**
+Markets were mixed at the close. US indices slipped slightly (SP500 -0.08%, NASDAQ -0.22%), while European markets were firmer (DAX +0.99%, EUROSTOXX50 +0.17%) and gold jumped 2.66%. The regime stays RISK-OFF (SP500 -2.79% below its SMA50, VIX 20.16), and ITX's +1.57% gain lifted the portfolio by +€15.07 on the day.
+
+**HOLD — No hay órdenes en trade-orders.json, así que se mantienen las posiciones (ITX, ALV, XEON) con los stops intactos.**
+
+---
+
 
 ### Day 282 — December 2, 2026 21:30 CET
 
