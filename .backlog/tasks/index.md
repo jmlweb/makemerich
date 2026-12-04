@@ -4,7 +4,7 @@
 
 | Status | Count |
 |--------|-------|
-| Pending | 28 |
+| Pending | 31 |
 | Active | 0 |
 | Blocked | 0 |
 | Complete | 4 |
@@ -47,6 +47,9 @@ _No active tasks._
 | TSK-032 | Fix: LEDGER decision, commit label and close-report trigger come from the agent's free text, not from executed trades | P3 |  | 2026-12-02 |
 | TSK-033 | Fix: execute-signals.js caps a BUY at the cash above the 5% reserve, then adds the fee on top, so the order leaves cash below the reserve | P4 |  | 2026-11-30 |
 | TSK-034 | Fix: generate-signals.js and validate-rules.js keep reporting take-profit levels as TRIGGERED after stoploss-watch.sh has already sold them | P4 |  | 2026-11-30 |
+| TSK-035 | Fix: Risk-off and crisis regimes can never buy XEON or 4GLD: defensive BUY path is unreachable | P3 |  | 2026-12-04 |
+| TSK-036 | Fix: rebalance-suggester.js crashes with TypeError on every daily file: reads missing entry.allocation | P4 |  | 2026-12-04 |
+| TSK-037 | Fix: analyze-portfolio.js correlation matrix prints 0.00 for every asset pair | P4 |  | 2026-12-04 |
 
 ## Recently Completed
 
