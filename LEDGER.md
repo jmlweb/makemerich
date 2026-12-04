@@ -5,13 +5,60 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,386.13 |
-| Total Return | -12.28% |
-| Days Active | 284 |
+| Current Balance | €4,387.91 |
+| Total Return | -12.24% |
+| Days Active | 285 |
 
 ---
 
 ## Daily Log
+
+### Day 284 — December 4, 2026 21:30 CET
+
+**Balance:** €4,387.91 | **Total Return:** -12.2%
+**Day P&L:** +€1.78 (+0.0%) vs Day 283 (€4,386.13)
+
+**Prices at close:**
+- XEON: €151.02 (+0.03% 24h)
+- ITX: €59.66 (+-0.00% 24h) — stop €54.50
+- ALV: €467.50 (-0.53% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9240
+- SP500: 7,274.83 (-1.71%)
+- NASDAQ: 24,084.92 (-2.45%)
+- GOLD: 3,810.50 (+1.05%)
+- IBEX35: 19,466.30 (-0.63%)
+- EUROSTOXX50: 6,201.54 (-0.31%)
+- DAX: 25,917.05 (+0.45%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €2,522.72 | 57.5% | — | — |
+| ITX | €1,166.66 | 26.6% | +11.6% | +-0.00% |
+| XEON | €457.74 | 10.4% | +7.5% | +0.03% |
+| ALV | €240.78 | 5.5% | +7.4% | -0.53% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -2.74% vs SMA50, VIX 20.43)
+- BUY: SXR8, VWCE, AIR, TTE
+- HOLD: XEON, ITX, ALV, BTC, EQQQ, SOL, SAP, ASML, MC, SIE, NOVO, DTE
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (8.6% away)
+- ALV: stop EUR 429.75 (8.1% away)
+- Portfolio drawdown: -12.2%
+
+**Analysis:**
+Equities sold off sharply, with the S{{ANALYSIS}}P 500 down 1.71% and the Nasdaq down 2.45%, while gold rose 1.05% and European indices held up better (DAX +0.45%, Euro Stoxx 50 -0.31%). The regime stays RISK-OFF (S{{ANALYSIS}}P 500 -2.74% vs its SMA50, VIX 20.43), and the portfolio is defensive at 57.5% cash with ITX and ALV both 8% or more above their stops. Drawdown is -12.2%, but the day P{{ANALYSIS}}L was flat at +€1.78.
+
+**HOLD — No hay órdenes de trade en `data/.trade-orders.json`, el régimen es RISK-OFF y ninguna posición está cerca de su stop.**
+
+---
+
 
 ### Day 283 — December 3, 2026 21:30 CET
 
