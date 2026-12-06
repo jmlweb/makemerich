@@ -4,7 +4,7 @@
 
 | Status | Count |
 |--------|-------|
-| Pending | 31 |
+| Pending | 33 |
 | Active | 0 |
 | Blocked | 0 |
 | Complete | 4 |
@@ -50,6 +50,8 @@ _No active tasks._
 | TSK-035 | Fix: Risk-off and crisis regimes can never buy XEON or 4GLD: defensive BUY path is unreachable | P3 |  | 2026-12-04 |
 | TSK-036 | Fix: rebalance-suggester.js crashes with TypeError on every daily file: reads missing entry.allocation | P4 |  | 2026-12-04 |
 | TSK-037 | Fix: analyze-portfolio.js correlation matrix prints 0.00 for every asset pair | P4 |  | 2026-12-04 |
+| TSK-038 | Fix: generate-quant-signals.js computes regime and signals from stale history caches without any age check | P3 |  | 2026-12-06 |
+| TSK-039 | Fix: update-portfolio.js defaults --date to the UTC day, so a run after midnight Madrid overwrites yesterday's daily file | P4 |  | 2026-12-06 |
 
 ## Recently Completed
 
