@@ -5,13 +5,60 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,387.91 |
-| Total Return | -12.24% |
-| Days Active | 285 |
+| Current Balance | €4,392.75 |
+| Total Return | -12.14% |
+| Days Active | 288 |
 
 ---
 
 ## Daily Log
+
+### Day 287 — December 7, 2026 21:30 CET
+
+**Balance:** €4,392.75 | **Total Return:** -12.1%
+**Day P&L:** +€4.84 (+0.1%) vs Day 286 (€4,387.91)
+
+**Prices at close:**
+- XEON: €151.01 (+0.02% 24h)
+- ITX: €59.80 (+0.23% 24h) — stop €54.50
+- ALV: €471.60 (+1.59% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9240
+- SP500: 7,210.23 (-2.64%)
+- NASDAQ: 23,782.29 (-4.00%)
+- GOLD: 3,797.70 (+0.38%)
+- IBEX35: 19,498.40 (+0.16%)
+- EUROSTOXX50: 6,188.39 (-0.21%)
+- DAX: 25,799.36 (-0.05%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €2,522.72 | 57.4% | — | — |
+| ITX | €1,169.40 | 26.6% | +11.9% | +0.23% |
+| XEON | €457.74 | 10.4% | +7.5% | +0.02% |
+| ALV | €242.90 | 5.5% | +8.3% | +1.59% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -4.29% vs SMA50, VIX 22.21)
+- BUY: AIR, TTE
+- HOLD: XEON, ITX, ALV, BTC, EQQQ, SOL, SXR8, VWCE, SAP, ASML, MC, SIE, NOVO, DTE
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (8.9% away)
+- ALV: stop EUR 429.75 (8.9% away)
+- Portfolio drawdown: -12.1%
+
+**Analysis:**
+Risk-off session as SP500 fell 2.64% and NASDAQ 4.00%, while European indices were roughly flat (EUROSTOXX50 -0.21%, DAX -0.05%) and gold edged up 0.38%. The portfolio gained +€4.84, supported by ALV +1.59% and ITX +0.23%, and 57.4% in cash plus XEON cushions the US tech selloff. Quant signals show BUY for AIR and TTE, but the RISK-OFF regime and the -12.1% drawdown leave both stops 8.9% away.
+
+**HOLD — No hay órdenes de trading en el archivo de órdenes, así que se mantiene la cartera con el 57% en liquidez en un régimen risk-off.**
+
+---
+
 
 ### Day 284 — December 4, 2026 21:30 CET
 
