@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T14:30:04.590Z",
+  "last_updated": "2026-12-09T17:00:03.913Z",
   "holdings": {
     "CASH": {
       "amount_eur": 2522.72
@@ -7,18 +7,18 @@
     "XEON": {
       "units": 3.0311,
       "entry_price_eur": 140.5,
-      "current_price_eur": 151.061,
-      "amount_eur": 457.88,
-      "pnl_pct": 7.52,
+      "current_price_eur": 151.045,
+      "amount_eur": 457.83,
+      "pnl_pct": 7.51,
       "stop_loss_eur": null,
       "note": "Lyxor Smart Overnight Return UCITS ETF — money market EUR, ~3.5% APY"
     },
     "ITX": {
       "units": 19.555182,
       "entry_price_eur": 53.46,
-      "current_price_eur": 60.14,
-      "amount_eur": 1176.05,
-      "pnl_pct": 12.5,
+      "current_price_eur": 59.78,
+      "amount_eur": 1169.01,
+      "pnl_pct": 11.82,
       "stop_loss_eur": 54.504,
       "high_price_eur": 60.56
     },
@@ -33,9 +33,9 @@
     }
   },
   "totals": {
-    "balance_eur": 4399.85,
+    "balance_eur": 4392.77,
     "initial_eur": 5000,
-    "pnl_eur": -600.15,
-    "pnl_pct": -12
+    "pnl_eur": -607.23,
+    "pnl_pct": -12.14
   }
 }
