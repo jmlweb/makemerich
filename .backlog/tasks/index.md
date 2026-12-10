@@ -4,7 +4,7 @@
 
 | Status | Count |
 |--------|-------|
-| Pending | 34 |
+| Pending | 36 |
 | Active | 0 |
 | Blocked | 0 |
 | Complete | 4 |
@@ -53,6 +53,8 @@ _No active tasks._
 | TSK-038 | Fix: generate-quant-signals.js computes regime and signals from stale history caches without any age check | P3 |  | 2026-12-06 |
 | TSK-039 | Fix: update-portfolio.js defaults --date to the UTC day, so a run after midnight Madrid overwrites yesterday's daily file | P4 |  | 2026-12-06 |
 | TSK-040 | Fix: update-portfolio.js values non-EUR holdings at a hardcoded USD 1.08 / DKK 7.46 rate when the FX fetch fails | P4 |  | 2026-12-08 |
+| TSK-041 | Fix: generate-dashboard.js crashes with TypeError because daily files have no allocation.cash | P3 |  | 2026-12-10 |
+| TSK-042 | Fix: generate-entry.js reads summary.json as the last daily entry and crashes | P4 |  | 2026-12-10 |
 
 ## Recently Completed
 
