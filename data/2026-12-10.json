@@ -2,7 +2,7 @@
   "date": "2026-12-10",
   "day": 290,
   "balance": {
-    "total": 4385.55,
+    "total": 4385.69,
     "currency": "EUR"
   },
   "change": {
@@ -34,10 +34,10 @@
       "description": "Inditex — Fashion Retail",
       "units": 19.555182,
       "entryPriceEUR": 53.46,
-      "currentPriceEUR": 59.56,
-      "value": 1164.71,
-      "pnlPercent": 11.41,
-      "change24h": -0.36801605888256755
+      "currentPriceEUR": 59.58,
+      "value": 1165.1,
+      "pnlPercent": 11.45,
+      "change24h": -0.3345600535296133
     },
     {
       "asset": "ALV",
@@ -45,14 +45,14 @@
       "description": "Allianz — Insurance & Asset Management",
       "units": 0.515047,
       "entryPriceEUR": 435.3,
-      "currentPriceEUR": 466.4,
-      "value": 240.22,
-      "pnlPercent": 7.14,
-      "change24h": -0.7659574468085154
+      "currentPriceEUR": 465.9,
+      "value": 239.96,
+      "pnlPercent": 7.03,
+      "change24h": -0.8723404255319197
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-10T11:00:13.790Z",
+    "generatedAt": "2026-12-10T14:30:04.742Z",
     "eurUsd": 0.9174311926605504
   }
 }
