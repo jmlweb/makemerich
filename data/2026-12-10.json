@@ -2,14 +2,14 @@
   "date": "2026-12-10",
   "day": 290,
   "balance": {
-    "total": 4385.69,
+    "total": 4367.44,
     "currency": "EUR"
   },
   "change": {
     "absolute": 0,
     "percentage": 0
   },
-  "totalReturn": -12.29,
+  "totalReturn": -12.65,
   "positions": [
     {
       "asset": "CASH",
@@ -23,10 +23,10 @@
       "description": "Lyxor Smart Overnight Return (€STR)",
       "units": 3.0311,
       "entryPriceEUR": 140.5,
-      "currentPriceEUR": 151.07,
-      "value": 457.91,
+      "currentPriceEUR": 151.063,
+      "value": 457.89,
       "pnlPercent": 7.52,
-      "change24h": 0.027147104198529302
+      "change24h": 0.022512232749996235
     },
     {
       "asset": "ITX",
@@ -34,10 +34,10 @@
       "description": "Inditex — Fashion Retail",
       "units": 19.555182,
       "entryPriceEUR": 53.46,
-      "currentPriceEUR": 59.58,
-      "value": 1165.1,
-      "pnlPercent": 11.45,
-      "change24h": -0.3345600535296133
+      "currentPriceEUR": 58.74,
+      "value": 1148.67,
+      "pnlPercent": 9.88,
+      "change24h": -1.739712278353963
     },
     {
       "asset": "ALV",
@@ -45,14 +45,14 @@
       "description": "Allianz — Insurance & Asset Management",
       "units": 0.515047,
       "entryPriceEUR": 435.3,
-      "currentPriceEUR": 465.9,
-      "value": 239.96,
-      "pnlPercent": 7.03,
-      "change24h": -0.8723404255319197
+      "currentPriceEUR": 462.4,
+      "value": 238.16,
+      "pnlPercent": 6.23,
+      "change24h": -1.6170212765957495
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-10T14:30:04.742Z",
+    "generatedAt": "2026-12-10T17:00:04.074Z",
     "eurUsd": 0.9174311926605504
   }
 }
