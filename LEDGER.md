@@ -5,13 +5,61 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,392.77 |
-| Total Return | -12.14% |
-| Days Active | 290 |
+| Current Balance | €4,367.44 |
+| Total Return | -12.65% |
+| Days Active | 291 |
 
 ---
 
 ## Daily Log
+
+### Day 290 — December 10, 2026 21:30 CET
+
+**Balance:** €4,367.44 | **Total Return:** -12.7%
+**Day P&L:** €25.33 (-0.6%) vs Day 289 (€4,392.77)
+
+**Prices at close:**
+- XEON: €151.06 (+0.02% 24h)
+- ITX: €58.74 (-1.74% 24h) — stop €54.50
+- ALV: €462.40 (-1.62% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9190
+- SP500: 7,056.60 (-2.76%)
+- NASDAQ: 23,370.98 (-2.73%)
+- GOLD: 3,721.90 (-2.10%)
+- IBEX35: 19,242.70 (-1.15%)
+- EUROSTOXX50: 6,120.96 (-1.44%)
+- DAX: 25,605.05 (-0.60%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €2,522.72 | 57.8% | — | — |
+| ITX | €1,148.67 | 26.3% | +9.9% | -1.74% |
+| XEON | €457.89 | 10.5% | +7.5% | +0.02% |
+| ALV | €238.16 | 5.5% | +6.2% | -1.62% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -4.24% vs SMA50, VIX 21.53)
+- BUY: ITX, VWCE, SIE, AIR
+- HOLD: XEON, ALV, BTC, EQQQ, SOL, SXR8, SAP, ASML, NOVO, TTE
+- SELL: MC, DTE
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (7.2% away)
+- ALV: stop EUR 429.75 (7.1% away)
+- Portfolio drawdown: -12.7%
+
+**Analysis:**
+Equities sold off sharply on 2026-12-10, with the S{{ANALYSIS}}P 500 down 2.76%, the Nasdaq down 2.73% and gold down 2.10%. European indices fell less, with the IBEX 35 down 1.15% and the DAX down 0.60%. The regime stays RISK-OFF, with the S{{ANALYSIS}}P 500 4.24% below its 50-day SMA and VIX at 21.53. The portfolio fell 0.6% (€25.33). Cash is 57.8% of it, which cushioned the drop, and the ITX and ALV stops are still more than 7% away.
+
+**HOLD — No hay órdenes de trading en `data/.trade-orders.json` y los stops de ITX y ALV siguen a más de un 7% de distancia.**
+
+---
+
 
 ### Day 289 — December 9, 2026 21:30 CET
 
