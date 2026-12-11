@@ -5,13 +5,61 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,367.44 |
-| Total Return | -12.65% |
-| Days Active | 291 |
+| Current Balance | €4,360.19 |
+| Total Return | -12.80% |
+| Days Active | 292 |
 
 ---
 
 ## Daily Log
+
+### Day 291 — December 11, 2026 21:30 CET
+
+**Balance:** €4,360.19 | **Total Return:** -12.8%
+**Day P&L:** €7.25 (-0.2%) vs Day 290 (€4,367.44)
+
+**Prices at close:**
+- XEON: €151.10 (+0.04% 24h)
+- ITX: €58.64 (-0.17% 24h) — stop €54.50
+- ALV: €451.90 (-4.30% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9250
+- SP500: 7,064.77 (-2.66%)
+- NASDAQ: 23,525.38 (-2.24%)
+- GOLD: 3,741.50 (-0.11%)
+- IBEX35: 19,042.40 (-1.04%)
+- EUROSTOXX50: 6,075.43 (-0.74%)
+- DAX: 25,315.60 (-2.54%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €2,522.72 | 57.9% | — | — |
+| ITX | €1,146.72 | 26.3% | +9.7% | -0.17% |
+| XEON | €458.01 | 10.5% | +7.5% | +0.04% |
+| ALV | €232.75 | 5.3% | +3.8% | -4.30% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -6.30% vs SMA50, VIX 26.05)
+- BUY: AIR
+- HOLD: XEON, ITX, ALV, BTC, EQQQ, SOL, SXR8, VWCE, SAP, ASML, SIE, NOVO, TTE, DTE
+- SELL: MC
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (7.0% away)
+- ALV: stop EUR 429.75 (4.9% away)
+- Portfolio drawdown: -12.8%
+
+**Analysis:**
+Broad risk-off selloff hit global equities, with the S{{ANALYSIS}}P 500 down 2.66%, the DAX down 2.54% and the Nasdaq down 2.24%. ALV fell 4.30% but is still 4.9% above its stop, while ITX held up near flat and XEON stayed stable. The portfolio is 57.9% cash, so it was cushioned (-0.2% on the day), and the quant regime stays RISK-OFF.
+
+**HOLD — No hay órdenes de trade en la salida de execute-signals.js, y las señales BUY/SELL (AIR, MC) no generaron órdenes, así que se mantiene la cartera.**
+
+---
+
 
 ### Day 290 — December 10, 2026 21:30 CET
 
