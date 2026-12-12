@@ -4,7 +4,7 @@
 
 | Status | Count |
 |--------|-------|
-| Pending | 36 |
+| Pending | 37 |
 | Active | 0 |
 | Blocked | 0 |
 | Complete | 4 |
@@ -55,6 +55,7 @@ _No active tasks._
 | TSK-040 | Fix: update-portfolio.js values non-EUR holdings at a hardcoded USD 1.08 / DKK 7.46 rate when the FX fetch fails | P4 |  | 2026-12-08 |
 | TSK-041 | Fix: generate-dashboard.js crashes with TypeError because daily files have no allocation.cash | P3 |  | 2026-12-10 |
 | TSK-042 | Fix: generate-entry.js reads summary.json as the last daily entry and crashes | P4 |  | 2026-12-10 |
+| TSK-043 | Fix: session.sh pre-check ignores TRIGGERED stop-loss and CRITICAL drawdown alerts, so a breached stop is reported as nothing actionable | P3 |  | 2026-12-12 |
 
 ## Recently Completed
 
