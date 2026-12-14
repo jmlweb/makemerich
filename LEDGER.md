@@ -5,13 +5,61 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,360.19 |
-| Total Return | -12.80% |
-| Days Active | 292 |
+| Current Balance | €4,356.21 |
+| Total Return | -12.88% |
+| Days Active | 295 |
 
 ---
 
 ## Daily Log
+
+### Day 294 — December 14, 2026 21:30 CET
+
+**Balance:** €4,356.21 | **Total Return:** -12.9%
+**Day P&L:** €3.98 (-0.1%) vs Day 293 (€4,360.19)
+
+**Prices at close:**
+- XEON: €151.10 (+0.02% 24h)
+- ITX: €58.40 (-0.41% 24h) — stop €54.50
+- ALV: €453.30 (-1.97% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9270
+- SP500: 7,017.57 (-0.41%)
+- NASDAQ: 23,441.83 (+0.46%)
+- GOLD: 3,685.10 (-1.57%)
+- IBEX35: 19,018.40 (-0.13%)
+- EUROSTOXX50: 6,075.15 (+-0.00%)
+- DAX: 25,358.32 (-0.96%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €2,522.72 | 57.9% | — | — |
+| ITX | €1,142.02 | 26.2% | +9.2% | -0.41% |
+| XEON | €457.99 | 10.5% | +7.5% | +0.02% |
+| ALV | €233.47 | 5.4% | +4.1% | -1.97% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -6.04% vs SMA50, VIX 23.84)
+- BUY: AIR
+- HOLD: XEON, ITX, ALV, BTC, EQQQ, SOL, SXR8, VWCE, SAP, ASML, SIE, NOVO, TTE, DTE
+- SELL: MC
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (6.7% away)
+- ALV: stop EUR 429.75 (5.2% away)
+- Portfolio drawdown: -12.9%
+
+**Analysis:**
+Risk-off tone held on Monday. The S{{ANALYSIS}}P 500 slipped 0.41% and sits 6.04% below its SMA50, with VIX at 23.84, while gold (-1.57%) and the DAX (-0.96%) also fell and the Nasdaq edged up 0.46%. The portfolio is 57.9% cash with a 12.9% drawdown. Day P{{ANALYSIS}}L was €3.98 (-0.1%), and ITX and ALV remain 6.7% and 5.2% above their stops.
+
+**HOLD — No hay órdenes de trading en data/.trade-orders.json, así que se mantiene la cartera sin cambios y los stops de ITX y ALV siguen lejos.**
+
+---
+
 
 ### Day 291 — December 11, 2026 21:30 CET
 
