@@ -5,13 +5,61 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,356.21 |
-| Total Return | -12.88% |
-| Days Active | 295 |
+| Current Balance | €4,353.50 |
+| Total Return | -12.93% |
+| Days Active | 296 |
 
 ---
 
 ## Daily Log
+
+### Day 295 — December 15, 2026 21:30 CET
+
+**Balance:** €4,353.50 | **Total Return:** -12.9%
+**Day P&L:** €2.71 (-0.1%) vs Day 294 (€4,356.21)
+
+**Prices at close:**
+- XEON: €151.12 (+0.01% 24h)
+- ITX: €58.34 (-0.10% 24h) — stop €54.50
+- ALV: €450.20 (-0.38% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9300
+- SP500: 6,930.77 (-1.92%)
+- NASDAQ: 23,251.86 (-1.42%)
+- GOLD: 3,736.10 (+1.26%)
+- IBEX35: 18,878.30 (-0.74%)
+- EUROSTOXX50: 6,008.30 (-1.10%)
+- DAX: 25,141.77 (-0.69%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €2,522.72 | 57.9% | — | — |
+| ITX | €1,140.85 | 26.2% | +9.1% | -0.10% |
+| XEON | €458.06 | 10.5% | +7.6% | +0.01% |
+| ALV | €231.87 | 5.3% | +3.4% | -0.38% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -6.16% vs SMA50, VIX 24.1)
+- BUY: AIR
+- HOLD: XEON, ITX, ALV, BTC, EQQQ, SOL, SXR8, VWCE, SAP, ASML, MC, SIE, TTE, DTE
+- SELL: NOVO
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (6.6% away)
+- ALV: stop EUR 429.75 (4.5% away)
+- Portfolio drawdown: -12.9%
+
+**Analysis:**
+Risk-off session across equities: SP500 fell 1.92%, NASDAQ 1.42% and European indices lost 0.7–1.1%, while gold rose 1.26%. The portfolio held up (+€2.71) because it is 58% cash and XEON, with ITX and ALV barely moving, and both stops stay 4.5–6.6% away. The quant regime is RISK-OFF with no actionable orders; the AIR BUY signal produced no order in `data/.trade-orders.json`.
+
+**HOLD — No hay órdenes en el sistema cuantitativo y el régimen es risk-off, así que se mantiene la cartera sin operar.**
+
+---
+
 
 ### Day 294 — December 14, 2026 21:30 CET
 

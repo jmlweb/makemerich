@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-15",
   "months": [
     {
       "month": "2026-01",
@@ -92,9 +92,9 @@
     {
       "month": "2026-12",
       "start_balance": 4348.37,
-      "end_balance": 4356.21,
-      "pnl_eur": 7.84,
-      "pnl_pct": 0.18,
+      "end_balance": 4353.5,
+      "pnl_eur": 5.13,
+      "pnl_pct": 0.12,
       "trades_count": 0
     }
   ],
@@ -102,8 +102,8 @@
     "start_date": "2026-01-27",
     "total_deposited": 5000,
     "total_withdrawn": 0,
-    "current_balance": 4356.21,
-    "pnl_eur": -643.79,
-    "pnl_pct": -12.88
+    "current_balance": 4353.5,
+    "pnl_eur": -646.5,
+    "pnl_pct": -12.93
   }
 }
