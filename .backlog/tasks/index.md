@@ -4,7 +4,7 @@
 
 | Status | Count |
 |--------|-------|
-| Pending | 38 |
+| Pending | 39 |
 | Active | 0 |
 | Blocked | 0 |
 | Complete | 4 |
@@ -57,6 +57,7 @@ _No active tasks._
 | TSK-042 | Fix: generate-entry.js reads summary.json as the last daily entry and crashes | P4 |  | 2026-12-10 |
 | TSK-043 | Fix: session.sh pre-check ignores TRIGGERED stop-loss and CRITICAL drawdown alerts, so a breached stop is reported as nothing actionable | P3 |  | 2026-12-12 |
 | TSK-044 | Fix: pre-session-summary.sh lists every quant signal as HOLD because it reads a recommendation field generate-quant-signals.js never writes | P3 |  | 2026-12-14 |
+| TSK-045 | Fix: append-ledger.js always logs 'entry inserted at top', so every run reports a second insert | P4 |  | 2026-12-16 |
 
 ## Recently Completed
 
