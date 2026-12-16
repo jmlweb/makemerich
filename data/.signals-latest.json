@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-16T08:00:15.824Z",
-  "balance": 4353.5,
-  "totalReturn": -12.93,
+  "generatedAt": "2026-12-16T11:00:14.085Z",
+  "balance": 4342.97,
+  "totalReturn": -13.14,
   "alerts": [
     {
       "asset": "ITX",
       "type": "STOP_LOSS",
-      "currentPrice": 58.34,
+      "currentPrice": 57.8,
       "triggerPrice": 54.504,
       "currency": "EUR",
-      "distancePct": 6.58,
+      "distancePct": 5.7,
       "status": "ACTIVE"
     },
     {
@@ -23,9 +23,9 @@
     },
     {
       "type": "PORTFOLIO_DRAWDOWN",
-      "pnlPct": -12.93,
+      "pnlPct": -13.14,
       "status": "WARNING",
-      "detail": "Portfolio down -12.9% from start"
+      "detail": "Portfolio down -13.1% from start"
     }
   ]
 }
