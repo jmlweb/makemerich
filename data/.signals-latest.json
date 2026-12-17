@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-17T14:30:05.054Z",
-  "balance": 4355.94,
-  "totalReturn": -12.88,
+  "generatedAt": "2026-12-17T17:00:04.744Z",
+  "balance": 4353.63,
+  "totalReturn": -12.93,
   "alerts": [
     {
       "asset": "ITX",
       "type": "STOP_LOSS",
-      "currentPrice": 58.38,
+      "currentPrice": 58.24,
       "triggerPrice": 54.504,
       "currency": "EUR",
-      "distancePct": 6.64,
+      "distancePct": 6.41,
       "status": "ACTIVE"
     },
     {
       "asset": "ALV",
       "type": "STOP_LOSS",
-      "currentPrice": 453.2,
+      "currentPrice": 454,
       "triggerPrice": 429.75,
       "currency": "EUR",
-      "distancePct": 5.17,
+      "distancePct": 5.34,
       "status": "ACTIVE"
     },
     {
       "type": "PORTFOLIO_DRAWDOWN",
-      "pnlPct": -12.88,
+      "pnlPct": -12.93,
       "status": "WARNING",
       "detail": "Portfolio down -12.9% from start"
     }
