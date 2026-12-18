@@ -14,6 +14,7 @@ PYTHON="${PYTHON:-/usr/bin/python3}"
 SEND_TG="$SCRIPT_DIR/_send-telegram.js"
 LOG_FILE="/tmp/makemerich-session.log"
 CLAUDE_BIN="${CLAUDE_BIN:-/home/hustle/.local/bin/claude}"
+. "$SCRIPT_DIR/_git-sync.sh"
 
 FORCE_AGENT=0
 SESSION_LABEL="check"
@@ -245,9 +246,15 @@ set +e
 if ! git diff --quiet HEAD 2>/dev/null || [ -n "$(git ls-files --others --exclude-standard)" ]; then
   git add -A 2>&1
   git commit -m "log: Day $DAY_NUMBER — $DECISION_WORD, session $SESSION_LABEL ($TODAY)" 2>&1
-  git push 2>&1 || echo "Warning: git push failed"
 else
   echo "No changes to commit"
+fi
+# Runs even with nothing new to commit: an earlier failed push leaves commits behind.
+GIT_SYNC_RESULT=$(git_sync_and_push 2>&1)
+GIT_SYNC_EXIT=$?
+echo "$GIT_SYNC_RESULT"
+if [ $GIT_SYNC_EXIT -ne 0 ]; then
+  send_tg "⚠️ makemerich session $SESSION_LABEL: git sync FAILED, public repo not updated. ${GIT_SYNC_RESULT##*$'\n'}. See $LOG_FILE"
 fi
 set -e
 

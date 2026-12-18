@@ -36,7 +36,7 @@ Classify the failure before touching anything:
 | `Claude CLI failed or timed out` | **B: agent timeout** | Benign — fallback text used, pipeline continued |
 | `apply-trades failed` | **C: trade application failure** | Dangerous — verify trade log vs portfolio |
 | `Data validation FAILED — skipping commit/push` | **D: integrity gate** | Commit intentionally blocked — fix data first |
-| `git push failed` | **E: push failure** | Trivial |
+| `git-sync: ... failed` (before 2026-12-19: `git push failed`) | **E: push failure** | Trivial |
 | Nothing in log at all for the slot | **F: session never ran** | Check cron/worker upstream |
 
 ## Phase 2 — Recover, per class

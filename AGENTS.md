@@ -155,10 +155,11 @@ node scripts/generate-ledger-entry.js   # Build the LEDGER entry body from portf
 node scripts/append-ledger.js           # Prepend the entry to LEDGER.md (append-only history)
 node scripts/update-readme.js           # Regenerate README metrics + chart (run by hooks/pre-commit)
 node scripts/_send-telegram.js "<msg>"  # Telegram helper; reads credentials from env / ~/.secrets
+. scripts/_git-sync.sh                  # Sourced helper: git_sync_and_push — fetch, rebase onto origin/main, push (session.sh, daily-update.sh)
 
 # Orchestration
-bash scripts/session.sh <label>         # Intraday session (09:00/12:00/15:30/18:00, weekend) — pipeline + apply + commit if changed
-bash scripts/daily-update.sh            # Daily close (21:30) — pipeline + LEDGER + validation gate + commit + push
+bash scripts/session.sh <label>         # Intraday session (09:00/12:00/15:30/18:00, weekend) — pipeline + apply + commit if changed + git sync
+bash scripts/daily-update.sh            # Daily close (21:30) — pipeline + LEDGER + validation gate + commit + git sync
 bash scripts/stoploss-watch.sh          # Stop-loss / take-profit watcher (every 5 min, 07:00–23:00)
 bash scripts/pre-session.sh             # Data refresh: fetch, update-portfolio, signals, orders, summary — WRITES portfolio.json, daily file, caches (does not apply trades)
 bash scripts/pre-session-summary.sh     # Read-only SessionStart hook summary (.claude/settings.json)
@@ -189,6 +190,7 @@ What actually reaches Jose (as of 2026-10-18, commit `d446051`):
 | Daily close summary (balance, decision, alerts block) | Always | `daily-update.sh` |
 | `validate-data.js` fails at close → commit/push skipped | Always | `daily-update.sh` |
 | Critical pipeline step fails (e.g. `update-portfolio.js`) | Always | `daily-update.sh` `send_tg` |
+| Git sync fails (fetch, rebase conflict or push) → public repo not updated | Always | `session.sh`, `daily-update.sh` `send_tg` |
 | Intraday session report | Muted (only with `MAKEMERICH_NOTIFY=1`) | `session.sh` |
 | Auto stop-loss / take-profit executed | Muted (only with `MAKEMERICH_NOTIFY=1`). The close message has no "executed" line — its alerts block lists stop *proximity* only; the sale shows only as a changed balance/position | `stoploss-watch.sh` |
 | Balance < EUR 1,000 | Reported as a violation by `validate-rules.js` / `check-alerts.js`; no dedicated push | — |

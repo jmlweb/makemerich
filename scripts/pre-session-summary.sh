@@ -32,6 +32,15 @@ age = (datetime.now(timezone.utc) - t).total_seconds() / 60
 print(f'{age:.0f}')
 " 2>/dev/null || echo "?")
   echo "Data age: ${FETCHED}min"
+  # Unpublished or unpulled commits mean the pipeline's git sync is failing.
+  timeout 5 git fetch --quiet origin main 2>/dev/null || echo "Git: fetch failed, drift below uses the last known origin/main"
+  COMMITS_AHEAD=$(git rev-list --count origin/main..HEAD 2>/dev/null || echo "?")
+  COMMITS_BEHIND=$(git rev-list --count HEAD..origin/main 2>/dev/null || echo "?")
+  if [ "$COMMITS_AHEAD" = "0" ] && [ "$COMMITS_BEHIND" = "0" ]; then
+    echo "Git: in sync with origin/main"
+  else
+    echo "WARNING: git drift, $COMMITS_AHEAD unpushed, $COMMITS_BEHIND unpulled vs origin/main"
+  fi
 else
   echo "WARNING: No price data found. Run: bash scripts/pre-session.sh"
   exit 0

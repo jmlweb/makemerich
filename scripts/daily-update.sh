@@ -10,6 +10,7 @@ VENV_PYTHON="$PYTHON"  # legacy var name kept for the rest of the script
 SEND_TG="$SCRIPT_DIR/_send-telegram.js"
 LOG_FILE="/tmp/makemerich-daily.log"
 CLAUDE_BIN="${CLAUDE_BIN:-/home/hustle/.local/bin/claude}"
+. "$SCRIPT_DIR/_git-sync.sh"
 
 send_tg() {
   node "$SEND_TG" "$1" || echo "Warning: telegram send failed"
@@ -220,10 +221,15 @@ set +e
 if ! git diff --quiet HEAD 2>/dev/null || [ -n "$(git ls-files --others --exclude-standard)" ]; then
   git add -A >> "$LOG_FILE" 2>&1
   git commit -m "log: Day $DAY_NUMBER — $DECISION_WORD, portfolio summary ($TODAY)" >> "$LOG_FILE" 2>&1
-  git push >> "$LOG_FILE" 2>&1 \
-    || echo "Warning: git push failed" | tee -a "$LOG_FILE"
 else
   echo "No changes to commit" | tee -a "$LOG_FILE"
+fi
+# Runs even with nothing new to commit: an earlier failed push leaves commits behind.
+GIT_SYNC_RESULT=$(git_sync_and_push 2>&1)
+GIT_SYNC_EXIT=$?
+echo "$GIT_SYNC_RESULT" | tee -a "$LOG_FILE"
+if [ $GIT_SYNC_EXIT -ne 0 ]; then
+  send_tg "⚠️ makemerich Day $DAY_NUMBER: git sync FAILED, public repo not updated. ${GIT_SYNC_RESULT##*$'\n'}. See $LOG_FILE"
 fi
 set -e
 
