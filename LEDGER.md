@@ -5,13 +5,60 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,353.63 |
-| Total Return | -12.93% |
-| Days Active | 298 |
+| Current Balance | €4,376.36 |
+| Total Return | -12.47% |
+| Days Active | 299 |
 
 ---
 
 ## Daily Log
+
+### Day 298 — December 18, 2026 21:30 CET
+
+**Balance:** €4,376.36 | **Total Return:** -12.5%
+**Day P&L:** +€22.73 (+0.5%) vs Day 297 (€4,353.63)
+
+**Prices at close:**
+- XEON: €151.18 (+0.03% 24h)
+- ITX: €59.16 (+1.58% 24h) — stop €54.50
+- ALV: €463.10 (+2.89% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9330
+- SP500: 7,298.39 (+4.65%)
+- NASDAQ: 24,819.61 (+5.85%)
+- GOLD: 3,673.00 (-1.65%)
+- IBEX35: 19,003.50 (+0.88%)
+- EUROSTOXX50: 6,120.59 (+1.15%)
+- DAX: 25,464.88 (+2.58%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €2,522.72 | 57.6% | — | — |
+| ITX | €1,156.88 | 26.4% | +10.7% | +1.58% |
+| XEON | €458.24 | 10.5% | +7.6% | +0.03% |
+| ALV | €238.52 | 5.5% | +6.4% | +2.89% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -3.20% vs SMA50, VIX 20.82)
+- BUY: EQQQ, SXR8
+- HOLD: XEON, ITX, ALV, BTC, SOL, VWCE, SAP, ASML, MC, SIE, AIR, NOVO, TTE, DTE
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (7.9% away)
+- ALV: stop EUR 429.75 (7.2% away)
+- Portfolio drawdown: -12.5%
+
+**Analysis:**
+Equities rallied hard today (SP500 +4.65%, NASDAQ +5.85%, DAX +2.58%), and gold fell 1.65%. Even so, the quant regime is still RISK-OFF, with SP500 3.2% under its SMA50 and VIX at 20.82. The portfolio gained 0.5% on ITX and ALV strength. It is 57.6% cash, and both stops are more than 7% away.
+
+**HOLD — No hay órdenes en data/.trade-orders.json y el régimen sigue en RISK-OFF, así que se mantienen las posiciones.**
+
+---
+
 
 ### Day 297 — December 17, 2026 21:30 CET
 
