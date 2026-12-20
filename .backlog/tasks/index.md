@@ -4,7 +4,7 @@
 
 | Status | Count |
 |--------|-------|
-| Pending | 40 |
+| Pending | 41 |
 | Active | 0 |
 | Blocked | 0 |
 | Complete | 4 |
@@ -59,6 +59,7 @@ _No active tasks._
 | TSK-044 | Fix: pre-session-summary.sh lists every quant signal as HOLD because it reads a recommendation field generate-quant-signals.js never writes | P3 |  | 2026-12-14 |
 | TSK-045 | Fix: append-ledger.js always logs 'entry inserted at top', so every run reports a second insert | P4 |  | 2026-12-16 |
 | TSK-046 | Fix: fetch-prices.js returns the previous session's close when Yahoo's newest daily bar has a null close | P3 |  | 2026-12-18 |
+| TSK-047 | Fix: calculate-balance.js flags CASH as a 50% position-limit breach, ignores its documented --date flag and uses a -20% stop-loss | P4 |  | 2026-12-20 |
 
 ## Recently Completed
 
