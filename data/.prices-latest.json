@@ -1,46 +1,46 @@
 {
-  "fetchedAt": "2026-12-20T09:00:02.355Z",
+  "fetchedAt": "2026-12-21T08:00:02.491Z",
   "eurUsd": 0.936,
   "prices": {
     "XEON": {
-      "priceUSD": 161.4957304082365,
-      "priceEUR": 151.16000366210938,
-      "change": "0.02"
+      "priceUSD": 161.51602655394464,
+      "priceEUR": 151.1790008544922,
+      "change": "0.01"
     },
     "ITX": {
       "priceUSD": 63.20512804210695,
       "priceEUR": 59.15999984741211,
-      "change": "1.58"
+      "change": "-0.00"
     },
     "ALV": {
       "priceUSD": 494.76496378580725,
       "priceEUR": 463.1000061035156,
-      "change": "2.89"
+      "change": "2.00"
     },
     "BTC": {
-      "priceUSD": 46554.5,
-      "priceEUR": 43575.012,
-      "change": "-1.05"
+      "priceUSD": 45938.1015625,
+      "priceEUR": 42998.063062500005,
+      "change": "-1.01"
     },
     "EQQQ": {
       "priceUSD": 715.3229672684628,
       "priceEUR": 669.5422973632812,
-      "change": "13.14"
+      "change": "7.89"
     },
     "SOL": {
-      "priceUSD": 59.709999084472656,
-      "priceEUR": 55.88855914306641,
-      "change": "-0.95"
+      "priceUSD": 59.130001068115234,
+      "priceEUR": 55.345680999755864,
+      "change": "-0.53"
     },
     "SXR8": {
-      "priceUSD": 772.2008860009348,
-      "priceEUR": 722.780029296875,
-      "change": "3.38"
+      "priceUSD": 789.102538019164,
+      "priceEUR": 738.5999755859375,
+      "change": "2.19"
     },
     "VWCE": {
-      "priceUSD": 177.84188751481537,
-      "priceEUR": 166.4600067138672,
-      "change": "2.96"
+      "priceUSD": 180.85469955053085,
+      "priceEUR": 169.27999877929688,
+      "change": "1.69"
     },
     "SAP": {
       "priceUSD": 199.99999673957498,
@@ -50,37 +50,37 @@
     "ASML": {
       "priceUSD": 1413.0341619507878,
       "priceEUR": 1322.5999755859375,
-      "change": "1.82"
+      "change": "-0.00"
     },
     "MC": {
       "priceUSD": 393.2157989241119,
       "priceEUR": 368.04998779296875,
-      "change": "1.41"
+      "change": "-0.00"
     },
     "SIE": {
       "priceUSD": 273.23717948717945,
       "priceEUR": 255.75,
-      "change": "4.15"
+      "change": "0.43"
     },
     "AIR": {
       "priceUSD": 213.11965355506308,
       "priceEUR": 199.47999572753906,
-      "change": "1.35"
+      "change": "-0.00"
     },
     "NOVO": {
       "priceUSD": 39.0902494510654,
       "priceEUR": 36.588473486197216,
-      "change": "-2.24"
+      "change": "0.00"
     },
     "TTE": {
       "priceUSD": 81.80555522951305,
       "priceEUR": 76.56999969482422,
-      "change": "1.67"
+      "change": "-0.00"
     },
     "DTE": {
       "priceUSD": 29.86111192621736,
       "priceEUR": 27.950000762939453,
-      "change": "3.79"
+      "change": "2.16"
     },
     "SP500": {
       "value": 7301.330078125,
@@ -91,20 +91,20 @@
       "change": "6.14"
     },
     "GOLD": {
-      "value": 3677.89990234375,
-      "change": "-0.00"
+      "value": 3669.800048828125,
+      "change": "-0.22"
     },
     "IBEX35": {
       "value": 19003.5,
-      "change": "0.88"
+      "change": "0.00"
     },
     "EUROSTOXX50": {
       "value": 6120.58984375,
-      "change": "1.15"
+      "change": "-0.00"
     },
     "DAX": {
       "value": 25464.880859375,
-      "change": "2.58"
+      "change": "1.15"
     }
   }
 }
