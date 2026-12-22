@@ -5,13 +5,61 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,374.24 |
-| Total Return | -12.52% |
-| Days Active | 302 |
+| Current Balance | €4,384.55 |
+| Total Return | -12.31% |
+| Days Active | 303 |
 
 ---
 
 ## Daily Log
+
+### Day 302 — December 22, 2026 21:30 CET
+
+**Balance:** €4,384.55 | **Total Return:** -12.3%
+**Day P&L:** +€10.31 (+0.2%) vs Day 301 (€4,374.24)
+
+**Prices at close:**
+- XEON: €151.20 (+0.01% 24h)
+- ITX: €59.26 (+0.54% 24h) — stop €54.50
+- ALV: €475.10 (+2.59% 24h) — stop €429.75
+
+**Market context:**
+- EUR/USD: 0.9350
+- SP500: 7,308.11 (+0.09%)
+- NASDAQ: 24,700.80 (-0.75%)
+- GOLD: 3,606.70 (-0.80%)
+- IBEX35: 19,300.10 (+0.84%)
+- EUROSTOXX50: 6,173.03 (+0.21%)
+- DAX: 25,939.93 (+1.87%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €2,522.72 | 57.5% | — | — |
+| ITX | €1,158.84 | 26.4% | +10.8% | +0.54% |
+| XEON | €458.29 | 10.5% | +7.6% | +0.01% |
+| ALV | €244.70 | 5.6% | +9.1% | +2.59% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -1.43% vs SMA50, VIX 17.66)
+- BUY: ALV, EQQQ, SXR8, VWCE
+- HOLD: XEON, ITX, BTC, SOL, SAP, ASML, MC, SIE, AIR, NOVO, TTE
+- SELL: DTE
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (8.0% away)
+- ALV: stop EUR 429.75 (9.6% away)
+- Portfolio drawdown: -12.3%
+
+**Analysis:**
+European markets led the session, with the DAX up 1.87% against a flat S{{ANALYSIS}}P 500 (+0.09%) and a weaker NASDAQ (-0.75%), helping ALV (+2.59%) and ITX (+0.54%) lift the portfolio by €10.31 (+0.2%). The regime remains RISK-OFF (S{{ANALYSIS}}P 500 1.43% below its SMA50, VIX 17.66), and with 57.5% in cash and both stops at least 8% away, downside exposure stays contained.
+
+**HOLD. — HOLD. No se ha ejecutado ninguna operación hoy y, con el mercado en régimen RISK-OFF, mantenemos las posiciones y la liquidez actuales.**
+
+---
+
 
 ### Day 301 — December 21, 2026 21:30 CET
 
