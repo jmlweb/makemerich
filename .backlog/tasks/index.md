@@ -4,7 +4,7 @@
 
 | Status | Count |
 |--------|-------|
-| Pending | 41 |
+| Pending | 44 |
 | Active | 0 |
 | Blocked | 0 |
 | Complete | 4 |
@@ -60,6 +60,9 @@ _No active tasks._
 | TSK-045 | Fix: append-ledger.js always logs 'entry inserted at top', so every run reports a second insert | P4 |  | 2026-12-16 |
 | TSK-046 | Fix: fetch-prices.js returns the previous session's close when Yahoo's newest daily bar has a null close | P3 |  | 2026-12-18 |
 | TSK-047 | Fix: calculate-balance.js flags CASH as a 50% position-limit breach, ignores its documented --date flag and uses a -20% stop-loss | P4 |  | 2026-12-20 |
+| TSK-048 | Fix: generate-ledger-entry.js crashes when the market regime is unknown, and daily-update.sh then aborts the close with no LEDGER, commit or Telegram | P3 |  | 2026-12-22 |
+| TSK-049 | Fix: Weekend session trades stocks and ETFs on closed markets although it is documented as crypto only | P3 |  | 2026-12-22 |
+| TSK-050 | Fix: A stalled HTTP connection hangs the pipeline: fetch-prices.js has no timeout and the other fetchers never abort the request | P3 |  | 2026-12-22 |
 
 ## Recently Completed
 
