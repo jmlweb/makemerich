@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T08:00:21.082Z",
+  "last_updated": "2026-12-24T11:00:17.863Z",
   "holdings": {
     "CASH": {
       "amount_eur": 2522.72
@@ -16,9 +16,9 @@
     "ITX": {
       "units": 19.555182,
       "entry_price_eur": 53.46,
-      "current_price_eur": 59.44,
-      "amount_eur": 1162.36,
-      "pnl_pct": 11.19,
+      "current_price_eur": 59.6,
+      "amount_eur": 1165.49,
+      "pnl_pct": 11.49,
       "stop_loss_eur": 54.504,
       "high_price_eur": 60.56
     },
@@ -33,9 +33,9 @@
     }
   },
   "totals": {
-    "balance_eur": 4392.1,
+    "balance_eur": 4395.23,
     "initial_eur": 5000,
-    "pnl_eur": -607.9,
-    "pnl_pct": -12.16
+    "pnl_eur": -604.77,
+    "pnl_pct": -12.1
   }
 }
