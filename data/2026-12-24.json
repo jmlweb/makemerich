@@ -2,14 +2,14 @@
   "date": "2026-12-24",
   "day": 304,
   "balance": {
-    "total": 4395.23,
+    "total": 4397.18,
     "currency": "EUR"
   },
   "change": {
     "absolute": 0,
     "percentage": 0
   },
-  "totalReturn": -12.1,
+  "totalReturn": -12.06,
   "positions": [
     {
       "asset": "CASH",
@@ -34,10 +34,10 @@
       "description": "Inditex — Fashion Retail",
       "units": 19.555182,
       "entryPriceEUR": 53.46,
-      "currentPriceEUR": 59.6,
-      "value": 1165.49,
-      "pnlPercent": 11.49,
-      "change24h": 0.2691790040376913
+      "currentPriceEUR": 59.7,
+      "value": 1167.44,
+      "pnlPercent": 11.67,
+      "change24h": 0.43741588156124683
     },
     {
       "asset": "ALV",
@@ -52,7 +52,7 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-24T11:00:17.863Z",
+    "generatedAt": "2026-12-24T14:30:14.083Z",
     "eurUsd": 0.9345794392523364
   }
 }
