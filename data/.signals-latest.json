@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T08:00:18.577Z",
-  "balance": 4397.18,
-  "totalReturn": -12.06,
+  "generatedAt": "2026-12-25T11:00:17.330Z",
+  "balance": 4396.52,
+  "totalReturn": -12.07,
   "alerts": [
     {
       "asset": "ITX",
@@ -22,8 +22,17 @@
       "status": "ACTIVE"
     },
     {
+      "asset": "EQQQ",
+      "type": "STOP_LOSS",
+      "currentPrice": 633.4,
+      "triggerPrice": 595.3525,
+      "currency": "EUR",
+      "distancePct": 6.01,
+      "status": "ACTIVE"
+    },
+    {
       "type": "PORTFOLIO_DRAWDOWN",
-      "pnlPct": -12.06,
+      "pnlPct": -12.07,
       "status": "WARNING",
       "detail": "Portfolio down -12.1% from start"
     }
