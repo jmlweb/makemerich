@@ -5,13 +5,65 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,397.18 |
-| Total Return | -12.06% |
-| Days Active | 305 |
+| Current Balance | €4,396.52 |
+| Total Return | -12.07% |
+| Days Active | 306 |
 
 ---
 
 ## Daily Log
+
+### Day 305 — December 25, 2026 21:30 CET
+
+**Balance:** €4,396.52 | **Total Return:** -12.1%
+**Day P&L:** €0.66 (-0.0%) vs Day 304 (€4,397.18)
+
+**Prices at close:**
+- XEON: €151.25 (+0.05% 24h)
+- ITX: €59.70 (+-0.00% 24h) — stop €54.50
+- ALV: €482.60 (+3.27% 24h) — stop €434.88
+- EQQQ: €633.40 (+1.28% 24h) — stop €595.35
+
+**Market context:**
+- EUR/USD: 0.9340
+- SP500: 7,430.93 (+1.54%)
+- NASDAQ: 25,187.15 (+1.78%)
+- GOLD: 3,646.70 (+0.78%)
+- IBEX35: 19,532.30 (+0.35%)
+- EUROSTOXX50: 6,257.19 (+1.36%)
+- DAX: 26,305.62 (+2.01%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €1,862.48 | 42.4% | — | — |
+| ITX | €1,167.44 | 26.6% | +11.7% | +-0.00% |
+| EQQQ | €659.58 | 15.0% | +0.0% | +1.28% |
+| XEON | €458.46 | 10.4% | +7.7% | +0.05% |
+| ALV | €248.56 | 5.7% | +10.9% | +3.27% |
+
+**Trades:**
+- **BUY EQQQ**: 1.041332 units @ EUR 633.40 = EUR 659.58 (fee EUR 0.66)
+  Reason: trend: SMA50 > SMA200 (bullish), price above SMA20, price above SMA50+200; macd: MACD histogram positive
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-ON (SP500 +0.34% vs SMA50, VIX 14.82)
+- BUY: EQQQ, SXR8, VWCE, SIE, TTE
+- HOLD: XEON, ITX, ALV, BTC, SOL, SAP, ASML, AIR, NOVO
+- SELL: MC, DTE
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (8.7% away)
+- ALV: stop EUR 434.88 (9.9% away)
+- Portfolio drawdown: -12.1%
+
+**Analysis:**
+The quant regime is RISK-ON (VIX 14.82, SP500 0.34% above its SMA50), and the latest quotes show broad gains led by DAX (+2.01%) and NASDAQ (+1.78%), though with exchanges closed for Christmas Day these likely reflect earlier prints. The portfolio remains down 12.1% from start with 42.4% in cash, and both ITX (8.7%) and ALV (9.9%) sit comfortably above their stops.
+
+**BUY, — BUY, porque el script ejecutó la compra de 1,041332 unidades de EQQQ a 633,40 € al confirmar tendencia alcista e histograma MACD positivo.**
+
+---
+
 
 ### Day 304 — December 24, 2026 21:30 CET
 

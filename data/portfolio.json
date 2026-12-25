@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-24T20:30:12.315Z",
+  "last_updated": "2026-12-25T08:00:19.631Z",
   "holdings": {
     "CASH": {
-      "amount_eur": 2522.72
+      "amount_eur": 1862.48
     },
     "XEON": {
       "units": 3.0311,
@@ -30,12 +30,21 @@
       "pnl_pct": 10.87,
       "stop_loss_eur": 434.88,
       "high_price_eur": 483.2
+    },
+    "EQQQ": {
+      "units": 1.041332,
+      "entry_price_eur": 633.4,
+      "current_price_eur": 633.4,
+      "amount_eur": 659.58,
+      "pnl_pct": 0,
+      "stop_loss_eur": 595.3525,
+      "high_price_eur": 633.4
     }
   },
   "totals": {
-    "balance_eur": 4397.18,
+    "balance_eur": 4396.52,
     "initial_eur": 5000,
-    "pnl_eur": -602.82,
-    "pnl_pct": -12.06
+    "pnl_eur": -603.48,
+    "pnl_pct": -12.07
   }
 }
