@@ -20,7 +20,7 @@
 
 **Prices at close:**
 - XEON: €151.25 (+0.05% 24h)
-- ITX: €59.70 (+-0.00% 24h) — stop €54.50
+- ITX: €59.70 (+0.44% 24h) — stop €54.50
 - ALV: €482.60 (+3.27% 24h) — stop €434.88
 - EQQQ: €633.40 (+1.28% 24h) — stop €595.35
 
@@ -37,7 +37,7 @@
 | Asset | Value | % Portfolio | P&L entry | 24h |
 |-------|-------|-------------|-----------|-----|
 | CASH | €1,862.48 | 42.4% | — | — |
-| ITX | €1,167.44 | 26.6% | +11.7% | +-0.00% |
+| ITX | €1,167.44 | 26.6% | +11.7% | +0.44% |
 | EQQQ | €659.58 | 15.0% | +0.0% | +1.28% |
 | XEON | €458.46 | 10.4% | +7.7% | +0.05% |
 | ALV | €248.56 | 5.7% | +10.9% | +3.27% |
@@ -48,22 +48,22 @@
 
 **Quantitative signals (generate-quant-signals.js):**
 - Market regime: RISK-ON (SP500 +0.34% vs SMA50, VIX 14.82)
-- BUY: EQQQ, SXR8, VWCE, SIE, TTE
-- HOLD: XEON, ITX, ALV, BTC, SOL, SAP, ASML, AIR, NOVO
+- BUY: ITX, EQQQ, SXR8, VWCE, SIE
+- HOLD: XEON, ALV, BTC, SOL, SAP, ASML, AIR, NOVO, TTE
 - SELL: MC, DTE
 
 **Active alerts:**
 - ITX: stop EUR 54.50 (8.7% away)
 - ALV: stop EUR 434.88 (9.9% away)
+- EQQQ: stop EUR 595.35 (6.0% away)
 - Portfolio drawdown: -12.1%
 
 **Analysis:**
-The quant regime is RISK-ON (VIX 14.82, SP500 0.34% above its SMA50), and the latest quotes show broad gains led by DAX (+2.01%) and NASDAQ (+1.78%), though with exchanges closed for Christmas Day these likely reflect earlier prints. The portfolio remains down 12.1% from start with 42.4% in cash, and both ITX (8.7%) and ALV (9.9%) sit comfortably above their stops.
+Regime remains RISK-ON (VIX 14.82, SP500 0.34% above its SMA50), with US and European indices higher and ALV leading holdings at +3.27%. The portfolio slipped €0.66 on the day, matching the EQQQ purchase fee, and stands at -12.1% from start with 42.4% in cash.
 
-**BUY, — BUY, porque el script ejecutó la compra de 1,041332 unidades de EQQQ a 633,40 € al confirmar tendencia alcista e histograma MACD positivo.**
+**BUY. — BUY. Se compraron 1,041332 unidades de EQQQ por €659,58 siguiendo la señal cuantitativa: tendencia alcista (SMA50 > SMA200) e histograma MACD positivo.**
 
 ---
-
 
 ### Day 304 — December 24, 2026 21:30 CET
 
