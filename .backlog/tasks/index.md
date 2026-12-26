@@ -4,7 +4,7 @@
 
 | Status | Count |
 |--------|-------|
-| Pending | 46 |
+| Pending | 50 |
 | Active | 0 |
 | Blocked | 0 |
 | Complete | 4 |
@@ -65,6 +65,8 @@ _No active tasks._
 | TSK-050 | Fix: A stalled HTTP connection hangs the pipeline: fetch-prices.js has no timeout and the other fetchers never abort the request | P3 |  | 2026-12-22 |
 | TSK-051 | Fix: stoploss-watch.sh and update-portfolio.js write portfolio.json without a lock, so a stop-loss exit can be undone and sold again | P3 |  | 2026-12-24 |
 | TSK-052 | Fix: backtest.js max drawdown ignores open positions and losses inside a trade, so it can be smaller than the total loss | P4 |  | 2026-12-24 |
+| TSK-053 | Fix: No pipeline script enforces the 2027-01-27 end of the simulation, so trading continues after the final day | P2 |  | 2026-12-26 |
+| TSK-054 | Fix: backtest.js --period counts calendar days as trading bars, so 6mo tests over 8 months and an unknown period is ignored | P4 |  | 2026-12-26 |
 
 ## Recently Completed
 
