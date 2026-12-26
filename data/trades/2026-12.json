@@ -10,5 +10,17 @@
     "fee_eur": 0.66,
     "reason": "trend: SMA50 > SMA200 (bullish), price above SMA20, price above SMA50+200; macd: MACD histogram positive",
     "session": "makemerich-2130"
+  },
+  {
+    "date": "2026-12-26",
+    "time": "09:00 UTC",
+    "action": "BUY",
+    "asset": "SXR8",
+    "units": 0.887815,
+    "price_eur": 742.7,
+    "amount_eur": 659.38,
+    "fee_eur": 0.66,
+    "reason": "trend: SMA50 > SMA200 (bullish), price above SMA20, price above SMA50+200; macd: MACD histogram positive",
+    "session": "makemerich-2130"
   }
 ]

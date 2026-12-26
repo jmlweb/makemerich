@@ -5,13 +5,68 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,396.52 |
-| Total Return | -12.07% |
-| Days Active | 306 |
+| Current Balance | €4,395.86 |
+| Total Return | -12.08% |
+| Days Active | 307 |
 
 ---
 
 ## Daily Log
+
+### Day 306 — December 26, 2026 21:30 CET
+
+**Balance:** €4,395.86 | **Total Return:** -12.1%
+**Day P&L:** €0.66 (-0.0%) vs Day 305 (€4,396.52)
+
+**Prices at close:**
+- XEON: €151.25 (+0.05% 24h)
+- ITX: €59.70 (+0.44% 24h) — stop €54.50
+- ALV: €482.60 (+3.27% 24h) — stop €434.88
+- EQQQ: €633.40 (+1.28% 24h) — stop €595.35
+- SXR8: €742.70 (+0.70% 24h) — stop €717.78
+
+**Market context:**
+- EUR/USD: 0.9350
+- SP500: 7,430.93 (+1.54%)
+- NASDAQ: 25,187.15 (+1.78%)
+- GOLD: 3,646.70 (+0.78%)
+- IBEX35: 19,532.30 (+0.35%)
+- EUROSTOXX50: 6,257.19 (+1.36%)
+- DAX: 26,305.62 (+2.01%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €1,202.44 | 27.4% | — | — |
+| ITX | €1,167.44 | 26.6% | +11.7% | +0.44% |
+| EQQQ | €659.58 | 15.0% | +0.0% | +1.28% |
+| SXR8 | €659.38 | 15.0% | +0.0% | +0.70% |
+| XEON | €458.46 | 10.4% | +7.7% | +0.05% |
+| ALV | €248.56 | 5.7% | +10.9% | +3.27% |
+
+**Trades:**
+- **BUY SXR8**: 0.887815 units @ EUR 742.70 = EUR 659.38 (fee EUR 0.66)
+  Reason: trend: SMA50 > SMA200 (bullish), price above SMA20, price above SMA50+200; macd: MACD histogram positive
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-ON (SP500 +0.34% vs SMA50, VIX 14.82)
+- BUY: ITX, EQQQ, SXR8, VWCE, SIE
+- HOLD: XEON, ALV, BTC, SOL, SAP, ASML, AIR, NOVO, TTE
+- SELL: MC, DTE
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (8.7% away)
+- ALV: stop EUR 434.88 (9.9% away)
+- EQQQ: stop EUR 595.35 (6.0% away)
+- Portfolio drawdown: -12.1%
+
+**Analysis:**
+Regime is RISK-ON (SP500 +0.34% vs SMA50, VIX 14.82), and ALV (+3.27%) led the held positions. The SXR8 buy passed the trend and MACD filters, and the €0.66 day change matches its fee, with the portfolio at -12.1% from start and cash at 27.4%.
+
+**BUY, — BUY, porque el script ejecutó la compra de SXR8 (€659.38) con tendencia alcista (SMA50 > SMA200) e histograma MACD positivo.**
+
+---
+
 
 ### Day 305 — December 25, 2026 21:30 CET
 

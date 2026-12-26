@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-25T20:30:17.274Z",
+  "last_updated": "2026-12-26T09:00:20.104Z",
   "holdings": {
     "CASH": {
-      "amount_eur": 1862.48
+      "amount_eur": 1202.44
     },
     "XEON": {
       "units": 3.0311,
@@ -39,12 +39,21 @@
       "pnl_pct": 0,
       "stop_loss_eur": 595.3525,
       "high_price_eur": 633.4
+    },
+    "SXR8": {
+      "units": 0.887815,
+      "entry_price_eur": 742.7,
+      "current_price_eur": 742.7,
+      "amount_eur": 659.38,
+      "pnl_pct": 0,
+      "stop_loss_eur": 717.775,
+      "high_price_eur": 742.7
     }
   },
   "totals": {
-    "balance_eur": 4396.52,
+    "balance_eur": 4395.86,
     "initial_eur": 5000,
-    "pnl_eur": -603.48,
-    "pnl_pct": -12.07
+    "pnl_eur": -604.14,
+    "pnl_pct": -12.08
   }
 }
