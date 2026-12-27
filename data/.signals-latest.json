@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T09:00:18.882Z",
-  "balance": 4396.52,
-  "totalReturn": -12.07,
+  "generatedAt": "2026-12-27T09:00:18.502Z",
+  "balance": 4395.86,
+  "totalReturn": -12.08,
   "alerts": [
     {
       "asset": "ITX",
@@ -31,8 +31,17 @@
       "status": "ACTIVE"
     },
     {
+      "asset": "SXR8",
+      "type": "STOP_LOSS",
+      "currentPrice": 742.7,
+      "triggerPrice": 717.775,
+      "currency": "EUR",
+      "distancePct": 3.36,
+      "status": "NEAR"
+    },
+    {
       "type": "PORTFOLIO_DRAWDOWN",
-      "pnlPct": -12.07,
+      "pnlPct": -12.08,
       "status": "WARNING",
       "detail": "Portfolio down -12.1% from start"
     }
