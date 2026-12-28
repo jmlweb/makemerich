@@ -4,7 +4,7 @@
 
 | Status | Count |
 |--------|-------|
-| Pending | 50 |
+| Pending | 53 |
 | Active | 0 |
 | Blocked | 0 |
 | Complete | 4 |
@@ -67,6 +67,9 @@ _No active tasks._
 | TSK-052 | Fix: backtest.js max drawdown ignores open positions and losses inside a trade, so it can be smaller than the total loss | P4 |  | 2026-12-24 |
 | TSK-053 | Fix: No pipeline script enforces the 2027-01-27 end of the simulation, so trading continues after the final day | P2 |  | 2026-12-26 |
 | TSK-054 | Fix: backtest.js --period counts calendar days as trading bars, so 6mo tests over 8 months and an unknown period is ignored | P4 |  | 2026-12-26 |
+| TSK-055 | Fix: Weekday sessions trade stocks and ETFs on exchange holidays: EQQQ was bought on Christmas Day at the 23 December close | P3 |  | 2026-12-28 |
+| TSK-056 | Fix: validate-data.js never reconciles CASH with the trade log, so EUR 1,000 of phantom cash passes every check | P3 |  | 2026-12-28 |
+| TSK-057 | Fix: fetch-history.js accepts a zero-volume outlier bar from Yahoo, which distorts the EQQQ ATR, position size and stop | P3 |  | 2026-12-28 |
 
 ## Recently Completed
 
