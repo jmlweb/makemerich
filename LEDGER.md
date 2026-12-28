@@ -5,13 +5,67 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,395.86 |
-| Total Return | -12.08% |
-| Days Active | 307 |
+| Current Balance | €4,408.54 |
+| Total Return | -11.83% |
+| Days Active | 309 |
 
 ---
 
 ## Daily Log
+
+### Day 308 — December 28, 2026 21:30 CET
+
+**Balance:** €4,408.54 | **Total Return:** -11.8%
+**Day P&L:** +€12.68 (+0.3%) vs Day 307 (€4,395.86)
+
+**Prices at close:**
+- XEON: €151.26 (+0.04% 24h)
+- ITX: €59.82 (+0.20% 24h) — stop €54.50
+- ALV: €486.00 (+2.29% 24h) — stop €437.40
+- EQQQ: €635.70 (+1.65% 24h) — stop €595.35
+- SXR8: €749.64 (+1.64% 24h) — stop €717.78
+
+**Market context:**
+- EUR/USD: 0.9350
+- SP500: 7,417.48 (+0.53%)
+- NASDAQ: 25,078.16 (+0.20%)
+- GOLD: 3,603.60 (-1.18%)
+- IBEX35: 19,537.60 (+0.03%)
+- EUROSTOXX50: 6,290.64 (+0.79%)
+- DAX: 26,454.58 (+1.98%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €1,202.44 | 27.3% | — | — |
+| ITX | €1,169.79 | 26.5% | +11.9% | +0.20% |
+| SXR8 | €665.54 | 15.1% | +0.9% | +1.64% |
+| EQQQ | €661.97 | 15.0% | +0.4% | +1.65% |
+| XEON | €458.48 | 10.4% | +7.7% | +0.04% |
+| ALV | €250.31 | 5.7% | +11.7% | +2.29% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -0.05% vs SMA50, VIX 17.14)
+- BUY: ITX, EQQQ, VWCE, AIR
+- HOLD: XEON, ALV, SXR8, BTC, SOL, SAP, ASML, SIE, NOVO, TTE
+- SELL: MC, DTE
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (8.9% away)
+- ALV: stop EUR 437.40 (10.0% away)
+- EQQQ: stop EUR 595.35 (6.3% away)
+- SXR8: stop EUR 717.78 (4.3% away)
+- Portfolio drawdown: -11.8%
+
+**Analysis:**
+European equities led the session, with the DAX up 1.98% and the Euro Stoxx 50 up 0.79%, while the S{{ANALYSIS}}P 500 added 0.53% and gold fell 1.18%. The portfolio gained €12.68 (+0.3%), but the regime remains RISK-OFF with the S{{ANALYSIS}}P 500 marginally below its 50-day average (-0.05%) despite a moderate VIX of 17.14; SXR8 is the holding closest to its stop, at 4.3% away.
+
+**HOLD: — HOLD: No se han ejecutado operaciones hoy, así que se mantiene la cartera con un 27,3% en efectivo y los stops activos.**
+
+---
+
 
 ### Day 306 — December 26, 2026 21:30 CET
 
