@@ -2,14 +2,14 @@
   "date": "2026-12-29",
   "day": 309,
   "balance": {
-    "total": 4408.54,
+    "total": 4410.66,
     "currency": "EUR"
   },
   "change": {
     "absolute": 0,
     "percentage": 0
   },
-  "totalReturn": -11.83,
+  "totalReturn": -11.79,
   "positions": [
     {
       "asset": "CASH",
@@ -23,10 +23,10 @@
       "description": "Lyxor Smart Overnight Return (€STR)",
       "units": 3.0311,
       "entryPriceEUR": 140.5,
-      "currentPriceEUR": 151.259,
+      "currentPriceEUR": 151.26,
       "value": 458.48,
       "pnlPercent": 7.66,
-      "change24h": 0.005289221228277073
+      "change24h": 0.005950373881816405
     },
     {
       "asset": "ITX",
@@ -37,7 +37,7 @@
       "currentPriceEUR": 59.82,
       "value": 1169.79,
       "pnlPercent": 11.9,
-      "change24h": 0.20100502512562388
+      "change24h": 0
     },
     {
       "asset": "ALV",
@@ -45,10 +45,10 @@
       "description": "Allianz — Insurance & Asset Management",
       "units": 0.515047,
       "entryPriceEUR": 435.3,
-      "currentPriceEUR": 486,
-      "value": 250.31,
-      "pnlPercent": 11.65,
-      "change24h": 0.7045171985080765
+      "currentPriceEUR": 484.5,
+      "value": 249.54,
+      "pnlPercent": 11.3,
+      "change24h": 0.3937007874015701
     },
     {
       "asset": "EQQQ",
@@ -56,10 +56,10 @@
       "description": "Invesco NASDAQ-100 UCITS",
       "units": 1.041332,
       "entryPriceEUR": 633.4,
-      "currentPriceEUR": 635.7,
-      "value": 661.97,
-      "pnlPercent": 0.36,
-      "change24h": 0.36311967161352515
+      "currentPriceEUR": 637.6,
+      "value": 663.95,
+      "pnlPercent": 0.66,
+      "change24h": 0.6630880959899029
     },
     {
       "asset": "SXR8",
@@ -67,14 +67,14 @@
       "description": "iShares S&P 500 UCITS",
       "units": 0.887815,
       "entryPriceEUR": 742.7,
-      "currentPriceEUR": 749.64,
-      "value": 665.54,
-      "pnlPercent": 0.93,
-      "change24h": 0.9344284367846964
+      "currentPriceEUR": 750.66,
+      "value": 666.45,
+      "pnlPercent": 1.07,
+      "change24h": 1.0717651810959907
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-29T08:00:16.022Z",
+    "generatedAt": "2026-12-29T11:00:14.251Z",
     "eurUsd": 0.9345794392523364
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T08:00:16.022Z",
+  "last_updated": "2026-12-29T11:00:14.251Z",
   "holdings": {
     "CASH": {
       "amount_eur": 1202.44
@@ -7,7 +7,7 @@
     "XEON": {
       "units": 3.0311,
       "entry_price_eur": 140.5,
-      "current_price_eur": 151.259,
+      "current_price_eur": 151.26,
       "amount_eur": 458.48,
       "pnl_pct": 7.66,
       "stop_loss_eur": null,
@@ -25,35 +25,35 @@
     "ALV": {
       "units": 0.515047,
       "entry_price_eur": 435.3,
-      "current_price_eur": 486,
-      "amount_eur": 250.31,
-      "pnl_pct": 11.65,
+      "current_price_eur": 484.5,
+      "amount_eur": 249.54,
+      "pnl_pct": 11.3,
       "stop_loss_eur": 437.4,
       "high_price_eur": 486
     },
     "EQQQ": {
       "units": 1.041332,
       "entry_price_eur": 633.4,
-      "current_price_eur": 635.7,
-      "amount_eur": 661.97,
-      "pnl_pct": 0.36,
+      "current_price_eur": 637.6,
+      "amount_eur": 663.95,
+      "pnl_pct": 0.66,
       "stop_loss_eur": 595.3525,
-      "high_price_eur": 637
+      "high_price_eur": 637.6
     },
     "SXR8": {
       "units": 0.887815,
       "entry_price_eur": 742.7,
-      "current_price_eur": 749.64,
-      "amount_eur": 665.54,
-      "pnl_pct": 0.93,
+      "current_price_eur": 750.66,
+      "amount_eur": 666.45,
+      "pnl_pct": 1.07,
       "stop_loss_eur": 717.775,
-      "high_price_eur": 749.64
+      "high_price_eur": 750.66
     }
   },
   "totals": {
-    "balance_eur": 4408.54,
+    "balance_eur": 4410.66,
     "initial_eur": 5000,
-    "pnl_eur": -591.46,
-    "pnl_pct": -11.83
+    "pnl_eur": -589.34,
+    "pnl_pct": -11.79
   }
 }
