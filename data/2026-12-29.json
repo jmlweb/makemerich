@@ -2,14 +2,14 @@
   "date": "2026-12-29",
   "day": 309,
   "balance": {
-    "total": 4412.55,
+    "total": 4413.36,
     "currency": "EUR"
   },
   "change": {
     "absolute": 0,
     "percentage": 0
   },
-  "totalReturn": -11.75,
+  "totalReturn": -11.73,
   "positions": [
     {
       "asset": "CASH",
@@ -23,10 +23,10 @@
       "description": "Lyxor Smart Overnight Return (€STR)",
       "units": 3.0311,
       "entryPriceEUR": 140.5,
-      "currentPriceEUR": 151.26,
-      "value": 458.48,
-      "pnlPercent": 7.66,
-      "change24h": 0.005950373881816405
+      "currentPriceEUR": 151.3,
+      "value": 458.61,
+      "pnlPercent": 7.69,
+      "change24h": 0.03239648002327693
     },
     {
       "asset": "ITX",
@@ -34,10 +34,10 @@
       "description": "Inditex — Fashion Retail",
       "units": 19.555182,
       "entryPriceEUR": 53.46,
-      "currentPriceEUR": 59.84,
-      "value": 1170.18,
-      "pnlPercent": 11.93,
-      "change24h": 0.03343363423604668
+      "currentPriceEUR": 59.8,
+      "value": 1169.4,
+      "pnlPercent": 11.86,
+      "change24h": -0.03343363423604668
     },
     {
       "asset": "ALV",
@@ -56,10 +56,10 @@
       "description": "Invesco NASDAQ-100 UCITS",
       "units": 1.041332,
       "entryPriceEUR": 633.4,
-      "currentPriceEUR": 638,
-      "value": 664.37,
-      "pnlPercent": 0.73,
-      "change24h": 0.7262393432270323
+      "currentPriceEUR": 639.4,
+      "value": 665.83,
+      "pnlPercent": 0.95,
+      "change24h": 0.9472687085569941
     },
     {
       "asset": "SXR8",
@@ -67,14 +67,14 @@
       "description": "iShares S&P 500 UCITS",
       "units": 0.887815,
       "entryPriceEUR": 742.7,
-      "currentPriceEUR": 751.3,
-      "value": 667.02,
+      "currentPriceEUR": 751.32,
+      "value": 667.03,
       "pnlPercent": 1.16,
-      "change24h": 1.1579372559579788
+      "change24h": 1.160630133297429
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-29T14:30:05.064Z",
+    "generatedAt": "2026-12-29T17:00:05.459Z",
     "eurUsd": 0.9345794392523364
   }
 }

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T14:30:05.123Z",
-  "balance": 4412.55,
-  "totalReturn": -11.75,
+  "generatedAt": "2026-12-29T17:00:05.520Z",
+  "balance": 4413.36,
+  "totalReturn": -11.73,
   "alerts": [
     {
       "asset": "ITX",
       "type": "STOP_LOSS",
-      "currentPrice": 59.84,
+      "currentPrice": 59.8,
       "triggerPrice": 54.504,
       "currency": "EUR",
-      "distancePct": 8.92,
+      "distancePct": 8.86,
       "status": "ACTIVE"
     },
     {
@@ -24,16 +24,16 @@
     {
       "asset": "EQQQ",
       "type": "STOP_LOSS",
-      "currentPrice": 638,
+      "currentPrice": 639.4,
       "triggerPrice": 595.3525,
       "currency": "EUR",
-      "distancePct": 6.68,
+      "distancePct": 6.89,
       "status": "ACTIVE"
     },
     {
       "asset": "SXR8",
       "type": "STOP_LOSS",
-      "currentPrice": 751.3,
+      "currentPrice": 751.32,
       "triggerPrice": 717.775,
       "currency": "EUR",
       "distancePct": 4.46,
@@ -41,9 +41,9 @@
     },
     {
       "type": "PORTFOLIO_DRAWDOWN",
-      "pnlPct": -11.75,
+      "pnlPct": -11.73,
       "status": "WARNING",
-      "detail": "Portfolio down -11.8% from start"
+      "detail": "Portfolio down -11.7% from start"
     }
   ]
 }
