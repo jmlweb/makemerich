@@ -2,14 +2,14 @@
   "date": "2026-12-29",
   "day": 309,
   "balance": {
-    "total": 4410.66,
+    "total": 4412.55,
     "currency": "EUR"
   },
   "change": {
     "absolute": 0,
     "percentage": 0
   },
-  "totalReturn": -11.79,
+  "totalReturn": -11.75,
   "positions": [
     {
       "asset": "CASH",
@@ -34,10 +34,10 @@
       "description": "Inditex — Fashion Retail",
       "units": 19.555182,
       "entryPriceEUR": 53.46,
-      "currentPriceEUR": 59.82,
-      "value": 1169.79,
-      "pnlPercent": 11.9,
-      "change24h": 0
+      "currentPriceEUR": 59.84,
+      "value": 1170.18,
+      "pnlPercent": 11.93,
+      "change24h": 0.03343363423604668
     },
     {
       "asset": "ALV",
@@ -45,10 +45,10 @@
       "description": "Allianz — Insurance & Asset Management",
       "units": 0.515047,
       "entryPriceEUR": 435.3,
-      "currentPriceEUR": 484.5,
-      "value": 249.54,
-      "pnlPercent": 11.3,
-      "change24h": 0.3937007874015701
+      "currentPriceEUR": 485.5,
+      "value": 250.06,
+      "pnlPercent": 11.53,
+      "change24h": 0.600911728139241
     },
     {
       "asset": "EQQQ",
@@ -56,10 +56,10 @@
       "description": "Invesco NASDAQ-100 UCITS",
       "units": 1.041332,
       "entryPriceEUR": 633.4,
-      "currentPriceEUR": 637.6,
-      "value": 663.95,
-      "pnlPercent": 0.66,
-      "change24h": 0.6630880959899029
+      "currentPriceEUR": 638,
+      "value": 664.37,
+      "pnlPercent": 0.73,
+      "change24h": 0.7262393432270323
     },
     {
       "asset": "SXR8",
@@ -67,14 +67,14 @@
       "description": "iShares S&P 500 UCITS",
       "units": 0.887815,
       "entryPriceEUR": 742.7,
-      "currentPriceEUR": 750.66,
-      "value": 666.45,
-      "pnlPercent": 1.07,
-      "change24h": 1.0717651810959907
+      "currentPriceEUR": 751.3,
+      "value": 667.02,
+      "pnlPercent": 1.16,
+      "change24h": 1.1579372559579788
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-29T11:00:14.251Z",
+    "generatedAt": "2026-12-29T14:30:05.064Z",
     "eurUsd": 0.9345794392523364
   }
 }
