@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T11:00:14.288Z",
+  "last_updated": "2026-12-30T14:30:05.988Z",
   "holdings": {
     "CASH": {
       "amount_eur": 1202.44
@@ -7,8 +7,8 @@
     "XEON": {
       "units": 3.0311,
       "entry_price_eur": 140.5,
-      "current_price_eur": 151.32,
-      "amount_eur": 458.67,
+      "current_price_eur": 151.323,
+      "amount_eur": 458.68,
       "pnl_pct": 7.7,
       "stop_loss_eur": null,
       "note": "Lyxor Smart Overnight Return UCITS ETF — money market EUR, ~3.5% APY"
@@ -16,44 +16,44 @@
     "ITX": {
       "units": 19.555182,
       "entry_price_eur": 53.46,
-      "current_price_eur": 59.86,
-      "amount_eur": 1170.57,
-      "pnl_pct": 11.97,
+      "current_price_eur": 59.8,
+      "amount_eur": 1169.4,
+      "pnl_pct": 11.86,
       "stop_loss_eur": 54.504,
       "high_price_eur": 60.56
     },
     "ALV": {
       "units": 0.515047,
       "entry_price_eur": 435.3,
-      "current_price_eur": 486.3,
-      "amount_eur": 250.47,
-      "pnl_pct": 11.72,
-      "stop_loss_eur": 437.67,
-      "high_price_eur": 486.3
+      "current_price_eur": 486.4,
+      "amount_eur": 250.52,
+      "pnl_pct": 11.74,
+      "stop_loss_eur": 437.76,
+      "high_price_eur": 486.4
     },
     "EQQQ": {
       "units": 1.041332,
       "entry_price_eur": 633.4,
-      "current_price_eur": 641.4,
-      "amount_eur": 667.91,
-      "pnl_pct": 1.26,
+      "current_price_eur": 643.2,
+      "amount_eur": 669.78,
+      "pnl_pct": 1.55,
       "stop_loss_eur": 595.3525,
-      "high_price_eur": 641.4
+      "high_price_eur": 643.2
     },
     "SXR8": {
       "units": 0.887815,
       "entry_price_eur": 742.7,
-      "current_price_eur": 754.24,
-      "amount_eur": 669.63,
-      "pnl_pct": 1.55,
+      "current_price_eur": 755.94,
+      "amount_eur": 671.13,
+      "pnl_pct": 1.78,
       "stop_loss_eur": 717.775,
-      "high_price_eur": 754.24
+      "high_price_eur": 755.94
     }
   },
   "totals": {
-    "balance_eur": 4419.68,
+    "balance_eur": 4421.95,
     "initial_eur": 5000,
-    "pnl_eur": -580.32,
-    "pnl_pct": -11.61
+    "pnl_eur": -578.05,
+    "pnl_pct": -11.56
   }
 }
