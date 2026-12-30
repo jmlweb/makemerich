@@ -11,10 +11,10 @@ set -euo pipefail
 REPO_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 SCRIPT_DIR="$REPO_DIR/scripts"
 PYTHON="${PYTHON:-/usr/bin/python3}"
-SEND_TG="$SCRIPT_DIR/_send-telegram.js"
 LOG_FILE="/tmp/makemerich-session.log"
 CLAUDE_BIN="${CLAUDE_BIN:-/home/hustle/.local/bin/claude}"
 . "$SCRIPT_DIR/_git-sync.sh"
+. "$SCRIPT_DIR/_notify.sh"
 
 FORCE_AGENT=0
 SESSION_LABEL="check"
@@ -35,10 +35,6 @@ echo "=== $(date '+%Y-%m-%d %H:%M:%S') [$SESSION_LABEL] ==="
 
 cd "$REPO_DIR"
 TODAY=$(date +%Y-%m-%d)
-
-send_tg() {
-  node "$SEND_TG" "$1" || echo "Warning: telegram send failed"
-}
 
 # Scheduled session reports are muted, alerts included: Jose only wants the
 # daily close and weekly reports. Alerts still reach him through the daily close.

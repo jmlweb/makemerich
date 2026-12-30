@@ -7,14 +7,10 @@ REPO_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 SCRIPT_DIR="$REPO_DIR/scripts"
 PYTHON="${PYTHON:-/usr/bin/python3}"
 VENV_PYTHON="$PYTHON"  # legacy var name kept for the rest of the script
-SEND_TG="$SCRIPT_DIR/_send-telegram.js"
 LOG_FILE="/tmp/makemerich-daily.log"
 CLAUDE_BIN="${CLAUDE_BIN:-/home/hustle/.local/bin/claude}"
 . "$SCRIPT_DIR/_git-sync.sh"
-
-send_tg() {
-  node "$SEND_TG" "$1" || echo "Warning: telegram send failed"
-}
+. "$SCRIPT_DIR/_notify.sh"
 
 # Jose only wants the daily close when something happened: a trade, a stop
 # within 5% (NEAR/TRIGGERED), a drawdown alert or a rule violation. A quiet HOLD

@@ -12,9 +12,9 @@ set -euo pipefail
 REPO_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 SCRIPT_DIR="$REPO_DIR/scripts"
 PYTHON="${PYTHON:-/usr/bin/python3}"
-SEND_TG="$SCRIPT_DIR/_send-telegram.js"
 LOG_FILE="/tmp/makemerich-stoploss.log"
 ALERT_FILE="/tmp/makemerich-alert.txt"
+. "$SCRIPT_DIR/_notify.sh"
 
 exec >> "$LOG_FILE" 2>&1
 
@@ -191,9 +191,9 @@ PYEOF
 if [ -f "$ALERT_FILE" ]; then
   MSG=$(cat "$ALERT_FILE")
   if [ "${MAKEMERICH_NOTIFY:-0}" = "1" ]; then
-    node "$SEND_TG" "🚨 *Accion automatica*
+    send_tg "🚨 Accion automatica
 
-${MSG}" || echo "Warning: telegram send failed"
+${MSG}"
   else
     echo "auto-action report suppressed: ${MSG}"
   fi

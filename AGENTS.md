@@ -155,6 +155,7 @@ node scripts/generate-ledger-entry.js   # Build the LEDGER entry body from portf
 node scripts/append-ledger.js           # Prepend the entry to LEDGER.md (append-only history)
 node scripts/update-readme.js           # Regenerate README metrics + chart (run by hooks/pre-commit)
 node scripts/_send-telegram.js "<msg>"  # Telegram helper; reads credentials from env / ~/.secrets
+. scripts/_notify.sh                    # Sourced helper: send_tg — message explained by hustle, or sent as is by _send-telegram.js (session.sh, daily-update.sh, stoploss-watch.sh)
 . scripts/_git-sync.sh                  # Sourced helper: git_sync_and_push — fetch, rebase onto origin/main, push (session.sh, daily-update.sh)
 
 # Orchestration
