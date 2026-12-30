@@ -213,7 +213,7 @@ DECISION_REASON="sesion automatica, sin analisis de agente"
 
 if [ -x "$CLAUDE_BIN" ]; then
   echo "Delegating to Claude Code CLI (text-only)..."
-  export PATH="/home/hustle/.local/bin:/home/hustle/.nvm/versions/node/v25.8.0/bin:$PATH"
+  export PATH="/home/hustle/.local/bin:/home/hustle/.nvm/versions/node/v24.24.0/bin:$PATH"
   set +e
   CLAUDE_MSG=$(timeout 45 "$CLAUDE_BIN" --model sonnet -p "$PROMPT" --output-format text --max-turns 1 --allowedTools '' 2>>"$LOG_FILE")
   CLAUDE_EXIT=$?
