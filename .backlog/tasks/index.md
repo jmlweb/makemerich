@@ -4,7 +4,7 @@
 
 | Status | Count |
 |--------|-------|
-| Pending | 53 |
+| Pending | 56 |
 | Active | 0 |
 | Blocked | 0 |
 | Complete | 4 |
@@ -70,6 +70,9 @@ _No active tasks._
 | TSK-055 | Fix: Weekday sessions trade stocks and ETFs on exchange holidays: EQQQ was bought on Christmas Day at the 23 December close | P3 |  | 2026-12-28 |
 | TSK-056 | Fix: validate-data.js never reconciles CASH with the trade log, so EUR 1,000 of phantom cash passes every check | P3 |  | 2026-12-28 |
 | TSK-057 | Fix: fetch-history.js accepts a zero-volume outlier bar from Yahoo, which distorts the EQQQ ATR, position size and stop | P3 |  | 2026-12-28 |
+| TSK-058 | Fix: execute-signals.js allocates the daily deploy cap in watchlist order, not by score, so a weak BUY takes the budget and a STRONG_BUY is dropped | P3 |  | 2026-12-30 |
+| TSK-059 | Fix: SIGNALS.md claims to be auto-generated each session but no script writes it: it lists active stops for ETH, DXS3 and 4GLD, none of them held | P4 |  | 2026-12-30 |
+| TSK-060 | Fix: update-portfolio.js stores a two-session move as change24h because chartPreviousClose with range=2d is the close before the first bar | P4 |  | 2026-12-30 |
 
 ## Recently Completed
 
