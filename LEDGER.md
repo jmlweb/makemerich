@@ -5,13 +5,66 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,413.36 |
-| Total Return | -11.73% |
-| Days Active | 310 |
+| Current Balance | €4,420.00 |
+| Total Return | -11.60% |
+| Days Active | 311 |
 
 ---
 
 ## Daily Log
+
+### Day 310 — December 30, 2026 21:30 CET
+
+**Balance:** €4,420.00 | **Total Return:** -11.6%
+**Day P&L:** +€6.64 (+0.2%) vs Day 309 (€4,413.36)
+
+**Prices at close:**
+- XEON: €151.32 (+0.04% 24h)
+- ITX: €59.70 (-0.17% 24h) — stop €54.50
+- ALV: €486.40 (+0.08% 24h) — stop €437.76
+- EQQQ: €643.20 (+1.18% 24h) — stop €595.35
+- SXR8: €755.94 (+0.84% 24h) — stop €717.78
+
+**Market context:**
+- EUR/USD: 0.9390
+- SP500: 7,322.09 (-1.31%)
+- NASDAQ: 24,679.14 (-1.64%)
+- GOLD: 3,532.40 (-0.89%)
+- IBEX35: 19,568.10 (+0.08%)
+- EUROSTOXX50: 6,311.32 (+0.23%)
+- DAX: 26,585.06 (+0.49%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €1,202.44 | 27.2% | — | — |
+| ITX | €1,167.44 | 26.4% | +11.7% | -0.17% |
+| SXR8 | €671.13 | 15.2% | +1.8% | +0.84% |
+| EQQQ | €669.78 | 15.2% | +1.6% | +1.18% |
+| XEON | €458.68 | 10.4% | +7.7% | +0.04% |
+| ALV | €250.52 | 5.7% | +11.7% | +0.08% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-ON (SP500 +0.09% vs SMA50, VIX 15.7)
+- BUY: ITX, EQQQ, VWCE, SAP, AIR, TTE
+- HOLD: XEON, ALV, SXR8, BTC, SOL, ASML, MC, SIE, NOVO, DTE
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (8.7% away)
+- ALV: stop EUR 437.76 (10.0% away)
+- EQQQ: stop EUR 595.35 (7.4% away)
+- SXR8: stop EUR 717.78 (5.0% away)
+- Portfolio drawdown: -11.6%
+
+**Analysis:**
+European indices closed higher (DAX +0.49%, EuroStoxx50 +0.23%) while the S{{ANALYSIS}}P 500 (-1.31%) and NASDAQ (-1.64%) fell, with US-exposed holdings EQQQ (+1.18%) and SXR8 (+0.84%) still up on their listed prices. The portfolio gained €6.64 (+0.2%) to €4,420.00, the regime remains RISK-ON but with the S{{ANALYSIS}}P 500 only 0.09% above its SMA50, and SXR8 has the tightest stop cushion at 5.0%.
+
+**HOLD, — HOLD, porque hoy no hay órdenes de ejecución y ninguna posición ha tocado su stop.**
+
+---
+
 
 ### Day 309 — December 29, 2026 21:30 CET
 
