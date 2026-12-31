@@ -5,13 +5,66 @@
 | Metric | Value |
 |--------|-------|
 | Starting Capital | €5,000.00 |
-| Current Balance | €4,420.00 |
-| Total Return | -11.60% |
-| Days Active | 311 |
+| Current Balance | €4,414.13 |
+| Total Return | -11.72% |
+| Days Active | 312 |
 
 ---
 
 ## Daily Log
+
+### Day 311 — December 31, 2026 21:30 CET
+
+**Balance:** €4,414.13 | **Total Return:** -11.7%
+**Day P&L:** €5.87 (-0.1%) vs Day 310 (€4,420.00)
+
+**Prices at close:**
+- XEON: €151.32 (+0.04% 24h)
+- ITX: €59.40 (-0.50% 24h) — stop €54.50
+- ALV: €486.40 (+0.08% 24h) — stop €437.76
+- EQQQ: €643.20 (+1.18% 24h) — stop €595.35
+- SXR8: €755.94 (+0.84% 24h) — stop €717.78
+
+**Market context:**
+- EUR/USD: 0.9430
+- SP500: 7,264.07 (-1.75%)
+- NASDAQ: 24,493.24 (-1.78%)
+- GOLD: 3,587.80 (+1.53%)
+- IBEX35: 19,522.10 (-0.24%)
+- EUROSTOXX50: 6,300.81 (+0.06%)
+- DAX: 26,585.06 (+0.49%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €1,202.44 | 27.2% | — | — |
+| ITX | €1,161.58 | 26.3% | +11.1% | -0.50% |
+| SXR8 | €671.13 | 15.2% | +1.8% | +0.84% |
+| EQQQ | €669.78 | 15.2% | +1.6% | +1.18% |
+| XEON | €458.68 | 10.4% | +7.7% | +0.04% |
+| ALV | €250.52 | 5.7% | +11.7% | +0.08% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -0.88% vs SMA50, VIX 17.64)
+- BUY: EQQQ, VWCE, SAP, AIR, TTE
+- HOLD: XEON, ITX, ALV, SXR8, BTC, SOL, ASML, MC, SIE, NOVO, DTE
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (8.2% away)
+- ALV: stop EUR 437.76 (10.0% away)
+- EQQQ: stop EUR 595.35 (7.4% away)
+- SXR8: stop EUR 717.78 (5.0% away)
+- Portfolio drawdown: -11.7%
+
+**Analysis:**
+The portfolio closed 2026 at €4,414.13, down €5.87 on the day (-11.7% total), as ITX's -0.50% slip offset gains in EQQQ (+1.18%) and SXR8 (+0.84%). US indices fell sharply (S{{ANALYSIS}}P 500 -1.75%, Nasdaq -1.78%) while European markets were mixed and gold rose 1.53%, and the regime remains RISK-OFF. SXR8 sits closest to its stop, 5.0% above €717.78.
+
+**HOLD: — HOLD: no se han ejecutado operaciones hoy y, sin órdenes del sistema, se mantienen las posiciones con sus stops activos.**
+
+---
+
 
 ### Day 310 — December 30, 2026 21:30 CET
 
