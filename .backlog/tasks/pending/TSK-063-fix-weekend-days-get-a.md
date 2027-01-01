@@ -27,7 +27,7 @@ The draft header hardcodes "21:30 CET" (`scripts/generate-ledger-entry.js:94`). 
 - [ ] Running the weekend session twice on one day leaves a single ### Day N header for that day
 - [ ] Weekday intraday sessions without trades still append nothing, and the 21:30 close is unchanged
 - [ ] A check in the pipeline reports daily files dated after the fix that have no LEDGER entry; older gaps do not fail it
-- [ ] Past LEDGER.md entries are not edited and no missing entry is back-filled; the 47 missing weekend days are recorded in FINDINGS.md
+- [ ] Past LEDGER.md entries are not edited and no missing entry is back-filled; the 47 weekend days since 2026-04-08 that have a daily file but no entry are recorded in FINDINGS.md (the 5 weekend days with neither are listed separately, see RPT-059)
 - [ ] AGENTS.md schedule describes the weekend LEDGER entry, and a session.sh weekend replay in an isolated copy is run end to end with the agent unavailable
 - [ ] The header of a weekend entry shows the actual Europe/Madrid run time, not 21:30
 
