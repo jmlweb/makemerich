@@ -7,11 +7,64 @@
 | Starting Capital | €5,000.00 |
 | Current Balance | €4,414.13 |
 | Total Return | -11.72% |
-| Days Active | 312 |
+| Days Active | 313 |
 
 ---
 
 ## Daily Log
+
+### Day 312 — January 1, 2027 21:30 CET
+
+**Balance:** €4,414.13 | **Total Return:** -11.7%
+**Day P&L:** +€0.00 (+0.0%) vs Day 311 (€4,414.13)
+
+**Prices at close:**
+- XEON: €151.32 (+0.04% 24h)
+- ITX: €59.40 (-0.50% 24h) — stop €54.50
+- ALV: €486.40 (+0.08% 24h) — stop €437.76
+- EQQQ: €643.20 (+1.18% 24h) — stop €595.35
+- SXR8: €755.94 (+0.84% 24h) — stop €717.78
+
+**Market context:**
+- EUR/USD: 0.9460
+- SP500: 7,265.61 (-1.73%)
+- NASDAQ: 24,493.17 (-1.78%)
+- GOLD: 3,588.90 (+1.56%)
+- IBEX35: 19,522.10 (-0.24%)
+- EUROSTOXX50: 6,300.81 (+0.06%)
+- DAX: 26,585.06 (+0.49%)
+
+**Performance by asset (vs entry):**
+| Asset | Value | % Portfolio | P&L entry | 24h |
+|-------|-------|-------------|-----------|-----|
+| CASH | €1,202.44 | 27.2% | — | — |
+| ITX | €1,161.58 | 26.3% | +11.1% | -0.50% |
+| SXR8 | €671.13 | 15.2% | +1.8% | +0.84% |
+| EQQQ | €669.78 | 15.2% | +1.6% | +1.18% |
+| XEON | €458.68 | 10.4% | +7.7% | +0.04% |
+| ALV | €250.52 | 5.7% | +11.7% | +0.08% |
+
+**Trades today:** None.
+
+**Quantitative signals (generate-quant-signals.js):**
+- Market regime: RISK-OFF (SP500 -1.52% vs SMA50, VIX 17.69)
+- BUY: ITX, EQQQ, VWCE, SAP, AIR, TTE
+- HOLD: XEON, ALV, SXR8, BTC, SOL, ASML, MC, SIE, NOVO, DTE
+
+**Active alerts:**
+- ITX: stop EUR 54.50 (8.2% away)
+- ALV: stop EUR 437.76 (10.0% away)
+- EQQQ: stop EUR 595.35 (7.4% away)
+- SXR8: stop EUR 717.78 (5.0% away)
+- Portfolio drawdown: -11.7%
+
+**Analysis:**
+The portfolio closed flat at €4,414.13 (-11.7% total), unchanged from Day 311, with the market regime still RISK-OFF (SP500 below its SMA50). The reported moves show US indices down (SP500 -1.73%, NASDAQ -1.78%), gold up 1.56% and European indices mixed; all positions remain above their stops, with SXR8 the closest at 5.0% away.
+
+**HOLD: — HOLD: Hoy no se ha ejecutado ninguna operación, así que mantenemos las posiciones y los stops actuales.**
+
+---
+
 
 ### Day 311 — December 31, 2026 21:30 CET
 
