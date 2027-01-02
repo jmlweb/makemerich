@@ -4,7 +4,7 @@
 
 | Status | Count |
 |--------|-------|
-| Pending | 56 |
+| Pending | 59 |
 | Active | 0 |
 | Blocked | 0 |
 | Complete | 4 |
@@ -73,6 +73,9 @@ _No active tasks._
 | TSK-058 | Fix: execute-signals.js allocates the daily deploy cap in watchlist order, not by score, so a weak BUY takes the budget and a STRONG_BUY is dropped | P3 |  | 2026-12-30 |
 | TSK-059 | Fix: SIGNALS.md claims to be auto-generated each session but no script writes it: it lists active stops for ETH, DXS3 and 4GLD, none of them held | P4 |  | 2026-12-30 |
 | TSK-060 | Fix: update-portfolio.js stores a two-session move as change24h because chartPreviousClose with range=2d is the close before the first bar | P4 |  | 2026-12-30 |
+| TSK-061 | Fix: execute-signals.js repeats the 50% SELL in every session while the signal persists, so one SELL signal liquidates the whole position within a day | P3 |  | 2027-01-01 |
+| TSK-062 | Fix: simulate-history.js run without flags deletes every live daily file and trade log and overwrites portfolio.json | P3 |  | 2027-01-01 |
+| TSK-063 | Fix: Weekend days get a daily file but no LEDGER entry, although RULES.md requires exactly one entry per calendar day | P4 |  | 2027-01-01 |
 
 ## Recently Completed
 
